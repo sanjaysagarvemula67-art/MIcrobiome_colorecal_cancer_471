@@ -1,0 +1,19 @@
+
+# Large sequencing and alignment files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.bt2
+*.bt2l
+*.bwt
+*.pac
+*.ann
+*.amb
+*.sa
+
+# Temporary assembly files
+*/tmp/
