@@ -1,0 +1,1473 @@
+# Annotated with Bakta
+# Software: v1.12.2
+# Database: v6.0, light
+# DOI: 10.1099/mgen.0.000685
+# URL: github.com/oschwengers/bakta
+#Sequence Id	Type	Start	Stop	Strand	Locus Tag	Gene	Product	DbXrefs
+contig_1	cds	891	1736	-	GJIHNJ_00001		SDR family oxidoreductase	SO:0001217, UniRef:UniRef50_A0A2N8HFZ0
+contig_1	cds	1970	2392	-	GJIHNJ_00002		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMZ5
+contig_1	cds	2585	6121	+	GJIHNJ_00003		ABC transporter domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HG49
+contig_1	cds	6324	6878	+	GJIHNJ_00004		Lipoprotein	SO:0001217, UniRef:UniRef50_B2UMZ3
+contig_1	cds	6893	7996	+	GJIHNJ_00005		RND efflux pump membrane fusion protein barrel-sandwich domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TP84
+contig_1	cds	7993	8625	+	GJIHNJ_00006		ABC transporter domain-containing protein	SO:0001217, UniRef:UniRef50_A0A382IU88
+contig_1	cds	8588	9733	+	GJIHNJ_00007		ABC transporter permease	SO:0001217, UniRef:UniRef50_B2UMZ0
+contig_1	cds	9904	10371	-	GJIHNJ_00008		Lipoprotein	SO:0001217, UniRef:UniRef50_B2UMY9
+contig_1	cds	10400	10915	-	GJIHNJ_00009		Secreted protein	SO:0001217, UniRef:UniRef50_B2UMY8
+contig_1	cds	11115	12404	+	GJIHNJ_00010	tolC	TolC family protein	SO:0001217, UniRef:UniRef50_B2UMY7
+contig_1	cds	12416	13444	+	GJIHNJ_00011		DUF4175 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P3ZQQ6
+contig_1	cds	13516	14346	-	GJIHNJ_00012		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMY5
+contig_1	cds	14366	15364	-	GJIHNJ_00013		1,4-dihydroxy-2-naphthoyl-CoA synthase	SO:0001217, UniRef:UniRef50_P23966
+contig_1	cds	15524	16192	-	GJIHNJ_00014		hypothetical protein	
+contig_2	cds	250	663	+	GJIHNJ_00015		Large-conductance mechanosensitive channel	SO:0001217, UniRef:UniRef50_Q898L6
+contig_2	cds	753	1898	+	GJIHNJ_00016		Alkaline phosphatase 4	SO:0001217, UniRef:UniRef50_A0A6N2V9N4
+contig_2	cds	1907	3097	-	GJIHNJ_00017		MFS transporter	SO:0001217, UniRef:UniRef50_B2UQG7
+contig_2	cds	3227	4876	+	GJIHNJ_00018		Beta-hexosaminidase Amuc_0868	SO:0001217, UniRef:UniRef50_B2UQG6
+contig_2	cds	4967	6115	+	GJIHNJ_00019		Aminopeptidase, Metallo peptidase, MEROPS family M42	SO:0001217, UniRef:UniRef50_A0A6N4SQL3
+contig_2	cds	6355	6930	-	GJIHNJ_00020		Mucin-associated surface protein (MASP)	SO:0001217, UniRef:UniRef50_A0A139TNP2
+contig_2	cds	7058	7606	+	GJIHNJ_00021		Ferritin-like diiron domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9D2AGW9
+contig_2	cds	7695	7838	+	GJIHNJ_00022		hypothetical protein	
+contig_2	cds	7835	9553	+	GJIHNJ_00023		DUF1705 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8T8Q6
+contig_2	cds	9605	11839	-	GJIHNJ_00024		DUF4861 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NJY0
+contig_2	ncRNA-region	12035	12232	+			Cobalamin riboswitch aptamer	RFAM:RF00174, SO:0000035
+contig_2	cds	12390	14486	+	GJIHNJ_00025		Ribonucleotide reductase of class III (Anaerobic), large subunit	SO:0001217, UniRef:UniRef50_M4VHZ2
+contig_2	cds	14540	14734	+	GJIHNJ_00026		hypothetical protein	
+contig_3	cds	201	1256	+	GJIHNJ_00027	recF	DNA replication and repair protein RecF	SO:0001217, UniRef:UniRef50_B2UPF6
+contig_3	cds	1311	1817	-	GJIHNJ_00028		Flavin reductase like domain-containing protein	SO:0001217, UniRef:UniRef50_A6LFY7
+contig_3	cds	1864	2673	+	GJIHNJ_00029		Ribonuclease 3	SO:0001217, UniRef:UniRef50_B2UPF8
+contig_3	cds	2817	4148	+	GJIHNJ_00030		Porin	SO:0001217, UniRef:UniRef50_B2UPF9
+contig_3	cds	4191	5258	-	GJIHNJ_00031		hypothetical protein	PFAM:PF22022.2
+contig_3	cds	5493	6200	+	GJIHNJ_00032		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQT4
+contig_3	cds	6632	6865	+	GJIHNJ_00033		DUF1232 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NM98
+contig_3	cds	6899	7684	-	GJIHNJ_00034		Metal-dependent hydrolase	SO:0001217, UniRef:UniRef50_Q7UXX3
+contig_3	cds	7717	7989	-	GJIHNJ_00035		Toxin-antitoxin system, antitoxin component, Xre domain protein	SO:0001217, UniRef:UniRef50_A0A139TMB9
+contig_3	cds	8190	8891	+	GJIHNJ_00036		Succinate dehydrogenase (Or fumarate reductase) cytochrome b subunit, b558 family	SO:0001217, UniRef:UniRef50_B2UQT0
+contig_3	cds	8913	10871	+	GJIHNJ_00037		succinate dehydrogenase	SO:0001217, UniRef:UniRef50_A0A6M0SF23
+contig_3	cds	10912	11679	+	GJIHNJ_00038		Succinate dehydrogenase iron-sulfur subunit	SO:0001217, UniRef:UniRef50_A0A1A9GEK7
+contig_4	cds	148	1551	+	GJIHNJ_00039		GTPase Der	SO:0001217, UniRef:UniRef50_A0A2S7TYS4
+contig_4	cds	1570	2538	+	GJIHNJ_00040		Dipeptide/oligopeptide/nickel ABC transporter ATP-binding protein	SO:0001217, UniRef:UniRef50_A0A2F0A3J0
+contig_4	cds	2587	3222	-	GJIHNJ_00041		Chloramphenicol acetyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8HG21
+contig_4	cds	3435	6260	-	GJIHNJ_00042		FtsX-like permease family protein	SO:0001217, UniRef:UniRef50_B2UMW7
+contig_4	cds	6257	7003	-	GJIHNJ_00043		ABC transporter related	SO:0001217, UniRef:UniRef50_B2UMW8
+contig_4	cds	7019	9226	-	GJIHNJ_00044		TonB-dependent receptor plug domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFY4
+contig_4	cds	9361	10248	-	GJIHNJ_00045		Prephenate/arogenate dehydrogenase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFZ6
+contig_5	cds	113	1297	+	GJIHNJ_00046		hypothetical protein	
+contig_5	cds	1514	2059	+	GJIHNJ_00047		hypothetical protein	
+contig_5	cds	2162	2542	-	GJIHNJ_00048		Transposase	SO:0001217, UniRef:UniRef50_A0A2N8HE99
+contig_5	cds	2914	5223	+	GJIHNJ_00049		HEAT repeat domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NMP2
+contig_5	cds	5370	6119	-	GJIHNJ_00050		Lipolytic protein G-D-S-L family	SO:0001217, UniRef:UniRef50_B2ULS5
+contig_5	cds	6414	7670	+	GJIHNJ_00051		Sialate O-acetylesterase domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULS4
+contig_5	cds	7996	9246	-	GJIHNJ_00052		Ferrous iron transport protein B	SO:0001217, UniRef:UniRef50_A0A2N8HE95
+contig_5	cds	9400	9888	-	GJIHNJ_00053		GATA-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2RHB8
+contig_5	cds	9908	10354	-	GJIHNJ_00054		hypothetical protein	
+contig_6	cds	82	456	+	GJIHNJ_00055		hypothetical protein	
+contig_6	cds	471	1820	+	GJIHNJ_00056		SGNH/GDSL hydrolase family protein	SO:0001217, UniRef:UniRef50_B2UQN7
+contig_6	cds	2033	3109	+	GJIHNJ_00057		hypothetical protein	PFAM:PF18404.7
+contig_6	cds	3232	5319	-	GJIHNJ_00058		Polyphosphate kinase	SO:0001217, UniRef:UniRef50_A0A928HEA2
+contig_6	cds	5355	6911	-	GJIHNJ_00059		HD domain protein	SO:0001217, UniRef:UniRef50_A0A139TMM8
+contig_6	cds	7077	8144	-	GJIHNJ_00060		Acyltransferase 3 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQN3
+contig_6	cds	8164	8961	-	GJIHNJ_00061		Methionine aminopeptidase	SO:0001217, UniRef:UniRef50_A0A7R8QHR9
+contig_6	cds	8976	9626	-	GJIHNJ_00062		Adenylate kinase	SO:0001217, UniRef:UniRef50_A0A928DQN8
+contig_6	cds	9655	10149	-	GJIHNJ_00063		hypothetical protein	
+contig_7	cds	806	1591	-	GJIHNJ_00064		Lipoprotein	SO:0001217, UniRef:UniRef50_B2UNZ2
+contig_7	cds	1706	2677	-	GJIHNJ_00065		KpsF/GutQ family protein	SO:0001217, UniRef:UniRef50_A0A2S7U2L3
+contig_7	cds	2714	3502	-	GJIHNJ_00066		THIF-type NAD/FAD binding fold domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGG0
+contig_7	cds	3508	4002	-	GJIHNJ_00067	hdeD	HdeD family acid-resistance protein	SO:0001217, UniRef:UniRef50_B2UNY9
+contig_7	cds	4105	5037	-	GJIHNJ_00068		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UNY8
+contig_7	cds	5103	5978	+	GJIHNJ_00069		Alpha/beta hydrolase fold-3 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TQ13
+contig_7	cds	6037	6957	-	GJIHNJ_00070		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UNY6
+contig_7	cds	6998	9013	-	GJIHNJ_00071		Raffinose synthase or seed inhibition protein Sip1	SO:0001217, UniRef:UniRef50_A0A2N8HGF8
+contig_7	cds	9270	10013	-	GJIHNJ_00072		hypothetical protein	
+contig_8	cds	56	619	+	GJIHNJ_00073		hypothetical protein	
+contig_8	cds	1027	1578	-	GJIHNJ_00074		peptide-methionine (R)-S-oxide reductase	SO:0001217, UniRef:UniRef50_A0A9P3ZNS4
+contig_8	cds	1653	2732	-	GJIHNJ_00075		DNA polymerase IV	SO:0001217, UniRef:UniRef50_B2UKN1
+contig_8	cds	2919	4019	+	GJIHNJ_00076		hypothetical protein	
+contig_8	cds	3970	4260	+	GJIHNJ_00077		hypothetical protein	
+contig_8	cds	4977	5822	+	GJIHNJ_00078		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_B2UKN4
+contig_8	tRNA	6087	6161	-	GJIHNJ_00079	trnR	tRNA-Arg(ccg)	SO:0001036
+contig_8	cds	6314	7426	-	GJIHNJ_00080		Transport permease protein	SO:0001217, UniRef:UniRef50_A0A6N2TGU9
+contig_8	cds	7431	8537	-	GJIHNJ_00081		ABC transmembrane type-2 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HEL5
+contig_8	cds	8534	9583	-	GJIHNJ_00082		hypothetical protein	PFAM:PF00005.33, PFAM:PF13304.12
+contig_9	cds	24	482	+	GJIHNJ_00083		hypothetical protein	
+contig_9	cds	494	1858	-	GJIHNJ_00084		Multidrug ABC transporter substrate-binding protein	SO:0001217, UniRef:UniRef50_A0A1Q6UJ86
+contig_9	cds	1855	2559	-	GJIHNJ_00085		ABC transporter ATP-binding protein	SO:0001217, UniRef:UniRef50_E8N2M0
+contig_9	cds	2626	4023	-	GJIHNJ_00086		Efflux transporter, RND family, MFP subunit	SO:0001217, UniRef:UniRef50_B2ULQ3
+contig_9	cds	4540	4683	-	GJIHNJ_00087		hypothetical protein	
+contig_9	cds	4732	5139	-	GJIHNJ_00088		8-oxo-dGTP diphosphatase	SO:0001217, UniRef:UniRef50_A0A6N2RJR4
+contig_9	cds	5136	5645	-	GJIHNJ_00089		Calcineurin-like phosphoesterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HE52
+contig_9	cds	5652	6620	-	GJIHNJ_00090		Ribosomal RNA small subunit methyltransferase F	SO:0001217, UniRef:UniRef50_A0A6N2RNB1
+contig_9	cds	6625	7584	-	GJIHNJ_00091		Glucokinase	SO:0001217, UniRef:UniRef50_A0A6N2VEM4
+contig_9	cds	7820	8644	+	GJIHNJ_00092		Zinc finger DksA/TraR C4-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HE96
+contig_9	cds	8678	8851	+	GJIHNJ_00093		Large ribosomal subunit protein bL33	SO:0001217, UniRef:UniRef50_A0A4Q6BPH5
+contig_9	cds	8838	9128	+	GJIHNJ_00094		hypothetical protein	
+contig_9	cds	9221	9448	-	GJIHNJ_00095		hypothetical protein	
+contig_10	cds	259	1323	-	GJIHNJ_00096	epsE	Glycosyltransferase EpsE	SO:0001217, UniRef:UniRef50_A0A6N2SZN8
+contig_10	cds	1608	2351	+	GJIHNJ_00097		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPZ0
+contig_10	cds	2516	3916	-	GJIHNJ_00098		Asparagine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0LL53
+contig_10	cds	3992	5197	-	GJIHNJ_00099		Peptidase C39-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P3ZNJ8
+contig_10	cds	5499	5816	-	GJIHNJ_00100		Thioredoxin	SO:0001217, UniRef:UniRef50_C0QTY3
+contig_10	cds	5855	6193	-	GJIHNJ_00101		hypothetical protein	
+contig_10	cds	6721	7401	+	GJIHNJ_00102		MnmC-like methyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPZ5
+contig_10	cds	7417	8601	+	GJIHNJ_00103	hlyD	HlyD family efflux transporter periplasmic adaptor subunit	SO:0001217, UniRef:UniRef50_B2UPZ6
+contig_10	cds	8996	9394	-	GJIHNJ_00104		hypothetical protein	
+contig_11	cds	17	526	+	GJIHNJ_00105		hypothetical protein	
+contig_11	cds	536	1132	-	GJIHNJ_00106	ompH	OmpH family outer membrane protein	SO:0001217, UniRef:UniRef50_A0A2N8HG44
+contig_11	cds	1282	2127	+	GJIHNJ_00107		Pantothenate synthetase	SO:0001217, UniRef:UniRef50_B2UND0
+contig_11	cds	2157	2810	+	GJIHNJ_00108	lolD	Lipoprotein-releasing system ATP-binding protein LolD	SO:0001217, UniRef:UniRef50_A0A0P0FZJ3
+contig_11	cds	3229	3825	-	GJIHNJ_00109		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UNC8
+contig_11	cds	3948	4823	+	GJIHNJ_00110		Diadenylate cyclase	SO:0001217, UniRef:UniRef50_A0A858RGE4
+contig_11	cds	4801	4953	+	GJIHNJ_00111		hypothetical protein	
+contig_11	cds	4966	5607	+	GJIHNJ_00112	bioD	ATP-dependent dethiobiotin synthetase BioD	SO:0001217, UniRef:UniRef50_B2UNC5
+contig_11	cds	5802	7970	+	GJIHNJ_00113		beta-N-acetylhexosaminidase	SO:0001217, UniRef:UniRef50_R9I641
+contig_11	cds	7983	9017	-	GJIHNJ_00114		hypothetical protein	
+contig_12	cds	357	1019	-	GJIHNJ_00115		DUF1573 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UM86
+contig_12	cds	1027	1800	-	GJIHNJ_00116		Lipoprotein signal peptidase	SO:0001217, UniRef:UniRef50_B2UM85
+contig_12	cds	1831	4560	-	GJIHNJ_00117		hypothetical protein	PFAM:PF00133.28, PFAM:PF08264.19, PFAM:PF13603.12
+contig_12	cds	4632	5666	-	GJIHNJ_00118		BD-FAE-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HEF4
+contig_12	cds	5663	6733	-	GJIHNJ_00119		Peptidase M28 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8T9J0
+contig_12	cds	6770	8704	-	GJIHNJ_00120		Glycosyl hydrolase family 95 N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NLL5
+contig_13	cds	373	639	-	GJIHNJ_00121		hypothetical protein	PFAM:PF00248.27
+contig_13	cds	829	1491	-	GJIHNJ_00122		hypothetical protein	PFAM:PF00248.27
+contig_13	cds	1534	2613	-	GJIHNJ_00123		Xaa-Pro dipeptidyl-peptidase-like domain-containing protein	SO:0001217, UniRef:UniRef50_H1CXB4
+contig_13	cds	2635	3483	-	GJIHNJ_00124		Glyoxal reductase	SO:0001217, UniRef:UniRef50_F5VY58
+contig_13	cds	3530	4510	-	GJIHNJ_00125		DUF362 domain-containing protein	SO:0001217, UniRef:UniRef50_R7EVC2
+contig_13	cds	4575	4991	-	GJIHNJ_00126		hypothetical protein	
+contig_13	cds	5151	5780	-	GJIHNJ_00127		hypothetical protein	PFAM:PF00155.27
+contig_13	cds	5777	6649	-	GJIHNJ_00128		Hydrogenase	SO:0001217, UniRef:UniRef50_A0A0D8J414
+contig_13	cds	7629	7955	-	GJIHNJ_00129		hypothetical protein	
+contig_13	cds	8057	8260	+	GJIHNJ_00130		hypothetical protein	
+contig_14	cds	34	669	+	GJIHNJ_00131		hypothetical protein	
+contig_14	cds	657	836	+	GJIHNJ_00132		hypothetical protein	
+contig_14	cds	1278	2291	+	GJIHNJ_00133		hypothetical protein	PFAM:PF00266.25
+contig_14	cds	2621	3874	+	GJIHNJ_00134		DUF1015 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1V6H1E6
+contig_14	cds	3894	5465	+	GJIHNJ_00135		D-3-phosphoglycerate dehydrogenase	SO:0001217, UniRef:UniRef50_B2UQ07
+contig_14	cds	5610	6659	+	GJIHNJ_00136		M protein repeat protein	SO:0001217, UniRef:UniRef50_A0A139TTP6
+contig_14	cds	6766	7449	+	GJIHNJ_00137		7-carboxy-7-deazaguanine synthase	SO:0001217, UniRef:UniRef50_A0A6N2V4T0
+contig_14	cds	7541	8239	-	GJIHNJ_00138		Transcription termination factor Rho	SO:0001217, UniRef:UniRef50_A0Z3B4
+contig_15	cds	185	1000	-	GJIHNJ_00139		PA14 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UKP3
+contig_15	cds	1545	2390	+	GJIHNJ_00140		DUF4328 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFP0
+contig_15	cds	2406	3275	-	GJIHNJ_00141		Peptidase M23	SO:0001217, UniRef:UniRef50_B2UME7
+contig_15	cds	3323	4258	-	GJIHNJ_00142		Xylose isomerase-like TIM barrel domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFR4
+contig_15	cds	4273	5061	-	GJIHNJ_00143		3-methyl-2-oxobutanoate hydroxymethyltransferase	SO:0001217, UniRef:UniRef50_A0A1M6EDG2
+contig_15	cds	5083	5592	-	GJIHNJ_00144		2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase	SO:0001217, UniRef:UniRef50_A0A6N2T9M2
+contig_15	cds	5650	6390	-	GJIHNJ_00145		4-hydroxy-tetrahydrodipicolinate reductase	SO:0001217, UniRef:UniRef50_A0A146G9P2
+contig_15	cds	6403	7284	-	GJIHNJ_00146		4-hydroxy-tetrahydrodipicolinate synthase	SO:0001217, UniRef:UniRef50_A0A2E2HP99
+contig_15	cds	7358	8113	-	GJIHNJ_00147		SDR family NAD(P)-dependent oxidoreductase	SO:0001217, UniRef:UniRef50_B2UMF3
+contig_16	cds	709	1827	+	GJIHNJ_00148		hypothetical protein	
+contig_16	cds	1869	2936	-	GJIHNJ_00149		beta-N-acetylhexosaminidase	SO:0001217, UniRef:UniRef50_B2UPP0
+contig_16	cds	2950	3519	-	GJIHNJ_00150		Orotate phosphoribosyltransferase	SO:0001217, UniRef:UniRef50_B2UPP1
+contig_16	cds	3651	4391	+	GJIHNJ_00151		hypothetical protein	PFAM:PF03734.19
+contig_16	cds	4491	7400	+	GJIHNJ_00152		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A6N2S459
+contig_17	cds	250	909	+	GJIHNJ_00153		hypothetical protein	
+contig_17	cds	906	1307	+	GJIHNJ_00154		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAE6T8A9
+contig_17	cds	1316	1768	+	GJIHNJ_00155		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A9P3ZR79
+contig_17	cds	1773	2024	+	GJIHNJ_00156		hypothetical protein	
+contig_17	cds	2343	2819	+	GJIHNJ_00157		hypothetical protein	PFAM:PF01520.23
+contig_17	cds	2826	4337	+	GJIHNJ_00158		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAX0WN73
+contig_17	cds	4352	4633	+	GJIHNJ_00159		hypothetical protein	
+contig_17	cds	4652	6631	+	GJIHNJ_00160		hypothetical protein	
+contig_17	cds	6906	7103	+	GJIHNJ_00161		hypothetical protein	
+contig_18	cds	416	1588	-	GJIHNJ_00162	ruvB	Holliday junction branch migration complex subunit RuvB	SO:0001217, UniRef:UniRef50_B4SDZ7
+contig_18	tRNA	2132	2222	+	GJIHNJ_00163	trnS	tRNA-Ser(gga)	SO:0000269
+contig_18	cds	2223	2414	-	GJIHNJ_00164		hypothetical protein	
+contig_18	cds	2632	3129	+	GJIHNJ_00165		hypothetical protein	
+contig_18	cds	4235	5755	-	GJIHNJ_00166		Peptidase M60 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPI7
+contig_18	cds	6115	7374	+	GJIHNJ_00167		exo-alpha-sialidase	SO:0001217, UniRef:UniRef50_A0A6N2T6I8
+contig_19	cds	1189	1740	+	GJIHNJ_00168		hypothetical protein	
+contig_19	cds	1795	4668	-	GJIHNJ_00169		PD-(D/E)XK endonuclease-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TS24
+contig_19	cds	4890	5807	-	GJIHNJ_00170	eamA	EamA domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULJ7
+contig_19	cds	6146	7657	-	GJIHNJ_00171		hypothetical protein	PFAM:PF07678.20, PFAM:PF17973.7
+contig_20	cds	366	680	+	GJIHNJ_00172		hypothetical protein	
+contig_20	cds	795	1874	+	GJIHNJ_00173	ysdC	Putative aminopeptidase YsdC	SO:0001217, UniRef:UniRef50_A0A2U3LEK1
+contig_20	cds	1886	2944	+	GJIHNJ_00174		Phosphatidylglycerol--prolipoprotein diacylglyceryl transferase	SO:0001217, UniRef:UniRef50_B2UR45
+contig_20	cds	2941	3600	-	GJIHNJ_00175		hypothetical protein	
+contig_20	cds	3972	5255	+	GJIHNJ_00176		Xaa-Pro aminopeptidase	SO:0001217, UniRef:UniRef50_A0A6N2VDT9
+contig_20	cds	5321	6196	+	GJIHNJ_00177		ATP phosphoribosyltransferase	SO:0001217, UniRef:UniRef50_Q1IKB7
+contig_20	cds	6239	6343	+	GJIHNJ_00178		hypothetical protein	
+contig_20	cds	6527	7012	+	GJIHNJ_00179		hypothetical protein	SO:0001217, UniRef:UniRef50_UPI000B8ECFB4
+contig_21	cds	463	2037	-	GJIHNJ_00180		hypothetical protein	PFAM:PF00089.32, PFAM:PF13365.12, PFAM:PF17815.7
+contig_21	cds	2079	3200	-	GJIHNJ_00181		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UPX0
+contig_21	cds	3245	3853	-	GJIHNJ_00182		3-isopropylmalate dehydratase	SO:0001217, UniRef:UniRef50_A0A139SIG0
+contig_21	cds	3873	5294	-	GJIHNJ_00183		3-isopropylmalate dehydratase large subunit	SO:0001217, UniRef:UniRef50_Q9ZND5
+contig_21	cds	5488	6126	-	GJIHNJ_00184		Octanoyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8HF70
+contig_21	cds	6162	7181	-	GJIHNJ_00185		MurNAc-LAA domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HF78
+contig_21	cds	7341	7556	-	GJIHNJ_00186		hypothetical protein	PFAM:PF21096.2
+contig_22	cds	54	848	+	GJIHNJ_00187		hypothetical protein	PFAM:PF00754.31
+contig_22	cds	896	1159	+	GJIHNJ_00188		hypothetical protein	
+contig_22	cds	1275	1622	-	GJIHNJ_00189		50S ribosomal protein L19	SO:0001217, UniRef:UniRef50_A0A9D7DGS3
+contig_22	cds	1732	3270	-	GJIHNJ_00190		TIGR03790 family protein	SO:0001217, UniRef:UniRef50_B2UM94
+contig_22	cds	3437	3859	+	GJIHNJ_00191		Methylmalonyl-CoA epimerase	SO:0001217, UniRef:UniRef50_A0A7V5KVI6
+contig_22	cds	3891	5456	+	GJIHNJ_00192		Carboxyl transferase	SO:0001217, UniRef:UniRef50_B2UM96
+contig_22	cds	5477	5923	+	GJIHNJ_00193		Oxaloacetate decarboxylase gamma chain	SO:0001217, UniRef:UniRef50_B2UM97
+contig_22	cds	5998	6411	+	GJIHNJ_00194		Lipoyl-binding domain-containing protein	SO:0001217, UniRef:UniRef50_K9H2G6
+contig_22	cds	6547	6777	-	GJIHNJ_00195		hypothetical protein	
+contig_22	cds	7045	7503	-	GJIHNJ_00196		hypothetical protein	
+contig_23	cds	4	825	+	GJIHNJ_00197		hypothetical protein	PFAM:PF02142.27, PFAM:PF02786.22, PFAM:PF15632.11
+contig_23	cds	970	1770	-	GJIHNJ_00198		PPM-type phosphatase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HEW0
+contig_23	cds	2091	2486	+	GJIHNJ_00199		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A139TTR3
+contig_23	cds	2537	3286	-	GJIHNJ_00200		Methyltransferase type 11	SO:0001217, UniRef:UniRef50_B2UPH8
+contig_23	cds	3365	3514	+	GJIHNJ_00201		hypothetical protein	
+contig_23	cds	3605	5539	+	GJIHNJ_00202		Glutamine-dependent NAD(+) synthetase	SO:0001217, UniRef:UniRef50_B2UPI0
+contig_23	cds	5607	5942	-	GJIHNJ_00203		Guanidinium exporter	SO:0001217, UniRef:UniRef50_Q60AT6
+contig_23	cds	6256	6969	+	GJIHNJ_00204		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPI2
+contig_24	cds	19	615	+	GJIHNJ_00205		Aldehyde dehydrogenase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A177NMZ1
+contig_24	cds	697	6525	-	GJIHNJ_00206		Autotransporter domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGI3
+contig_24	cds	6728	7480	-	GJIHNJ_00207		Serine acetyltransferase	SO:0001217, UniRef:UniRef50_A0A520LE74
+contig_25	cds	1214	1504	-	GJIHNJ_00208		Co-chaperonin GroES	SO:0001217, UniRef:UniRef50_P61493
+contig_25	cds	1601	3529	-	GJIHNJ_00209	dnaK	Chaperone protein DnaK	SO:0001217, UniRef:UniRef50_Q9KWS7
+contig_25	cds	3834	5801	-	GJIHNJ_00210		Glycosyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8HDA6
+contig_25	cds	5813	6190	+	GJIHNJ_00211		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAP8TAI0
+contig_25	cds	6661	7362	-	GJIHNJ_00212		hypothetical protein	
+contig_26	cds	97	1248	+	GJIHNJ_00213		hypothetical protein	
+contig_26	cds	1290	2543	-	GJIHNJ_00214		SUF system FeS cluster assembly SufBD core domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGG7
+contig_26	cds	2555	3991	-	GJIHNJ_00215	sufB	FeS cluster assembly protein SufB	SO:0001217, UniRef:UniRef50_A0A0P0GFJ0
+contig_26	cds	4015	4773	-	GJIHNJ_00216		putative ABC transporter ATP-binding protein SPy_0285/M5005_Spy0242	SO:0001217, UniRef:UniRef50_Q9A1G5
+contig_26	cds	4789	5229	-	GJIHNJ_00217		Fur family transcriptional regulator, peroxide stress response regulator	SO:0001217, UniRef:UniRef50_A0A1M6PHS0
+contig_26	cds	5385	5648	-	GJIHNJ_00218		Large ribosomal subunit protein bL27	SO:0001217, UniRef:UniRef50_Q5ZS69
+contig_26	cds	5675	6043	-	GJIHNJ_00219		Large ribosomal subunit protein bL21	SO:0001217, UniRef:UniRef50_B2UNV2
+contig_26	cds	6081	6530	+	GJIHNJ_00220	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE	SO:0001217, UniRef:UniRef50_A0A139TQG3
+contig_26	cds	6539	7357	-	GJIHNJ_00221		AB hydrolase-1 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGC5
+contig_27	cds	38	1501	+	GJIHNJ_00222		hypothetical protein	PFAM:PF01757.29, PFAM:PF19040.6
+contig_27	cds	1661	2692	+	GJIHNJ_00223		Glycosyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8HFF9
+contig_27	cds	2859	3092	-	GJIHNJ_00224		EF-hand domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P4DRF2
+contig_27	cds	3216	5081	-	GJIHNJ_00225		RCK C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_K0WS01
+contig_27	tRNA	5321	5406	-	GJIHNJ_00226	trnY	tRNA-Tyr(gta)	SO:0000272
+contig_27	cds	5565	6050	-	GJIHNJ_00227		BFN domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TSH4
+contig_27	cds	6070	6606	-	GJIHNJ_00228		dTDP-3-amino-3,6-dideoxy-alpha-D-galactopyranose 3-N-acetyltransferase	SO:0001217, UniRef:UniRef50_A0A1V4I9T7
+contig_27	cds	6727	7329	-	GJIHNJ_00229		hypothetical protein	
+contig_28	cds	41	874	-	GJIHNJ_00230		Peptidyl-prolyl cis-trans isomerase	SO:0001217, UniRef:UniRef50_A0A1H6LP26
+contig_28	cds	1013	1600	-	GJIHNJ_00231		Phosphoribosylglycinamide formyltransferase	SO:0001217, UniRef:UniRef50_K9ST52
+contig_28	cds	1682	2791	+	GJIHNJ_00232		Aminopeptidase	SO:0001217, UniRef:UniRef50_A0A139TVT4
+contig_28	cds	2788	3639	+	GJIHNJ_00233		Calcineurin-like phosphoesterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBG1
+contig_28	cds	3658	5385	+	GJIHNJ_00234		RCK N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBG0
+contig_28	cds	5392	6063	+	GJIHNJ_00235		TatD-related deoxyribonuclease	SO:0001217, UniRef:UniRef50_B2URL7
+contig_28	cds	6710	6973	-	GJIHNJ_00236		hypothetical protein	
+contig_29	cds	17	499	+	GJIHNJ_00237		hypothetical protein	
+contig_29	cds	553	2751	-	GJIHNJ_00238		VWFA domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULT6
+contig_29	cds	2748	4730	-	GJIHNJ_00239		Aerotolerance regulator N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HEA4
+contig_29	cds	4769	5713	-	GJIHNJ_00240		Peptidase M28 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HE91
+contig_29	cds	5733	6617	-	GJIHNJ_00241		Transcriptional regulator	SO:0001217, UniRef:UniRef50_A0A2N8HEC2
+contig_29	cds	6729	7211	-	GJIHNJ_00242		hypothetical protein	
+contig_30	cds	33	707	+	GJIHNJ_00243		argininosuccinate synthase	SO:0001217, UniRef:UniRef50_A0A4Q3TWA8
+contig_30	cds	809	2368	+	GJIHNJ_00244		Sulfatase N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAX0WIP0
+contig_30	cds	2455	3693	+	GJIHNJ_00245		SAM-dependent MTase RsmB/NOP-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGN2
+contig_30	cds	3746	4510	+	GJIHNJ_00246		Triosephosphate isomerase	SO:0001217, UniRef:UniRef50_Q7VC41
+contig_30	cds	4658	5341	+	GJIHNJ_00247		Prepilin-type N-terminal cleavage/methylation domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPC3
+contig_30	cds	5472	6083	+	GJIHNJ_00248		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UPC4
+contig_30	cds	6486	6989	-	GJIHNJ_00249		hypothetical protein	
+contig_31	cds	17	124	+	GJIHNJ_00250		hypothetical protein	
+contig_31	cds	174	1199	-	GJIHNJ_00251		ATP-grasp domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQ32
+contig_31	cds	1329	2486	-	GJIHNJ_00252		N-acetylhexosamine 1-kinase	SO:0001217, UniRef:UniRef50_A0A6N2UVY2
+contig_31	cds	2519	3571	-	GJIHNJ_00253		GTPase Obg	SO:0001217, UniRef:UniRef50_A0A848WQT0
+contig_31	cds	4032	4151	-	GJIHNJ_00254		hypothetical protein	
+contig_31	cds	4431	5054	+	GJIHNJ_00255		FHA domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NL19
+contig_31	cds	5079	5627	-	GJIHNJ_00256		Methylated-DNA--protein-cysteine methyltransferase	SO:0001217, UniRef:UniRef50_K0AYG2
+contig_31	cds	5813	6685	+	GJIHNJ_00257		GH16 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFC7
+contig_32	cds	771	1067	+	GJIHNJ_00258		hypothetical protein	
+contig_32	tRNA	1240	1313	-	GJIHNJ_00259	trnR	tRNA-Arg(cct)	SO:0001036
+contig_32	cds	1362	2669	-	GJIHNJ_00260		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A139TUF6
+contig_32	cds	2742	3149	-	GJIHNJ_00261		hypothetical protein	
+contig_32	cds	3342	3857	+	GJIHNJ_00262		hypothetical protein	
+contig_32	cds	4141	4509	+	GJIHNJ_00263		hypothetical protein	PFAM:PF00805.28, PFAM:PF13576.12, PFAM:PF13599.12
+contig_32	cds	4525	4833	+	GJIHNJ_00264		hypothetical protein	
+contig_32	cds	4848	5048	+	GJIHNJ_00265		hypothetical protein	
+contig_32	cds	5120	5860	-	GJIHNJ_00266		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TV45
+contig_32	cds	5841	6608	-	GJIHNJ_00267		hypothetical protein	
+contig_32	cds	6621	7055	-	GJIHNJ_00268		Class I SAM-dependent methyltransferase	SO:0001217, UniRef:UniRef50_A0A3E2VCV5
+contig_33	cds	261	1271	-	GJIHNJ_00269		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UQC4
+contig_33	cds	1712	4390	+	GJIHNJ_00270		histidine kinase	SO:0001217, UniRef:UniRef50_B2UQC5
+contig_33	cds	4404	5102	+	GJIHNJ_00271		DNA-binding response regulator	SO:0001217, UniRef:UniRef50_A0A512M844
+contig_33	cds	5255	6034	+	GJIHNJ_00272		TonB-dependent receptor-like beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TSY1
+contig_34	cds	608	1993	+	GJIHNJ_00273	mepA	Multidrug export protein MepA	SO:0001217, UniRef:UniRef50_B2UN20
+contig_34	cds	2207	3787	+	GJIHNJ_00274		Glycosyl hydrolase family 13 catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_F8WZ44
+contig_34	cds	3857	4309	-	GJIHNJ_00275		YhcH/YjgK/YiaL family protein	SO:0001217, UniRef:UniRef50_B2UN18
+contig_34	cds	4543	5028	+	GJIHNJ_00276		HTH merR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1G0YZH1
+contig_34	cds	5191	5748	-	GJIHNJ_00277		Flavodoxin family protein	SO:0001217, UniRef:UniRef50_A0A0F5EY28
+contig_34	cds	5945	6712	-	GJIHNJ_00278		Carboxymuconolactone decarboxylase-like domain-containing protein	SO:0001217, UniRef:UniRef50_K5Y474
+contig_34	cds	6771	7016	-	GJIHNJ_00279		hypothetical protein	PFAM:PF03992.22
+contig_35	cds	48	425	+	GJIHNJ_00280		hypothetical protein	
+contig_35	cds	526	1758	+	GJIHNJ_00281		Major facilitator superfamily (MFS) profile domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HAL5
+contig_35	cds	1770	2687	-	GJIHNJ_00282	lysR	Transcriptional regulator, LysR family	SO:0001217, UniRef:UniRef50_B2UQK7
+contig_35	cds	2818	3933	+	GJIHNJ_00283		3'-phosphate/5'-hydroxy nucleic acid ligase	SO:0001217, UniRef:UniRef50_A0A6N2V7J5
+contig_35	cds	4006	6249	-	GJIHNJ_00284		Peptidase M60 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQK5
+contig_35	cds	6389	6904	+	GJIHNJ_00285		Transmembrane protein	SO:0001217, UniRef:UniRef50_A0AAP8T8N3
+contig_36	cds	3	443	+	GJIHNJ_00286		hypothetical protein	
+contig_36	cds	553	1875	-	GJIHNJ_00287		UDP-glucose 6-dehydrogenase	SO:0001217, UniRef:UniRef50_A0A554J623
+contig_36	cds	2060	3049	+	GJIHNJ_00288		Malate dehydrogenase	SO:0001217, UniRef:UniRef50_A0A117IC77
+contig_36	cds	3193	5343	+	GJIHNJ_00289		CBM6 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UKY6
+contig_36	cds	5443	6747	-	GJIHNJ_00290		hypothetical protein	
+contig_37	cds	95	565	+	GJIHNJ_00291		Acetyltransferase	SO:0001217, UniRef:UniRef50_A0A7U9SFY1
+contig_37	cds	667	921	+	GJIHNJ_00292		Small ribosomal subunit protein uS15	SO:0001217, UniRef:UniRef50_B2A3A2
+contig_37	cds	1802	3946	+	GJIHNJ_00293		Polyribonucleotide nucleotidyltransferase	SO:0001217, UniRef:UniRef50_B3DZ86
+contig_37	cds	4230	5564	+	GJIHNJ_00294		HlyC/CorC family transporter	SO:0001217, UniRef:UniRef50_B2UNA8
+contig_37	cds	6005	6517	-	GJIHNJ_00295		hypothetical protein	
+contig_38	cds	89	628	+	GJIHNJ_00296		DUF5103 domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULD9
+contig_38	cds	648	1340	+	GJIHNJ_00297		DUF1573 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UN31
+contig_38	cds	1655	2197	-	GJIHNJ_00298		Lipoprotein	SO:0001217, UniRef:UniRef50_B2ULD7
+contig_38	cds	2319	5105	-	GJIHNJ_00299		non-specific serine/threonine protein kinase	SO:0001217, UniRef:UniRef50_A0A6N2RKJ6
+contig_38	cds	5312	6082	-	GJIHNJ_00300	parA	ParA family protein	SO:0001217, UniRef:UniRef50_A0A967L5N8
+contig_38	cds	6245	6709	-	GJIHNJ_00301		hypothetical protein	PFAM:PF03781.22
+contig_39	cds	4	1497	+	GJIHNJ_00302		hypothetical protein	PFAM:PF00005.33, PFAM:PF01061.29
+contig_39	cds	1551	1982	+	GJIHNJ_00303		hypothetical protein	
+contig_39	cds	2000	3886	+	GJIHNJ_00304		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A9P4DSL9
+contig_39	cds	3975	4709	+	GJIHNJ_00305		L,D-TPase catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQR3
+contig_39	cds	4916	5581	-	GJIHNJ_00306		RRM domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TMD8
+contig_40	cds	23	1312	-	GJIHNJ_00307		Diaminopimelate decarboxylase	SO:0001217, UniRef:UniRef50_A0A5E6MHZ6
+contig_40	cds	1316	2428	-	GJIHNJ_00308		AI-2E family transporter	SO:0001217, UniRef:UniRef50_A0A1H6LWM5
+contig_40	cds	2488	3153	-	GJIHNJ_00309		Hydrolase	SO:0001217, UniRef:UniRef50_A0A2N8HFM6
+contig_40	cds	3306	4610	+	GJIHNJ_00310		Amino acid-amine transport protein	SO:0001217, UniRef:UniRef50_A0A2N8HFB2
+contig_40	cds	4652	5434	-	GJIHNJ_00311		Thiazole synthase	SO:0001217, UniRef:UniRef50_A0AAN0S2Q0
+contig_40	cds	5540	6181	-	GJIHNJ_00312		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A2N8HFF7
+contig_40	cds	6236	6628	-	GJIHNJ_00313		hypothetical protein	
+contig_41	tRNA	1519	1594	-	GJIHNJ_00314	trnA	tRNA-Ala(cgc)	SO:0000254
+contig_41	cds	1889	2962	-	GJIHNJ_00315	surA	Chaperone SurA	SO:0001217, UniRef:UniRef50_A0A6N2RGE9
+contig_41	cds	2987	4081	-	GJIHNJ_00316		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A0S8JJ07
+contig_41	cds	4107	5189	-	GJIHNJ_00317	pilT	Twitching motility protein PilT	SO:0001217, UniRef:UniRef50_A0A918TUW5
+contig_41	cds	5545	5889	-	GJIHNJ_00318		t-SNARE coiled-coil-like y domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HEF3
+contig_41	cds	5889	6335	-	GJIHNJ_00319		Phage holin family protein	SO:0001217, UniRef:UniRef50_B2ULW3
+contig_41	cds	6326	6550	-	GJIHNJ_00320		hypothetical protein	
+contig_42	cds	90	434	+	GJIHNJ_00321		hypothetical protein	
+contig_42	cds	509	730	+	GJIHNJ_00322		DNA-directed RNA polymerase subunit omega	SO:0001217, UniRef:UniRef50_A0AAE2WJN6
+contig_42	cds	845	1303	+	GJIHNJ_00323		SsrA-binding protein	SO:0001217, UniRef:UniRef50_B4DCN7
+contig_42	cds	1490	2053	-	GJIHNJ_00324	yprB	YprB ribonuclease H-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TRH6
+contig_42	cds	2134	2598	+	GJIHNJ_00325		Putative tRNA (cytidine(34)-2'-O)-methyltransferase	SO:0001217, UniRef:UniRef50_A0A1V6FJ84
+contig_42	cds	2570	2704	+	GJIHNJ_00326		hypothetical protein	
+contig_42	cds	3061	4203	-	GJIHNJ_00327		Citrate synthase	SO:0001217, UniRef:UniRef50_A0A2V5MQZ5
+contig_42	cds	4276	4944	-	GJIHNJ_00328		Peptidase M22 glycoprotease	SO:0001217, UniRef:UniRef50_B2ULK5
+contig_42	cds	5069	5977	+	GJIHNJ_00329		M50 family metallopeptidase	SO:0001217, UniRef:UniRef50_A0A9P3ZQ22
+contig_42	cds	6039	6323	-	GJIHNJ_00330		hypothetical protein	
+contig_42	cds	6298	6528	-	GJIHNJ_00331		hypothetical protein	
+contig_43	cds	131	1045	-	GJIHNJ_00332		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAP8NJL7
+contig_43	cds	1054	2004	-	GJIHNJ_00333		DUF3857 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NK23
+contig_43	cds	2189	4510	+	GJIHNJ_00334		Ribonuclease R	SO:0001217, UniRef:UniRef50_B2UQL2
+contig_43	cds	4815	5153	+	GJIHNJ_00335		Cupin 2 conserved barrel domain protein	SO:0001217, UniRef:UniRef50_B2UQL1
+contig_43	cds	5313	5870	-	GJIHNJ_00336		Corrinoid adenosyltransferase	SO:0001217, UniRef:UniRef50_B2UQL0
+contig_43	cds	5867	6430	-	GJIHNJ_00337		hypothetical protein	
+contig_44	cds	23	181	+	GJIHNJ_00338		hypothetical protein	
+contig_44	cds	194	1060	+	GJIHNJ_00339		RDD family protein	SO:0001217, UniRef:UniRef50_A0AAP8NLK1
+contig_44	cds	1127	1906	+	GJIHNJ_00340		Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase	SO:0001217, UniRef:UniRef50_B2ULY0
+contig_44	cds	1911	2612	+	GJIHNJ_00341		Phosphoglycolate phosphatase	SO:0001217, UniRef:UniRef50_A0A6N2TDR7
+contig_44	cds	2768	4021	-	GJIHNJ_00342	rmuC	DNA recombination protein RmuC	SO:0001217, UniRef:UniRef50_B2ULX8
+contig_44	cds	4038	6380	-	GJIHNJ_00343		peptidoglycan glycosyltransferase	SO:0001217, UniRef:UniRef50_A0A6N2TDW3
+contig_45	cds	469	1458	-	GJIHNJ_00344		UDP-glucose 4-epimerase	SO:0001217, UniRef:UniRef50_A0A950RM00
+contig_45	cds	1741	3120	+	GJIHNJ_00345		Ribosomal RNA small subunit methyltransferase A	SO:0001217, UniRef:UniRef50_B2UR67
+contig_45	cds	3107	3568	+	GJIHNJ_00346		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UR68
+contig_45	cds	3760	4023	+	GJIHNJ_00347		Transcriptional regulator	SO:0001217, UniRef:UniRef50_A0AAE2WMH1
+contig_45	cds	4080	4901	+	GJIHNJ_00348		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UR70
+contig_45	cds	5157	6329	-	GJIHNJ_00349		Multidrug-efflux transporter	SO:0001217, UniRef:UniRef50_B2UR72
+contig_46	cds	9	386	+	GJIHNJ_00350		hypothetical protein	
+contig_46	cds	526	1179	-	GJIHNJ_00351		Ribulose-phosphate 3-epimerase	SO:0001217, UniRef:UniRef50_A0A2E4AD63
+contig_46	cds	1204	3777	-	GJIHNJ_00352		Leucine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A934VKY7
+contig_46	cds	3947	5425	+	GJIHNJ_00353		hypothetical protein	
+contig_46	cds	5949	6362	-	GJIHNJ_00354		hypothetical protein	
+contig_47	cds	538	2829	+	GJIHNJ_00355		Alpha-1,3-galactosidase B	SO:0001217, UniRef:UniRef50_B2UNU8
+contig_47	cds	3034	4494	+	GJIHNJ_00356		Glycosyltransferase RgtA/B/C/D-like domain-containing protein	SO:0001217, UniRef:UniRef50_B2UNU7
+contig_47	cds	4546	5472	+	GJIHNJ_00357		Polyphosphate kinase 2 family protein	SO:0001217, UniRef:UniRef50_A0A5C1B1U3
+contig_47	cds	5577	6029	-	GJIHNJ_00358		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A1C7PET5
+contig_48	cds	267	2927	+	GJIHNJ_00359		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A2N8HGC8
+contig_48	cds	2946	4289	+	GJIHNJ_00360		Nudix hydrolase domain-containing protein	SO:0001217, UniRef:UniRef50_B2UNT5
+contig_48	cds	4505	5254	+	GJIHNJ_00361		HTH deoR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGA6
+contig_48	cds	5314	5457	-	GJIHNJ_00362		hypothetical protein	
+contig_48	cds	5451	5600	-	GJIHNJ_00363		hypothetical protein	PFAM:PF13508.13
+contig_49	cds	14	139	+	GJIHNJ_00364		hypothetical protein	
+contig_49	cds	149	670	+	GJIHNJ_00365		hypothetical protein	
+contig_49	cds	637	1392	+	GJIHNJ_00366		hypothetical protein	
+contig_49	cds	1467	2138	-	GJIHNJ_00367		Demethylmenaquinone methyltransferase	SO:0001217, UniRef:UniRef50_A0A520M918
+contig_49	tRNA	2203	2277	-	GJIHNJ_00368	trnH	tRNA-His(gtg)	SO:0000262
+contig_49	cds	2488	2754	+	GJIHNJ_00369		hypothetical protein	
+contig_49	cds	2894	3673	+	GJIHNJ_00370		hypothetical protein	SO:0001217, UniRef:UniRef50_B2ULA3
+contig_49	cds	3717	4541	-	GJIHNJ_00371		Diaminopimelate epimerase	SO:0001217, UniRef:UniRef50_B2ULA2
+contig_49	cds	4601	6058	-	GJIHNJ_00372		Primosomal protein N'	SO:0001217, UniRef:UniRef50_A0A1W9LHJ1
+contig_50	cds	48	341	+	GJIHNJ_00373		hypothetical protein	
+contig_50	cds	346	1305	+	GJIHNJ_00374		Peptidase M28 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TPC8
+contig_50	cds	1324	2514	-	GJIHNJ_00375		Major facilitator superfamily MFS_1	SO:0001217, UniRef:UniRef50_B2UL78
+contig_50	cds	2628	4025	-	GJIHNJ_00376		RNA polymerase sigma-54 factor	SO:0001217, UniRef:UniRef50_A0A139TPA2
+contig_50	cds	4166	4876	+	GJIHNJ_00377		SGNH hydrolase-type esterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NLU5
+contig_50	cds	5361	6041	+	GJIHNJ_00378	phzF	PhzF family phenazine biosynthesis protein	SO:0001217, UniRef:UniRef50_A2RKD4
+contig_51	cds	1658	1912	+	GJIHNJ_00379		hypothetical protein	
+contig_51	cds	1918	2526	+	GJIHNJ_00380	hisH	Imidazole glycerol phosphate synthase subunit HisH	SO:0001217, UniRef:UniRef50_B2UL24
+contig_51	cds	2922	3206	-	GJIHNJ_00381		Small ribosomal subunit protein bS6	SO:0001217, UniRef:UniRef50_B2UL25
+contig_51	cds	3642	4511	-	GJIHNJ_00382		hypothetical protein	
+contig_51	cds	4531	4791	-	GJIHNJ_00383		hypothetical protein	
+contig_51	cds	4952	5362	-	GJIHNJ_00384		Thioredoxin-like fold domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2TZN2
+contig_52	cds	648	2645	-	GJIHNJ_00385		beta-N-acetylhexosaminidase	SO:0001217, UniRef:UniRef50_A0A6N2R1D5
+contig_52	cds	2867	3661	+	GJIHNJ_00386		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A139TPV8
+contig_52	cds	3831	5618	+	GJIHNJ_00387		CBS domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HG28
+contig_52	cds	5834	6070	-	GJIHNJ_00388		hypothetical protein	
+contig_53	cds	12	1511	+	GJIHNJ_00389		hypothetical protein	
+contig_53	cds	1508	2245	+	GJIHNJ_00390		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TU98
+contig_53	cds	2331	4826	+	GJIHNJ_00391		Tail tape measure protein	SO:0001217, UniRef:UniRef50_A0AA49E2M6
+contig_53	cds	4869	5486	-	GJIHNJ_00392		hypothetical protein	PFAM:PF14237.11
+contig_53	cds	5559	5765	+	GJIHNJ_00393		hypothetical protein	
+contig_54	cds	14	586	+	GJIHNJ_00394		hypothetical protein	PFAM:PF03099.24, PFAM:PF21948.1
+contig_54	cds	602	1591	+	GJIHNJ_00395		L-glyceraldehyde 3-phosphate reductase	SO:0001217, UniRef:UniRef50_A0A4Y6UQW3
+contig_54	cds	1723	3951	+	GJIHNJ_00396		Putative K(+)-stimulated pyrophosphate-energized sodium pump	SO:0001217, UniRef:UniRef50_A0A933E9A2
+contig_54	cds	4306	5226	+	GJIHNJ_00397		hypothetical protein	SO:0001217, UniRef:UniRef50_B2ULG3
+contig_54	cds	5242	5856	-	GJIHNJ_00398		hypothetical protein	
+contig_55	cds	222	653	+	GJIHNJ_00399	exbD	Biopolymer transporter ExbD	SO:0001217, UniRef:UniRef50_B2UMS2
+contig_55	cds	673	1437	+	GJIHNJ_00400	tonB	TonB C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFS6
+contig_55	cds	1701	2210	-	GJIHNJ_00401		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMS0
+contig_55	cds	2158	2421	-	GJIHNJ_00402		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMR9
+contig_55	cds	2501	3133	-	GJIHNJ_00403		Lipoprotein	SO:0001217, UniRef:UniRef50_A0AAP8T9K3
+contig_55	cds	3240	3545	-	GJIHNJ_00404		hypothetical protein	PFAM:PF00216.26, PFAM:PF18291.6
+contig_55	cds	3630	4646	+	GJIHNJ_00405		Ribonuclease	SO:0001217, UniRef:UniRef50_A0A2V5MZ56
+contig_55	cds	4651	5169	-	GJIHNJ_00406	rlpA	putative endolytic peptidoglycan transglycosylase RlpA	SO:0001217, UniRef:UniRef50_A0A9D2AGQ0
+contig_55	cds	5416	6045	-	GJIHNJ_00407		hypothetical protein	
+contig_56	cds	159	416	+	GJIHNJ_00408		hypothetical protein	
+contig_56	cds	572	1498	-	GJIHNJ_00409		ABC transporter permease	SO:0001217, UniRef:UniRef50_B2UP32
+contig_56	cds	1598	2545	+	GJIHNJ_00410		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UP33
+contig_56	cds	2625	3674	+	GJIHNJ_00411		Protein kinase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HC13
+contig_56	cds	3801	5264	-	GJIHNJ_00412		Tryptophanase/L-cysteine desulfhydrase, PLP-dependent	SO:0001217, UniRef:UniRef50_A0A376CNZ6
+contig_56	cds	5418	6011	+	GJIHNJ_00413		Peptidase M15C domain-containing protein	SO:0001217, UniRef:UniRef50_B2UP36
+contig_57	cds	5	205	+	GJIHNJ_00414		hypothetical protein	
+contig_57	cds	379	870	-	GJIHNJ_00415		Phosphoribosyl-AMP cyclohydrolase	SO:0001217, UniRef:UniRef50_A0A961AUT4
+contig_57	cds	957	1925	+	GJIHNJ_00416		DNA polymerase III, delta' subunit	SO:0001217, UniRef:UniRef50_A0A139TTB4
+contig_57	cds	1984	2502	-	GJIHNJ_00417		Uracil-DNA glycosylase-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TTJ5
+contig_57	cds	2515	3321	-	GJIHNJ_00418		Peptidase C51 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPH4
+contig_57	cds	3831	5306	-	GJIHNJ_00419		hypothetical protein	
+contig_57	cds	5607	5918	-	GJIHNJ_00420		hypothetical protein	
+contig_58	cds	207	791	-	GJIHNJ_00421		DOMON-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9D1V9Y6
+contig_58	cds	872	1537	+	GJIHNJ_00422		Alpha/beta hydrolase	SO:0001217, UniRef:UniRef50_B2UL17
+contig_58	cds	1553	2275	-	GJIHNJ_00423	epsI	Methanolan biosynthesis EpsI domain-containing protein	SO:0001217, UniRef:UniRef50_B2UL18
+contig_58	cds	2290	3237	-	GJIHNJ_00424		Exosortase/archaeosortase family protein	SO:0001217, UniRef:UniRef50_A0A2N8HD29
+contig_58	cds	3239	4252	+	GJIHNJ_00425		Ribose-phosphate pyrophosphokinase	SO:0001217, UniRef:UniRef50_A0A1G1KSL1
+contig_58	cds	4386	4991	+	GJIHNJ_00426		Large ribosomal subunit protein bL25	SO:0001217, UniRef:UniRef50_B2UL21
+contig_58	cds	5216	5398	-	GJIHNJ_00427		hypothetical protein	
+contig_59	cds	767	2857	-	GJIHNJ_00428		hypothetical protein	
+contig_59	cds	2951	3115	-	GJIHNJ_00429		hypothetical protein	
+contig_59	cds	3401	3595	-	GJIHNJ_00430		hypothetical protein	
+contig_59	cds	3677	3892	-	GJIHNJ_00431		hypothetical protein	
+contig_59	cds	4235	5194	-	GJIHNJ_00432		hypothetical protein	
+contig_59	cds	5251	5568	-	GJIHNJ_00433		hypothetical protein	
+contig_60	cds	265	942	-	GJIHNJ_00434		M23 family metallopeptidase	SO:0001217, UniRef:UniRef50_A0A928DLS2
+contig_60	cds	1080	3209	+	GJIHNJ_00435		Alpha-l-fucosidase	SO:0001217, UniRef:UniRef50_A0A1H6K9M6
+contig_60	cds	3799	4557	-	GJIHNJ_00436		Prepilin-type N-terminal cleavage/methylation domain-containing protein	SO:0001217, UniRef:UniRef50_B2UNC1
+contig_60	cds	4610	4891	+	GJIHNJ_00437		hypothetical protein	
+contig_60	cds	4750	5562	-	GJIHNJ_00438		Ribonuclease PH	SO:0001217, UniRef:UniRef50_Q92SK2
+contig_61	tRNA	322	398	-	GJIHNJ_00439	trnP	tRNA-Pro(ggg)	SO:0000268
+contig_61	cds	501	1544	+	GJIHNJ_00440		N-acetyl-gamma-glutamyl-phosphate reductase	SO:0001217, UniRef:UniRef50_A0A1M6JFF7
+contig_61	cds	1578	2831	+	GJIHNJ_00441	argJ	Arginine biosynthesis bifunctional protein ArgJ	SO:0001217, UniRef:UniRef50_B4CZS9
+contig_61	cds	2843	3343	+	GJIHNJ_00442	ykgJ	YkgJ family cysteine cluster protein	SO:0001217, UniRef:UniRef50_B2UKZ8
+contig_61	cds	3481	4623	-	GJIHNJ_00443		hypothetical protein	PFAM:PF08238.18, PFAM:PF13174.12
+contig_61	cds	4754	5779	-	GJIHNJ_00444	ideS	Ig protease IdeS domain-containing protein	SO:0001217, UniRef:UniRef50_B2UL00
+contig_62	cds	171	617	+	GJIHNJ_00445	exbD	Biopolymer transporter ExbD	SO:0001217, UniRef:UniRef50_A0A2S7U124
+contig_62	cds	614	3046	+	GJIHNJ_00446		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0AAP8NNJ5
+contig_62	cds	3070	4863	+	GJIHNJ_00447		peptidoglycan glycosyltransferase	SO:0001217, UniRef:UniRef50_A0AAP8NNL3
+contig_62	cds	4910	5656	+	GJIHNJ_00448		Inositol-1-monophosphatase	SO:0001217, UniRef:UniRef50_A0A0N7IE90
+contig_63	cds	442	579	+	GJIHNJ_00449		hypothetical protein	
+contig_63	cds	750	1484	-	GJIHNJ_00450		tRNA pseudouridine synthase B	SO:0001217, UniRef:UniRef50_A0A858RSA4
+contig_63	cds	1481	2494	-	GJIHNJ_00451	recJ	Phosphoesterase RecJ domain protein	SO:0001217, UniRef:UniRef50_B2UQ51
+contig_63	cds	2582	2749	-	GJIHNJ_00452		hypothetical protein	
+contig_63	cds	2941	3792	+	GJIHNJ_00453		Calcineurin-like phosphoesterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P4DRL5
+contig_63	cds	3906	4880	-	GJIHNJ_00454		Glycosyltransferase family 8 protein	SO:0001217, UniRef:UniRef50_A0A2N8HFK0
+contig_63	cds	4903	5745	-	GJIHNJ_00455		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFG7
+contig_64	cds	9	407	+	GJIHNJ_00456		hypothetical protein	PFAM:PF13472.12
+contig_64	cds	492	884	+	GJIHNJ_00457		hypothetical protein	
+contig_64	cds	829	2280	+	GJIHNJ_00458		hypothetical protein	PFAM:PF13088.12
+contig_64	cds	2291	3652	-	GJIHNJ_00459		Ankyrin repeats (3 copies)	SO:0001217, UniRef:UniRef50_A0AAE6W263
+contig_64	cds	4130	5029	+	GJIHNJ_00460		HAD family hydrolase	SO:0001217, UniRef:UniRef50_A0A2N8HCU9
+contig_64	cds	5065	5247	+	GJIHNJ_00461		hypothetical protein	
+contig_65	cds	17	1780	+	GJIHNJ_00462		hypothetical protein	PFAM:PF00754.31, PFAM:PF21774.3, PFAM:PF21809.3
+contig_65	cds	1867	2526	-	GJIHNJ_00463		Peptidase S54 rhomboid domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAE2WN43
+contig_65	cds	2754	3800	+	GJIHNJ_00464		Putative substrate-binding protein of aliphatic sulfonate ABC transporter	SO:0001217, UniRef:UniRef50_B2UND5
+contig_65	cds	3797	4585	+	GJIHNJ_00465		Sugar ABC transporter ATPase	SO:0001217, UniRef:UniRef50_A0A4Q0SG56
+contig_65	cds	4582	5373	+	GJIHNJ_00466		ABC transmembrane type-1 domain-containing protein	SO:0001217, UniRef:UniRef50_Q6MFB0
+contig_65	cds	5434	5679	-	GJIHNJ_00467		hypothetical protein	
+contig_66	cds	316	1671	-	GJIHNJ_00468		UDP-N-acetylmuramoylalanine--D-glutamate ligase	SO:0001217, UniRef:UniRef50_A0A7Y2U727
+contig_66	cds	1684	2787	-	GJIHNJ_00469		Phospho-N-acetylmuramoyl-pentapeptide-transferase	SO:0001217, UniRef:UniRef50_B2UPL5
+contig_66	cds	2793	4166	-	GJIHNJ_00470		UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase	SO:0001217, UniRef:UniRef50_B2UPL4
+contig_66	cds	4189	5694	-	GJIHNJ_00471		UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase	SO:0001217, UniRef:UniRef50_A0A1C7PCW7
+contig_67	cds	241	1362	+	GJIHNJ_00472	ychF	Ribosome-binding ATPase YchF	SO:0001217, UniRef:UniRef50_P37518
+contig_67	cds	1438	2523	+	GJIHNJ_00473		Aminomethyltransferase	SO:0001217, UniRef:UniRef50_A0A368BGX9
+contig_67	cds	2594	2974	+	GJIHNJ_00474		Glycine cleavage system H protein	SO:0001217, UniRef:UniRef50_A7HQX9
+contig_67	cds	3070	5709	+	GJIHNJ_00475		Glycine dehydrogenase (decarboxylating) 1	SO:0001217, UniRef:UniRef50_Q88P65
+contig_68	cds	19	648	+	GJIHNJ_00476		hypothetical protein	PFAM:PF07719.23, PFAM:PF13176.12, PFAM:PF13424.12, PFAM:PF13428.12, PFAM:PF14559.12
+contig_68	cds	1246	1566	+	GJIHNJ_00477		hypothetical protein	
+contig_68	cds	1860	2186	-	GJIHNJ_00478		hypothetical protein	
+contig_68	cds	2328	3692	-	GJIHNJ_00479		hypothetical protein	PFAM:PF01336.31, PFAM:PF13742.12
+contig_68	cds	3696	5618	-	GJIHNJ_00480		2-acyl-glycerophospho-ethanolamine acyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8HC80
+contig_69	cds	519	3128	-	GJIHNJ_00481		DNA topoisomerase	SO:0001217, UniRef:UniRef50_A0A6N2V1Y8
+contig_69	cds	3411	3803	+	GJIHNJ_00482		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A139TU14
+contig_69	cds	3872	5485	-	GJIHNJ_00483		uroporphyrinogen-III C-methyltransferase	SO:0001217, UniRef:UniRef50_A0A2F0A2W3
+contig_70	cds	289	1101	+	GJIHNJ_00484		hypothetical protein	
+contig_70	cds	1336	2931	-	GJIHNJ_00485		LL-diaminopimelate aminotransferase	SO:0001217, UniRef:UniRef50_Q18T09
+contig_70	cds	2994	4289	+	GJIHNJ_00486		Enolase	SO:0001217, UniRef:UniRef50_A0A2K9P2I5
+contig_70	cds	4318	4686	+	GJIHNJ_00487		Septum formation initiator family protein	SO:0001217, UniRef:UniRef50_B2URC3
+contig_70	cds	4802	5698	-	GJIHNJ_00488		hypothetical protein	
+contig_71	cds	315	1355	+	GJIHNJ_00489		hypothetical protein	PFAM:PF01266.30
+contig_71	cds	1440	2315	+	GJIHNJ_00490		Rhomboid family protein	SO:0001217, UniRef:UniRef50_B2UQ86
+contig_71	cds	2389	3924	+	GJIHNJ_00491		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1G0XN01
+contig_71	cds	4036	4689	-	GJIHNJ_00492		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFJ2
+contig_71	cds	5076	5708	-	GJIHNJ_00493		hypothetical protein	PFAM:PF01053.26
+contig_72	cds	144	1199	+	GJIHNJ_00494		hypothetical protein	
+contig_72	cds	1212	2093	+	GJIHNJ_00495		DUF5106 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2S7C4
+contig_72	cds	2210	2908	-	GJIHNJ_00496		Pirin family protein	SO:0001217, UniRef:UniRef50_A0A0P0GHQ9
+contig_72	cds	3756	4067	-	GJIHNJ_00497		hypothetical protein	
+contig_72	cds	4131	4718	-	GJIHNJ_00498		hypothetical protein	
+contig_73	cds	1970	2746	+	GJIHNJ_00499		MFS transporter	SO:0001217, UniRef:UniRef50_A0A1H6L2J9
+contig_73	cds	2757	4295	+	GJIHNJ_00500		Sialate O-acetylesterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2R4B4
+contig_73	cds	4317	5294	+	GJIHNJ_00501		hypothetical protein	PFAM:PF13472.12
+contig_74	cds	5	613	+	GJIHNJ_00502		hypothetical protein	PFAM:PF06968.18
+contig_74	cds	717	2603	+	GJIHNJ_00503		Sulfatase-like hydrolase/transferase	SO:0001217, UniRef:UniRef50_A0A9P3ZPS6
+contig_74	cds	2666	3823	-	GJIHNJ_00504		Peptidase M43 pregnancy-associated plasma-A domain-containing protein	SO:0001217, UniRef:UniRef50_B2UR60
+contig_74	cds	4037	4909	-	GJIHNJ_00505		hypothetical protein	
+contig_75	cds	105	302	+	GJIHNJ_00506		hypothetical protein	
+contig_75	cds	316	1302	+	GJIHNJ_00507		DegT/DnrJ/EryC1/StrS aminotransferase family protein	SO:0001217, UniRef:UniRef50_B2URB3
+contig_75	cds	1429	2064	+	GJIHNJ_00508		DUF624 domain-containing protein	SO:0001217, UniRef:UniRef50_B2URB4
+contig_75	cds	2102	3154	-	GJIHNJ_00509		Band 7 domain	SO:0001217, UniRef:UniRef50_A0A1C7P987
+contig_75	cds	3478	4284	+	GJIHNJ_00510		hypothetical protein	
+contig_75	cds	4281	4790	+	GJIHNJ_00511		Lipocalin family protein	SO:0001217, UniRef:UniRef50_B2URB7
+contig_75	cds	5137	5475	-	GJIHNJ_00512		hypothetical protein	
+contig_76	cds	237	530	+	GJIHNJ_00513		hypothetical protein	
+contig_76	cds	857	1189	+	GJIHNJ_00514		hypothetical protein	
+contig_76	cds	1684	1857	+	GJIHNJ_00515		hypothetical protein	
+contig_76	cds	1886	3835	+	GJIHNJ_00516		Glycoside hydrolase family 97 protein	SO:0001217, UniRef:UniRef50_B2UKX0
+contig_76	cds	3985	4953	-	GJIHNJ_00517		TraB/GumN family protein	SO:0001217, UniRef:UniRef50_B2UKW9
+contig_76	cds	5194	5436	-	GJIHNJ_00518		hypothetical protein	PFAM:PF00162.24
+contig_77	cds	1335	2462	-	GJIHNJ_00519		hypothetical protein	PFAM:PF14520.12
+contig_77	cds	2459	3571	-	GJIHNJ_00520		2-deoxystreptamine N-acetyl-D-glucosaminyltransferase	SO:0001217, UniRef:UniRef50_A0A6N2R5C2
+contig_77	cds	3568	5010	-	GJIHNJ_00521		hypothetical protein	
+contig_78	cds	447	1451	-	GJIHNJ_00522		Mce/MlaD domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HED1
+contig_78	cds	1470	2288	-	GJIHNJ_00523	cysA	Sulfate/thiosulfate import ATP-binding protein CysA	SO:0001217, UniRef:UniRef50_A0A6N2RHC3
+contig_78	cds	2304	3104	-	GJIHNJ_00524		ABC transporter permease	SO:0001217, UniRef:UniRef50_B2ULV9
+contig_78	cds	3180	4586	-	GJIHNJ_00525		CN hydrolase domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULV8
+contig_78	cds	4842	5090	-	GJIHNJ_00526		hypothetical protein	
+contig_79	cds	4	609	+	GJIHNJ_00527		hypothetical protein	PFAM:PF00728.28
+contig_79	cds	731	2146	+	GJIHNJ_00528		Cysteine--tRNA ligase	SO:0001217, UniRef:UniRef50_B1ZSX8
+contig_79	cds	2151	2486	+	GJIHNJ_00529		Cupin 2 conserved barrel domain protein	SO:0001217, UniRef:UniRef50_B2UQX1
+contig_79	cds	2486	3400	+	GJIHNJ_00530	eamA	EamA domain-containing protein	SO:0001217, UniRef:UniRef50_R9JC62
+contig_79	cds	3593	5389	-	GJIHNJ_00531		Glycosyl transferase family 2	SO:0001217, UniRef:UniRef50_A0A918TRW9
+contig_80	cds	7	1110	+	GJIHNJ_00532		hypothetical protein	PFAM:PF05746.21
+contig_80	cds	1124	2737	+	GJIHNJ_00533		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A2N8HDQ9
+contig_80	cds	2617	3039	-	GJIHNJ_00534		hypothetical protein	
+contig_80	cds	3125	5227	+	GJIHNJ_00535		oligopeptidase A	SO:0001217, UniRef:UniRef50_A0A1H6L7U6
+contig_81	cds	6	155	+	GJIHNJ_00536		hypothetical protein	
+contig_81	cds	207	851	+	GJIHNJ_00537		Glycerol-3-phosphate acyltransferase	SO:0001217, UniRef:UniRef50_B2UQ95
+contig_81	cds	853	1863	+	GJIHNJ_00538		hypothetical protein	PFAM:PF02558.23, PFAM:PF07479.19, PFAM:PF20618.3
+contig_81	cds	1921	2355	+	GJIHNJ_00539		hypothetical protein	
+contig_81	cds	2496	3314	+	GJIHNJ_00540		DUF5667 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFI6
+contig_81	cds	3386	4447	+	GJIHNJ_00541		hypothetical protein	PFAM:PF04055.27
+contig_81	cds	4284	5099	-	GJIHNJ_00542		hypothetical protein	
+contig_82	cds	23	592	+	GJIHNJ_00543		hypothetical protein	
+contig_82	cds	606	1625	+	GJIHNJ_00544		Thioredoxin domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HD14
+contig_82	cds	1676	2488	+	GJIHNJ_00545	zupT	Zinc transporter ZupT	SO:0001217, UniRef:UniRef50_Q72WF3
+contig_82	cds	2785	3735	+	GJIHNJ_00546		hypothetical protein	
+contig_82	cds	3810	4889	-	GJIHNJ_00547		ATP-dependent 6-phosphofructokinase	SO:0001217, UniRef:UniRef50_B2UL30
+contig_82	cds	4934	5293	-	GJIHNJ_00548		hypothetical protein	
+contig_83	cds	199	816	+	GJIHNJ_00549		hypothetical protein	
+contig_83	cds	1736	2836	+	GJIHNJ_00550		Tyr recombinase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HCH8
+contig_83	cds	2907	4844	-	GJIHNJ_00551		Biosynthetic arginine decarboxylase	SO:0001217, UniRef:UniRef50_A0A4Q2XFX6
+contig_83	cds	4868	5251	-	GJIHNJ_00552		hypothetical protein	PFAM:PF00278.28
+contig_84	cds	58	1380	+	GJIHNJ_00553		hypothetical protein	
+contig_84	cds	1439	2518	-	GJIHNJ_00554	rlmN	putative dual-specificity RNA methyltransferase RlmN	SO:0001217, UniRef:UniRef50_A0A512MG51
+contig_84	cds	2537	3385	-	GJIHNJ_00555	ftsY	Signal recognition particle receptor FtsY	SO:0001217, UniRef:UniRef50_A0A2F0A4W4
+contig_84	cds	3400	4284	-	GJIHNJ_00556	nusB	Transcription antitermination protein NusB	SO:0001217, UniRef:UniRef50_A0A2N8HGA1
+contig_84	cds	4313	4801	-	GJIHNJ_00557		6,7-dimethyl-8-ribityllumazine synthase	SO:0001217, UniRef:UniRef50_A0A1T4YRJ7
+contig_84	cds	4821	5261	-	GJIHNJ_00558		GTP cyclohydrolase II	SO:0001217, UniRef:UniRef50_A0A7V5CA96
+contig_85	cds	567	1310	-	GJIHNJ_00559		Glucosamine-6-phosphate deaminase	SO:0001217, UniRef:UniRef50_A0A517NEU6
+contig_85	cds	1496	2677	+	GJIHNJ_00560		hypothetical protein	PFAM:PF05175.20, PFAM:PF17785.7
+contig_85	cds	3009	3290	+	GJIHNJ_00561		KH domain protein	SO:0001217, UniRef:UniRef50_A0A139TVE5
+contig_85	cds	3306	5252	-	GJIHNJ_00562		hypothetical protein	
+contig_86	cds	81	374	+	GJIHNJ_00563		hypothetical protein	PFAM:PF03989.18
+contig_86	cds	401	1066	+	GJIHNJ_00564		LUD domain-containing protein	SO:0001217, UniRef:UniRef50_B2URM7
+contig_86	cds	1070	2341	+	GJIHNJ_00565		Collagenase	SO:0001217, UniRef:UniRef50_K1LS15
+contig_86	cds	2410	2682	-	GJIHNJ_00566		hypothetical protein	
+contig_86	cds	2823	5225	-	GJIHNJ_00567		hypothetical protein	
+contig_87	cds	52	1653	+	GJIHNJ_00568		Alpha-galactosidase	SO:0001217, UniRef:UniRef50_A0AAE6TAB0
+contig_87	cds	1992	2216	-	GJIHNJ_00569		hypothetical protein	
+contig_87	cds	2416	2679	-	GJIHNJ_00570		Large ribosomal subunit protein bL28	SO:0001217, UniRef:UniRef50_B2URC9
+contig_87	cds	3122	4123	+	GJIHNJ_00571		enoyl-[acyl-carrier-protein] reductase	SO:0001217, UniRef:UniRef50_A0A6N2VFT7
+contig_87	cds	4466	4810	-	GJIHNJ_00572		hypothetical protein	
+contig_87	cds	4795	5247	-	GJIHNJ_00573		hypothetical protein	PFAM:PF22640.1
+contig_88	cds	135	1145	-	GJIHNJ_00574		Polyprenyl synthetase	SO:0001217, UniRef:UniRef50_B2ULN0
+contig_88	cds	1348	2568	+	GJIHNJ_00575		Pyridinium-3,5-bisthiocarboxylic acid mononucleotide nickel insertion protein	SO:0001217, UniRef:UniRef50_B2ULM9
+contig_88	cds	2540	3355	+	GJIHNJ_00576	larE	ATP-dependent sacrificial sulfur transferase LarE	SO:0001217, UniRef:UniRef50_A0A9P4DRU3
+contig_88	cds	3352	4107	+	GJIHNJ_00577	purE	PurE domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TRQ2
+contig_88	cds	4143	5030	-	GJIHNJ_00578		hypothetical protein	
+contig_89	cds	63	911	+	GJIHNJ_00579		hypothetical protein	
+contig_89	cds	908	2500	+	GJIHNJ_00580		FAD-binding protein	SO:0001217, UniRef:UniRef50_A0A1H9IKK6
+contig_89	cds	2741	3100	+	GJIHNJ_00581		hypothetical protein	
+contig_89	cds	3097	3354	+	GJIHNJ_00582		hypothetical protein	
+contig_89	cds	3519	3929	+	GJIHNJ_00583		N5-carboxyaminoimidazole ribonucleotide mutase	SO:0001217, UniRef:UniRef50_B2ULR5
+contig_89	cds	3956	4489	+	GJIHNJ_00584	pyrR	Bifunctional protein PyrR	SO:0001217, UniRef:UniRef50_B2ULR4
+contig_89	cds	4673	4816	-	GJIHNJ_00585		hypothetical protein	
+contig_89	cds	4931	5122	-	GJIHNJ_00586		hypothetical protein	
+contig_90	cds	80	928	+	GJIHNJ_00587		Enolase	SO:0001217, UniRef:UniRef50_A0A351YC04
+contig_90	cds	1044	2594	+	GJIHNJ_00588		Tat pathway signal sequence domain protein	SO:0001217, UniRef:UniRef50_A0A139TP07
+contig_90	cds	2595	3284	-	GJIHNJ_00589		SWIM-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HAD6
+contig_90	cds	3386	4843	+	GJIHNJ_00590		Argininosuccinate lyase	SO:0001217, UniRef:UniRef50_Q2LT96
+contig_91	cds	53	1237	+	GJIHNJ_00591		dTDP-4-amino-4,6-dideoxygalactose transaminase	SO:0001217, UniRef:UniRef50_A0A7Z0Q4P7
+contig_91	cds	1234	1734	+	GJIHNJ_00592		N-acetyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TQA5
+contig_91	cds	1731	2669	+	GJIHNJ_00593		Glycosyltransferases	SO:0001217, UniRef:UniRef50_A0A6N2R946
+contig_91	cds	2696	3034	+	GJIHNJ_00594		Transporter	SO:0001217, UniRef:UniRef50_B2UNW6
+contig_91	cds	3027	3371	+	GJIHNJ_00595	eamA	EamA domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TQ83
+contig_91	cds	3485	4465	-	GJIHNJ_00596		hypothetical protein	
+contig_91	cds	4642	5079	-	GJIHNJ_00597		hypothetical protein	
+contig_92	cds	9	260	+	GJIHNJ_00598		hypothetical protein	PFAM:PF00152.25
+contig_92	cds	611	1162	-	GJIHNJ_00599		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UKU6
+contig_92	cds	2078	2533	-	GJIHNJ_00600		hypothetical protein	
+contig_92	cds	2646	2903	+	GJIHNJ_00601		hypothetical protein	
+contig_92	cds	2786	3949	-	GJIHNJ_00602		8-amino-7-oxononanoate synthase	SO:0001217, UniRef:UniRef50_B2UKU4
+contig_92	cds	3973	5073	-	GJIHNJ_00603		Ketosynthase family 3 (KS3) domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HES0
+contig_93	cds	32	442	+	GJIHNJ_00604		hypothetical protein	
+contig_93	cds	439	1611	+	GJIHNJ_00605		Cytochrome b561 bacterial/Ni-hydrogenase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HDP6
+contig_93	cds	1633	2178	+	GJIHNJ_00606		Hydrogenase maturation protease	SO:0001217, UniRef:UniRef50_A0A2N8HDM9
+contig_93	cds	2171	2512	+	GJIHNJ_00607	hypA	Hydrogenase maturation factor HypA	SO:0001217, UniRef:UniRef50_A0A1C7PCT5
+contig_93	cds	2637	3584	+	GJIHNJ_00608		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UPR4
+contig_93	cds	3681	4082	-	GJIHNJ_00609		DUF4870 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPR5
+contig_93	cds	4269	5000	+	GJIHNJ_00610		NlpC/P60 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P3ZMP5
+contig_94	cds	140	847	+	GJIHNJ_00611		hypothetical protein	
+contig_94	cds	881	1501	+	GJIHNJ_00612		hypothetical protein	
+contig_94	cds	1548	1991	+	GJIHNJ_00613		hypothetical protein	
+contig_94	cds	2005	2436	+	GJIHNJ_00614		DUF3574 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8T8P7
+contig_94	cds	2535	2783	+	GJIHNJ_00615		hypothetical protein	
+contig_94	cds	3037	3273	+	GJIHNJ_00616		hypothetical protein	
+contig_94	cds	3623	5002	-	GJIHNJ_00617		hypothetical protein	PFAM:PF16874.11
+contig_95	cds	143	739	+	GJIHNJ_00618		N-acetyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_R2QIC3
+contig_95	cds	814	1458	-	GJIHNJ_00619		Translation initiation factor 2	SO:0001217, UniRef:UniRef50_A0A139TV51
+contig_95	cds	1463	3988	-	GJIHNJ_00620	ftsK	DNA translocase FtsK	SO:0001217, UniRef:UniRef50_A0A2N8HDG4
+contig_96	cds	114	362	+	GJIHNJ_00621		hypothetical protein	
+contig_96	cds	421	615	-	GJIHNJ_00622		Translation initiation factor IF-1	SO:0001217, UniRef:UniRef50_A0A535D6K9
+contig_96	cds	1174	1602	+	GJIHNJ_00623		Large ribosomal subunit protein uL13	SO:0001217, UniRef:UniRef50_Q8G424
+contig_96	cds	1617	2012	+	GJIHNJ_00624		Small ribosomal subunit protein uS9	SO:0001217, UniRef:UniRef50_A9EYT5
+contig_96	cds	2242	2679	-	GJIHNJ_00625		Ribosomal RNA large subunit methyltransferase H	SO:0001217, UniRef:UniRef50_B2URH6
+contig_96	cds	2686	4182	-	GJIHNJ_00626		Excinuclease ABC C subunit domain protein	SO:0001217, UniRef:UniRef50_B2URH7
+contig_96	cds	4641	4961	-	GJIHNJ_00627		hypothetical protein	
+contig_97	cds	40	1122	-	GJIHNJ_00628		tRNA N6-adenosine threonylcarbamoyltransferase	SO:0001217, UniRef:UniRef50_B2UQZ0
+contig_97	cds	1146	2516	-	GJIHNJ_00629	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX	SO:0001217, UniRef:UniRef50_Q833M7
+contig_97	cds	2558	3214	-	GJIHNJ_00630		ATP-dependent Clp protease proteolytic subunit	SO:0001217, UniRef:UniRef50_C4Z1T6
+contig_97	cds	3337	4647	-	GJIHNJ_00631		Trigger factor	SO:0001217, UniRef:UniRef50_B2UQZ3
+contig_98	cds	296	520	+	GJIHNJ_00632		hypothetical protein	
+contig_98	cds	1222	1833	+	GJIHNJ_00633		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A139TRK3
+contig_98	cds	1948	3306	-	GJIHNJ_00634	rimO	Ribosomal protein uS12 methylthiotransferase RimO	SO:0001217, UniRef:UniRef50_A0A257M730
+contig_98	cds	3333	4769	-	GJIHNJ_00635		NfeD-like C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_B2UM00
+contig_99	cds	93	1226	+	GJIHNJ_00636		hypothetical protein	
+contig_99	cds	1329	2888	+	GJIHNJ_00637		AsmA-like C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2TGP6
+contig_99	cds	2902	3126	+	GJIHNJ_00638		S1-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAE2WJE7
+contig_99	cds	3291	3899	-	GJIHNJ_00639	recR	Recombination protein RecR	SO:0001217, UniRef:UniRef50_B2UKM6
+contig_99	cds	3892	4341	-	GJIHNJ_00640		Tat pathway signal sequence domain protein	SO:0001217, UniRef:UniRef50_A0A139TRR8
+contig_99	cds	4429	4824	-	GJIHNJ_00641		hypothetical protein	PFAM:PF02801.28
+contig_100	cds	269	565	+	GJIHNJ_00642		hypothetical protein	
+contig_100	cds	1664	2701	-	GJIHNJ_00643		Cytochrome d ubiquinol oxidase, subunit II	SO:0001217, UniRef:UniRef50_B2UM68
+contig_100	cds	2724	4103	-	GJIHNJ_00644		Cytochrome bd ubiquinol oxidase subunit 1	SO:0001217, UniRef:UniRef50_A0A6M2A233
+contig_100	cds	4256	4726	-	GJIHNJ_00645		L,D-TPase catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NMR5
+contig_100	cds	4753	4950	-	GJIHNJ_00646		hypothetical protein	
+contig_101	cds	1	1182	+	GJIHNJ_00647		hypothetical protein	PFAM:PF02965.22
+contig_101	cds	1200	1976	+	GJIHNJ_00648		Threonine/serine exporter-like N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_B2UNQ9
+contig_101	cds	1973	2476	+	GJIHNJ_00649	thrE	Threonine/Serine exporter ThrE domain-containing protein	SO:0001217, UniRef:UniRef50_F9Z8S6
+contig_101	tRNA	2571	2645	+	GJIHNJ_00650	trnQ	tRNA-Gln(ttg)	SO:0000261
+contig_101	cds	2686	2784	-	GJIHNJ_00651		hypothetical protein	
+contig_101	cds	2904	4232	+	GJIHNJ_00652		Homoserine dehydrogenase	SO:0001217, UniRef:UniRef50_A0A1M6KMG8
+contig_102	cds	407	1618	-	GJIHNJ_00653	ftsA	Cell division protein FtsA	SO:0001217, UniRef:UniRef50_B2ULV3
+contig_102	cds	1734	2339	-	GJIHNJ_00654		Peptidoglycan endopeptidase	SO:0001217, UniRef:UniRef50_A0A2N8HEN0
+contig_102	cds	2374	4335	-	GJIHNJ_00655		Phosphoglucomutase	SO:0001217, UniRef:UniRef50_A0A0P0G3X5
+contig_102	cds	4440	4883	-	GJIHNJ_00656		ABC transporter	SO:0001217, UniRef:UniRef50_A0A259BH22
+contig_103	cds	1	543	+	GJIHNJ_00657		hypothetical protein	PFAM:PF09976.15, PFAM:PF13174.12, PFAM:PF13432.12
+contig_103	cds	1165	1791	-	GJIHNJ_00658	tetR	Transcriptional regulator, TetR family	SO:0001217, UniRef:UniRef50_B2UQZ9
+contig_103	cds	1924	4869	-	GJIHNJ_00659		Efflux RND transporter permease subunit	SO:0001217, UniRef:UniRef50_A0A2N8HAZ6
+contig_104	cds	49	1506	-	GJIHNJ_00660		Bifunctional metallophosphatase/5'-nucleotidase	SO:0001217, UniRef:UniRef50_A0AAP8T8N0
+contig_104	cds	1549	2070	-	GJIHNJ_00661	rlpA	putative endolytic peptidoglycan transglycosylase RlpA	SO:0001217, UniRef:UniRef50_B2UQM0
+contig_104	cds	2190	2777	+	GJIHNJ_00662		hypothetical protein	PFAM:PF01513.26
+contig_104	cds	2782	3006	+	GJIHNJ_00663		hypothetical protein	
+contig_104	cds	3230	3457	+	GJIHNJ_00664		Large ribosomal subunit protein uL24	SO:0001217, UniRef:UniRef50_P56049
+contig_104	cds	3524	4105	+	GJIHNJ_00665		Large ribosomal subunit protein uL5	SO:0001217, UniRef:UniRef50_A0A2A2Y6I3
+contig_104	cds	4118	4519	+	GJIHNJ_00666		Small ribosomal subunit protein uS8	SO:0001217, UniRef:UniRef50_Q9Z9K0
+contig_104	cds	4523	4873	-	GJIHNJ_00667		hypothetical protein	
+contig_105	cds	111	278	+	GJIHNJ_00668		hypothetical protein	
+contig_105	cds	641	1615	-	GJIHNJ_00669		Type-4 uracil-DNA glycosylase	SO:0001217, UniRef:UniRef50_B2UP19
+contig_105	cds	2554	3180	+	GJIHNJ_00670		hypothetical protein	PFAM:PF06725.17
+contig_105	cds	3268	3906	+	GJIHNJ_00671		hypothetical protein	PFAM:PF00633.29, PFAM:PF00730.31
+contig_105	cds	3999	4790	+	GJIHNJ_00672		MotA/TolQ/ExbB proton channel family protein	SO:0001217, UniRef:UniRef50_A0A928DKN1
+contig_106	cds	25	1335	+	GJIHNJ_00673		hypothetical protein	
+contig_106	cds	1428	2135	-	GJIHNJ_00674		TrkA-N domain protein	SO:0001217, UniRef:UniRef50_B2UQA5
+contig_106	cds	2143	3891	-	GJIHNJ_00675		H(+)-transporting two-sector ATPase	SO:0001217, UniRef:UniRef50_B2UQA4
+contig_106	cds	3945	4145	-	GJIHNJ_00676		hypothetical protein	
+contig_106	cds	4135	4725	-	GJIHNJ_00677		hypothetical protein	
+contig_107	cds	78	359	+	GJIHNJ_00678		hypothetical protein	
+contig_107	cds	414	1205	+	GJIHNJ_00679		hypothetical protein	
+contig_107	cds	1618	1785	+	GJIHNJ_00680		hypothetical protein	SO:0001217, UniRef:UniRef50_UPI0013E8EE7C
+contig_107	cds	1917	2228	+	GJIHNJ_00681		hypothetical protein	
+contig_107	cds	2225	2605	+	GJIHNJ_00682		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A139TUH1
+contig_107	cds	2714	3613	+	GJIHNJ_00683		hypothetical protein	
+contig_107	cds	3629	4846	+	GJIHNJ_00684		hypothetical protein	PFAM:PF12705.13
+contig_108	cds	179	664	+	GJIHNJ_00685		hypothetical protein	
+contig_108	cds	706	1980	-	GJIHNJ_00686		Histidine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A934VM45
+contig_108	cds	2468	3208	+	GJIHNJ_00687	hypB	Hydrogenase accessory protein HypB	SO:0001217, UniRef:UniRef50_A0A2G7GHI5
+contig_108	cds	3036	3734	-	GJIHNJ_00688		hypothetical protein	
+contig_108	cds	3786	4694	-	GJIHNJ_00689		hypothetical protein	
+contig_109	cds	135	611	+	GJIHNJ_00690		hypothetical protein	
+contig_109	cds	668	1543	+	GJIHNJ_00691		hypothetical protein	
+contig_109	cds	2428	2541	+	GJIHNJ_00692		hypothetical protein	
+contig_109	cds	2617	3576	-	GJIHNJ_00693	htrA	Serine protease Do-like HtrA	SO:0001217, UniRef:UniRef50_A0A6N2SAJ1
+contig_109	cds	3762	4433	-	GJIHNJ_00694		Transmembrane protein	SO:0001217, UniRef:UniRef50_A0A9P3ZP50
+contig_109	cds	4449	4826	-	GJIHNJ_00695		hypothetical protein	PFAM:PF04545.22, PFAM:PF08281.18
+contig_110	cds	13	156	+	GJIHNJ_00696		hypothetical protein	
+contig_110	cds	273	2279	+	GJIHNJ_00697		1,4-alpha-glucan branching enzyme	SO:0001217, UniRef:UniRef50_A0A428JRD2
+contig_110	cds	2406	2786	-	GJIHNJ_00698		hypothetical protein	PFAM:PF08308.17
+contig_110	cds	2801	3220	-	GJIHNJ_00699	sufE	Fe-S metabolism protein SufE	SO:0001217, UniRef:UniRef50_A0A918TMX2
+contig_110	cds	3254	4210	-	GJIHNJ_00700		hypothetical protein	PFAM:PF00185.30, PFAM:PF02729.26
+contig_110	cds	4274	4789	-	GJIHNJ_00701		hypothetical protein	
+contig_111	cds	89	1903	+	GJIHNJ_00702		Cytochrome c assembly protein domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NLD7
+contig_111	cds	2492	3448	+	GJIHNJ_00703		Acyltransferase	SO:0001217, UniRef:UniRef50_A0AAE6W2L9
+contig_111	cds	3494	4786	-	GJIHNJ_00704		hypothetical protein	
+contig_112	cds	22	468	+	GJIHNJ_00705		hypothetical protein	PFAM:PF02397.22
+contig_112	cds	666	1865	+	GJIHNJ_00706		Galactokinase	SO:0001217, UniRef:UniRef50_A0A2N8HAS3
+contig_112	cds	1875	4163	+	GJIHNJ_00707		Sodium/solute symporter	SO:0001217, UniRef:UniRef50_A0A9P3ZR41
+contig_112	cds	4085	4243	-	GJIHNJ_00708		hypothetical protein	
+contig_112	cds	4373	4720	-	GJIHNJ_00709		hypothetical protein	PFAM:PF13361.12, PFAM:PF13538.12
+contig_113	cds	277	552	+	GJIHNJ_00710		hypothetical protein	
+contig_113	cds	1028	2512	+	GJIHNJ_00711		Glutamate/gamma-aminobutyrate antiporter	SO:0001217, UniRef:UniRef50_I8XRW7
+contig_113	cds	2505	3446	+	GJIHNJ_00712		Glutaminase 1	SO:0001217, UniRef:UniRef50_P77454
+contig_113	cds	3675	4085	-	GJIHNJ_00713		N-acetyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_K5BSZ1
+contig_114	cds	203	352	+	GJIHNJ_00714		hypothetical protein	
+contig_114	cds	349	516	+	GJIHNJ_00715		hypothetical protein	SO:0001217, UniRef:UniRef50_UPI0013E8EE7C
+contig_114	cds	613	1029	+	GJIHNJ_00716		hypothetical protein	
+contig_114	cds	1026	1241	+	GJIHNJ_00717		hypothetical protein	SO:0001217, UniRef:UniRef50_UPI001C060CEF
+contig_114	cds	1252	1647	+	GJIHNJ_00718		hypothetical protein	
+contig_114	cds	1695	2519	+	GJIHNJ_00719		hypothetical protein	
+contig_114	cds	2594	3613	+	GJIHNJ_00720		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAP8NJG8
+contig_114	cds	3634	4773	+	GJIHNJ_00721		DUF2800 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NJ54
+contig_115	cds	54	245	+	GJIHNJ_00722		hypothetical protein	
+contig_115	cds	258	851	+	GJIHNJ_00723		DUF2589 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQV4
+contig_115	cds	866	1096	+	GJIHNJ_00724		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UQV5
+contig_115	cds	1093	1446	+	GJIHNJ_00725		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UQV6
+contig_115	cds	1464	1784	-	GJIHNJ_00726		DUF3820 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQV7
+contig_115	cds	1781	2485	-	GJIHNJ_00727		AB hydrolase-1 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQV8
+contig_115	cds	2502	3107	-	GJIHNJ_00728		UPF0056 membrane protein	SO:0001217, UniRef:UniRef50_A0A139TUX7
+contig_115	cds	3302	3877	-	GJIHNJ_00729		DUF5103 domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULD9
+contig_115	cds	3877	4758	-	GJIHNJ_00730		hypothetical protein	
+contig_116	cds	171	1565	-	GJIHNJ_00731		Dihydrolipoyl dehydrogenase	SO:0001217, UniRef:UniRef50_A0A0P0GHA0
+contig_116	cds	1712	3112	-	GJIHNJ_00732		5-methylthioadenosine/S-adenosylhomocysteine deaminase	SO:0001217, UniRef:UniRef50_B8DKS6
+contig_116	cds	3116	3784	+	GJIHNJ_00733		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TPG9
+contig_116	cds	4037	4612	-	GJIHNJ_00734		hypothetical protein	PFAM:PF00754.31, PFAM:PF22633.2
+contig_117	cds	321	1061	+	GJIHNJ_00735		hypothetical protein	
+contig_117	cds	1530	2105	+	GJIHNJ_00736		hypothetical protein	
+contig_117	cds	2135	3334	-	GJIHNJ_00737		2-amino-3-ketobutyrate coenzyme A ligase	SO:0001217, UniRef:UniRef50_A0A083ZUJ6
+contig_117	cds	4183	4620	-	GJIHNJ_00738		hypothetical protein	PFAM:PF00293.34
+contig_118	cds	83	1216	-	GJIHNJ_00739		Xaa-Pro dipeptidyl-peptidase-like domain-containing protein	SO:0001217, UniRef:UniRef50_B2VJ26
+contig_118	cds	1355	2407	-	GJIHNJ_00740		Alpha/beta hydrolase family protein	SO:0001217, UniRef:UniRef50_A0A7W7SI08
+contig_118	cds	2530	3570	-	GJIHNJ_00741		NADP-dependent oxidoreductase domain-containing protein	SO:0001217, UniRef:UniRef50_R9LZJ4
+contig_118	cds	3633	4607	+	GJIHNJ_00742	adaA	Bifunctional transcriptional activator/DNA repair enzyme AdaA	SO:0001217, UniRef:UniRef50_A0A1A7KG88
+contig_119	cds	198	1838	-	GJIHNJ_00743		protein-secreting ATPase	SO:0001217, UniRef:UniRef50_A0A3M1GPM1
+contig_119	cds	2050	3054	-	GJIHNJ_00744		hypothetical protein	PFAM:PF01207.24
+contig_119	cds	3316	3825	-	GJIHNJ_00745	ylbF	YlbF family regulator	SO:0001217, UniRef:UniRef50_B2ULM1
+contig_119	cds	3982	4650	-	GJIHNJ_00746		hypothetical protein	PFAM:PF00155.27
+contig_120	cds	533	4114	-	GJIHNJ_00747		L-glutamate gamma-semialdehyde dehydrogenase	SO:0001217, UniRef:UniRef50_A0A142XXZ1
+contig_120	cds	4273	4626	-	GJIHNJ_00748		hypothetical protein	
+contig_121	cds	4	1821	+	GJIHNJ_00749		hypothetical protein	
+contig_121	cds	2028	3233	-	GJIHNJ_00750		Tetraacyldisaccharide 4'-kinase	SO:0001217, UniRef:UniRef50_A0A1C7P9C4
+contig_121	cds	3265	3984	-	GJIHNJ_00751		hypothetical protein	PFAM:PF02591.20, PFAM:PF24481.2
+contig_122	cds	223	429	+	GJIHNJ_00752		hypothetical protein	
+contig_122	cds	498	1655	-	GJIHNJ_00753		Bifunctional chorismate mutase/prephenate dehydratase	SO:0001217, UniRef:UniRef50_B2UL67
+contig_122	cds	2028	2999	-	GJIHNJ_00754		Pseudouridine synthase	SO:0001217, UniRef:UniRef50_A0A3R7RC19
+contig_122	cds	3016	3795	-	GJIHNJ_00755		Nif3-like dinuclear metal center hexameric protein	SO:0001217, UniRef:UniRef50_B2UL65
+contig_122	cds	3809	4561	-	GJIHNJ_00756		hypothetical protein	
+contig_123	cds	139	1866	+	GJIHNJ_00757		OPT family oligopeptide transporter	SO:0001217, UniRef:UniRef50_A0A2N8HBD9
+contig_123	cds	2241	2705	+	GJIHNJ_00758		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_B2URG1
+contig_123	cds	2863	4521	-	GJIHNJ_00759		hypothetical protein	PFAM:PF05089.18, PFAM:PF12972.12
+contig_124	cds	125	1606	+	GJIHNJ_00760		hypothetical protein	
+contig_125	cds	318	4229	-	GJIHNJ_00761		DUF5110 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A8E2D736
+contig_126	cds	783	2360	-	GJIHNJ_00762		Glycine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A1H2FR97
+contig_126	cds	2444	3106	-	GJIHNJ_00763		DUF218 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UMN5
+contig_126	cds	3151	3930	-	GJIHNJ_00764		CAAX prenyl protease-related protein	SO:0001217, UniRef:UniRef50_A0A2N8HBN5
+contig_126	cds	3944	4516	-	GJIHNJ_00765		hypothetical protein	PFAM:PF00155.27
+contig_127	cds	426	1592	+	GJIHNJ_00766		hypothetical protein	
+contig_127	cds	1576	2592	-	GJIHNJ_00767		Phosphate-binding protein	SO:0001217, UniRef:UniRef50_A0A651E8Z3
+contig_127	cds	2741	3523	+	GJIHNJ_00768	pstB	Phosphate import ATP-binding protein PstB 2	SO:0001217, UniRef:UniRef50_Q5FM17
+contig_127	cds	3565	4356	+	GJIHNJ_00769	phoU	PhoU domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HEM0
+contig_128	cds	1016	2851	+	GJIHNJ_00770	bipA	Large ribosomal subunit assembly factor BipA	SO:0001217, UniRef:UniRef50_A0A2D5MRL6
+contig_128	cds	3237	4235	-	GJIHNJ_00771		Fructose-bisphosphate aldolase	SO:0001217, UniRef:UniRef50_I0IIK7
+contig_129	cds	1004	2551	-	GJIHNJ_00772		Glucose-6-phosphate isomerase	SO:0001217, UniRef:UniRef50_A0A2D8Z3T8
+contig_129	cds	2567	3655	-	GJIHNJ_00773		Sel1 domain protein repeat-containing protein	SO:0001217, UniRef:UniRef50_B2UNS3
+contig_129	cds	3751	4326	-	GJIHNJ_00774		hypothetical protein	
+contig_130	cds	23	406	+	GJIHNJ_00775		hypothetical protein	
+contig_130	cds	431	2098	-	GJIHNJ_00776		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBM4
+contig_130	cds	2185	2880	-	GJIHNJ_00777		Pyridoxal phosphate homeostasis protein	SO:0001217, UniRef:UniRef50_A0A1C7P8Y9
+contig_130	cds	2891	3454	-	GJIHNJ_00778		YqgE/AlgH family protein	SO:0001217, UniRef:UniRef50_B2UMM6
+contig_130	cds	3563	4420	-	GJIHNJ_00779		hypothetical protein	PFAM:PF03734.19
+contig_131	cds	9	719	-	GJIHNJ_00780		Phosphoribosylaminoimidazole-succinocarboxamide synthase	SO:0001217, UniRef:UniRef50_Q88U22
+contig_131	cds	951	1844	+	GJIHNJ_00781		hypothetical protein	
+contig_131	cds	1864	2784	+	GJIHNJ_00782		hypothetical protein	PFAM:PF01272.25, PFAM:PF03449.20
+contig_131	cds	3273	4340	-	GJIHNJ_00783		hypothetical protein	PFAM:PF02779.29, PFAM:PF02780.25, PFAM:PF22613.1
+contig_132	cds	109	441	+	GJIHNJ_00784		hypothetical protein	
+contig_132	cds	1038	1508	-	GJIHNJ_00785		HTH marR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBU0
+contig_132	tRNA	1744	1821	+	GJIHNJ_00786	trnD	tRNA-Asp(gtc)	SO:0000256
+contig_132	cds	2130	3131	+	GJIHNJ_00787		Dihydroorotase	SO:0001217, UniRef:UniRef50_A9WK73
+contig_132	cds	3223	3852	+	GJIHNJ_00788		hypothetical protein	PFAM:PF00753.33
+contig_133	cds	7	123	+	GJIHNJ_00789		hypothetical protein	
+contig_133	cds	443	1486	+	GJIHNJ_00790	cbiM	Cobalamin biosynthesis protein CbiM	SO:0001217, UniRef:UniRef50_A0A2M6ZLW3
+contig_133	cds	1495	2307	+	GJIHNJ_00791	cbiQ	Cobalt ECF transporter T component CbiQ	SO:0001217, UniRef:UniRef50_A0A2N8HB94
+contig_133	cds	2304	3074	+	GJIHNJ_00792		Putative ABC transporter ATP-binding protein GSU1281	SO:0001217, UniRef:UniRef50_Q74DN5
+contig_133	cds	3082	4428	-	GJIHNJ_00793		hypothetical protein	PFAM:PF13307.12
+contig_134	tRNA	309	382	-	GJIHNJ_00794	trnG	tRNA-Gly(tcc)	SO:0000260
+contig_134	tRNA	525	598	+	GJIHNJ_00795	trnG	tRNA-Gly(ccc)	SO:0000260
+contig_134	cds	853	3084	-	GJIHNJ_00796		Phosphate transporter	SO:0001217, UniRef:UniRef50_B2UKW0
+contig_134	cds	3250	3702	-	GJIHNJ_00797		Beta-lactamase-inhibitor-like PepSY-like domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQJ1
+contig_134	cds	3875	4405	-	GJIHNJ_00798		Chaperonin GroEL	SO:0001217, UniRef:UniRef50_A0A6I2X0H6
+contig_135	cds	211	960	+	GJIHNJ_00799		MmcQ/YjbR family DNA-binding protein	SO:0001217, UniRef:UniRef50_B2UQH8
+contig_135	cds	1008	1391	+	GJIHNJ_00800		C_GCAxxG_C_C family protein	SO:0001217, UniRef:UniRef50_A0AAP8T8P9
+contig_135	cds	1470	1799	+	GJIHNJ_00801		Late embryogenesis abundant protein	SO:0001217, UniRef:UniRef50_B2UQI0
+contig_135	cds	1834	2022	+	GJIHNJ_00802		hypothetical protein	
+contig_135	cds	2114	2977	-	GJIHNJ_00803		DUF1009 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQI2
+contig_135	cds	3006	4280	-	GJIHNJ_00804		Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex	SO:0001217, UniRef:UniRef50_A0A928DLN3
+contig_136	cds	118	1344	+	GJIHNJ_00805		Cysteine desulfurase	SO:0001217, UniRef:UniRef50_A0A1J0LM52
+contig_136	cds	1382	3115	+	GJIHNJ_00806		Alpha/beta hydrolase	SO:0001217, UniRef:UniRef50_A0A2N8HEF2
+contig_137	cds	110	1333	+	GJIHNJ_00807		Ferrous iron transport protein B	SO:0001217, UniRef:UniRef50_A0A3D1X289
+contig_137	cds	1368	1553	+	GJIHNJ_00808		hypothetical protein	
+contig_137	cds	1652	2059	-	GJIHNJ_00809		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UR27
+contig_137	cds	2606	3823	-	GJIHNJ_00810	oprB	Carbohydrate-selective porin OprB	SO:0001217, UniRef:UniRef50_B2UR26
+contig_138	cds	243	1709	+	GJIHNJ_00811		Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B	SO:0001217, UniRef:UniRef50_B3DWT5
+contig_138	cds	1765	3495	-	GJIHNJ_00812		Pyruvate dehydrogenase [ubiquinone]	SO:0001217, UniRef:UniRef50_A0A6N2TBS6
+contig_138	cds	3666	4268	-	GJIHNJ_00813		hypothetical protein	PFAM:PF07589.16
+contig_139	cds	12	1433	+	GJIHNJ_00814		ATP synthase subunit beta	SO:0001217, UniRef:UniRef50_Q8RGE2
+contig_139	cds	1457	1879	+	GJIHNJ_00815		ATP synthase epsilon chain	SO:0001217, UniRef:UniRef50_B2UNX3
+contig_139	cds	1879	2439	+	GJIHNJ_00816		DUF5069 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UNX2
+contig_139	cds	2522	3055	-	GJIHNJ_00817		SprT-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TQJ4
+contig_139	cds	3209	4330	+	GJIHNJ_00818		DUF5009 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1H6M3W1
+contig_140	cds	144	905	+	GJIHNJ_00819		hypothetical protein	
+contig_140	cds	929	3073	+	GJIHNJ_00820		methylmalonyl-CoA mutase	SO:0001217, UniRef:UniRef50_A0A6L3ZHL9
+contig_140	cds	3788	4135	+	GJIHNJ_00821		hypothetical protein	PFAM:PF07589.16
+contig_141	cds	26	925	+	GJIHNJ_00822		hypothetical protein	
+contig_141	cds	1128	2264	-	GJIHNJ_00823		Beta-lactamase-related domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HE76
+contig_141	cds	2389	4329	-	GJIHNJ_00824		hypothetical protein	
+contig_142	cds	679	1701	-	GJIHNJ_00825		hypothetical protein	PFAM:PF16576.10
+contig_142	cds	1826	2791	-	GJIHNJ_00826		hypothetical protein	
+contig_142	cds	3008	4246	-	GJIHNJ_00827		hypothetical protein	
+contig_143	cds	18	1169	+	GJIHNJ_00828		hypothetical protein	
+contig_143	cds	1417	2196	-	GJIHNJ_00829		Pyruvate formate-lyase-activating enzyme	SO:0001217, UniRef:UniRef50_A0A847J5Q2
+contig_143	cds	2213	4231	-	GJIHNJ_00830		Formate acetyltransferase	SO:0001217, UniRef:UniRef50_Q2G1D8
+contig_144	cds	17	376	+	GJIHNJ_00831		hypothetical protein	
+contig_144	cds	389	1414	+	GJIHNJ_00832		Ankyrin repeat domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P4DRP2
+contig_144	cds	1497	1925	+	GJIHNJ_00833		Secreted protein	SO:0001217, UniRef:UniRef50_A0AAP8NKZ2
+contig_144	cds	2072	3352	+	GJIHNJ_00834	tolC	TolC family protein	SO:0001217, UniRef:UniRef50_A0A2N8HB12
+contig_144	cds	3376	3666	-	GJIHNJ_00835		hypothetical protein	
+contig_145	cds	262	1197	-	GJIHNJ_00836		Methylenetetrahydrofolate reductase	SO:0001217, UniRef:UniRef50_I0IE44
+contig_145	cds	1234	1983	-	GJIHNJ_00837	lysM	LysM domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TVR8
+contig_145	cds	2017	4212	-	GJIHNJ_00838	bamA	Outer membrane protein assembly factor BamA	SO:0001217, UniRef:UniRef50_A0A1H6KBT8
+contig_146	cds	549	1472	-	GJIHNJ_00839		Porin	SO:0001217, UniRef:UniRef50_A0A2N8HG98
+contig_146	cds	1618	2502	-	GJIHNJ_00840		Porin	SO:0001217, UniRef:UniRef50_A0A2N8HG98
+contig_146	cds	2628	3395	-	GJIHNJ_00841		HAD-IB family hydrolase	SO:0001217, UniRef:UniRef50_A0A2N8HGB3
+contig_146	cds	3527	4138	-	GJIHNJ_00842		Small ribosomal subunit protein uS4	SO:0001217, UniRef:UniRef50_A0A1M6AG26
+contig_147	cds	70	351	+	GJIHNJ_00843		hypothetical protein	PFAM:PF02152.23
+contig_147	cds	364	2154	-	GJIHNJ_00844		Alpha-1,3-galactosidase A	SO:0001217, UniRef:UniRef50_A0A6N2TY95
+contig_147	cds	2239	3174	-	GJIHNJ_00845		Squalene/phytoene synthase	SO:0001217, UniRef:UniRef50_A0A1C7PI52
+contig_147	cds	3214	4161	-	GJIHNJ_00846		hypothetical protein	PFAM:PF10502.14
+contig_148	cds	5	463	+	GJIHNJ_00847		hypothetical protein	
+contig_148	cds	614	1261	+	GJIHNJ_00848		hypothetical protein	
+contig_148	cds	1706	2380	+	GJIHNJ_00849		hypothetical protein	
+contig_148	cds	2391	2597	+	GJIHNJ_00850		hypothetical protein	
+contig_148	cds	2913	3872	-	GJIHNJ_00851		hypothetical protein	
+contig_149	cds	475	1218	+	GJIHNJ_00852		hypothetical protein	
+contig_149	cds	1215	1505	+	GJIHNJ_00853		UPF0235 protein Amuc_1458	SO:0001217, UniRef:UniRef50_B2UL07
+contig_149	cds	1640	2194	+	GJIHNJ_00854	grpE	Protein GrpE	SO:0001217, UniRef:UniRef50_B2UL08
+contig_149	cds	2219	3376	+	GJIHNJ_00855	dnaJ	Chaperone protein DnaJ	SO:0001217, UniRef:UniRef50_A0A5B9W8G3
+contig_149	cds	3399	4136	+	GJIHNJ_00856		hypothetical protein	PFAM:PF04452.19, PFAM:PF20260.4
+contig_150	cds	588	2579	-	GJIHNJ_00857		hypothetical protein	PFAM:PF00472.26, PFAM:PF03462.23, PFAM:PF05175.20, PFAM:PF13649.12, PFAM:PF13847.12, PFAM:PF17827.6
+contig_150	tRNA	2820	2895	-	GJIHNJ_00858	trnE	tRNA-Glu(ttc)	SO:0000259
+contig_150	cds	2983	4113	-	GJIHNJ_00859		hypothetical protein	
+contig_151	cds	1148	1312	-	GJIHNJ_00860		hypothetical protein	
+contig_151	cds	1428	1937	-	GJIHNJ_00861		Ferritin	SO:0001217, UniRef:UniRef50_A0A1V5SPB9
+contig_151	cds	2040	3683	-	GJIHNJ_00862		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMG6
+contig_152	cds	223	390	+	GJIHNJ_00863		hypothetical protein	
+contig_152	cds	586	720	+	GJIHNJ_00864		hypothetical protein	
+contig_152	cds	766	969	+	GJIHNJ_00865		hypothetical protein	
+contig_152	cds	960	1556	-	GJIHNJ_00866		RNA polymerase sigma factor 70 region 4 type 2 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A354U5H2
+contig_152	cds	1582	2421	-	GJIHNJ_00867		Beta-lactamase domain protein	SO:0001217, UniRef:UniRef50_B2UR97
+contig_152	cds	2587	2799	-	GJIHNJ_00868		hypothetical protein	
+contig_152	cds	2958	3944	-	GJIHNJ_00869		Sulfatase-modifying factor enzyme domain-containing protein	SO:0001217, UniRef:UniRef50_A0A356F419
+contig_153	tRNA	718	792	-	GJIHNJ_00870	trnV	tRNA-Val(gac)	SO:0000273
+contig_153	cds	966	1469	+	GJIHNJ_00871		Thioredoxin domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBQ4
+contig_153	cds	1650	1994	+	GJIHNJ_00872		Methyltransferase	SO:0001217, UniRef:UniRef50_B8E1L1
+contig_153	cds	2012	2527	-	GJIHNJ_00873		C_GCAxxG_C_C family protein	SO:0001217, UniRef:UniRef50_B2UP93
+contig_153	cds	2542	3216	-	GJIHNJ_00874		VTT domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4P5QM76
+contig_153	cds	3204	3449	-	GJIHNJ_00875		hypothetical protein	
+contig_154	cds	170	844	+	GJIHNJ_00876		hypothetical protein	
+contig_154	cds	1235	2068	-	GJIHNJ_00877		NAD(P)-dependent oxidoreductase	SO:0001217, UniRef:UniRef50_A0A2N8HH35
+contig_154	cds	2101	4110	-	GJIHNJ_00878		hypothetical protein	PFAM:PF00515.34, PFAM:PF07719.23, PFAM:PF12895.13, PFAM:PF13174.12, PFAM:PF13176.12, PFAM:PF13181.12, PFAM:PF13374.12, PFAM:PF13414.12, PFAM:PF13424.12, PFAM:PF13428.12, PFAM:PF13431.12, PFAM:PF13432.12, PFAM:PF14559.12, PFAM:PF25064.1
+contig_155	cds	88	834	+	GJIHNJ_00879		hypothetical protein	
+contig_155	cds	946	1929	-	GJIHNJ_00880		MoxR-like ATPase	SO:0001217, UniRef:UniRef50_A0A0P8C8Y4
+contig_155	cds	1984	3396	-	GJIHNJ_00881		Glutamyl-tRNA(Gln) amidotransferase subunit A	SO:0001217, UniRef:UniRef50_B3DWT4
+contig_155	cds	3451	3744	-	GJIHNJ_00882		Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit C	SO:0001217, UniRef:UniRef50_B2UMP5
+contig_155	cds	3785	4117	-	GJIHNJ_00883		Translation initiation factor 2	SO:0001217, UniRef:UniRef50_B2UMP6
+contig_156	cds	696	1673	-	GJIHNJ_00884		Peptide ABC transporter ATP-binding protein	SO:0001217, UniRef:UniRef50_A0A2D8VC04
+contig_156	cds	1677	3926	-	GJIHNJ_00885		ABC transporter, substrate-binding protein, family 5	SO:0001217, UniRef:UniRef50_A0A139TPD4
+contig_157	cds	987	1217	-	GJIHNJ_00886		Ferrous iron transporter A	SO:0001217, UniRef:UniRef50_G4Q936
+contig_157	cds	1249	1518	-	GJIHNJ_00887		hypothetical protein	PFAM:PF04023.20
+contig_157	cds	1730	3109	-	GJIHNJ_00888		Cytochrome c domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NKQ0
+contig_157	cds	3176	4006	-	GJIHNJ_00889		Lipoyl synthase	SO:0001217, UniRef:UniRef50_D4IM63
+contig_158	cds	28	1911	+	GJIHNJ_00890		hypothetical protein	PFAM:PF01336.31, PFAM:PF14579.12, PFAM:PF17657.6
+contig_158	cds	1916	2479	+	GJIHNJ_00891		hypothetical protein	PFAM:PF13302.13
+contig_158	cds	3068	3949	-	GJIHNJ_00892		hypothetical protein	
+contig_159	cds	423	1979	+	GJIHNJ_00893		2-isopropylmalate synthase	SO:0001217, UniRef:UniRef50_A0A1W9P895
+contig_159	cds	2049	3020	+	GJIHNJ_00894		SMP-30/Gluconolaconase/LRE-like region	SO:0001217, UniRef:UniRef50_A0A139TM36
+contig_159	cds	3139	3594	+	GJIHNJ_00895		Glutamyl-tRNA amidotransferase	SO:0001217, UniRef:UniRef50_A0A1T4YDQ4
+contig_160	cds	1	522	+	GJIHNJ_00896		hypothetical protein	PFAM:PF00117.34, PFAM:PF07722.19
+contig_160	cds	638	1774	+	GJIHNJ_00897		12-oxophytodienoate reductase	SO:0001217, UniRef:UniRef50_A0A3C0L5I9
+contig_160	cds	1917	2651	-	GJIHNJ_00898		Conserved hypothetical integral membrane protein	SO:0001217, UniRef:UniRef50_B2UNP9
+contig_160	cds	2620	3111	-	GJIHNJ_00899		hypothetical protein	
+contig_160	cds	3108	3824	-	GJIHNJ_00900		Glutamine amidotransferase class-I	SO:0001217, UniRef:UniRef50_B2UNQ1
+contig_161	cds	30	1337	+	GJIHNJ_00901		hypothetical protein	PFAM:PF00133.28, PFAM:PF19303.5
+contig_161	cds	1343	2938	+	GJIHNJ_00902		2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase	SO:0001217, UniRef:UniRef50_B2UPN5
+contig_161	cds	3366	4058	-	GJIHNJ_00903		hypothetical protein	PFAM:PF03949.21
+contig_162	cds	511	2784	-	GJIHNJ_00904		5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase	SO:0001217, UniRef:UniRef50_A0A1K1PFQ1
+contig_162	cds	2964	3110	+	GJIHNJ_00905		Entericidin EcnAB	SO:0001217, UniRef:UniRef50_B2UPD9
+contig_162	cds	3380	3523	-	GJIHNJ_00906		hypothetical protein	
+contig_163	cds	204	1121	+	GJIHNJ_00907		hypothetical protein	PFAM:PF01022.26, PFAM:PF08241.18, PFAM:PF08242.18, PFAM:PF13412.12, PFAM:PF13489.12, PFAM:PF13649.12, PFAM:PF13847.12
+contig_163	cds	1228	1860	-	GJIHNJ_00908		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UR07
+contig_163	cds	2142	2786	+	GJIHNJ_00909		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UR06
+contig_164	cds	718	1674	+	GJIHNJ_00910		GNAT family N-acetyltransferase	SO:0001217, UniRef:UniRef50_A0A4Y9IWZ5
+contig_164	cds	1676	2029	+	GJIHNJ_00911		Acireductone dioxygenase	SO:0001217, UniRef:UniRef50_A0A6N2YW49
+contig_164	cds	2303	2878	-	GJIHNJ_00912	kdpC	Potassium-transporting ATPase KdpC subunit	SO:0001217, UniRef:UniRef50_B2UQD0
+contig_164	cds	2907	4013	-	GJIHNJ_00913		Potassium-transporting ATPase B chain	SO:0001217, UniRef:UniRef50_A0A377F785
+contig_165	cds	104	1039	+	GJIHNJ_00914		ABC transporter	SO:0001217, UniRef:UniRef50_A0A2E0QPM0
+contig_165	cds	1094	1876	+	GJIHNJ_00915		ABC transporter permease	SO:0001217, UniRef:UniRef50_B2UL62
+contig_165	cds	1911	3482	+	GJIHNJ_00916		ABC-type uncharacterized transport system domain-containing protein	SO:0001217, UniRef:UniRef50_B2UL63
+contig_165	cds	3498	3899	-	GJIHNJ_00917		hypothetical protein	
+contig_166	cds	655	1614	-	GJIHNJ_00918		Organic solvent tolerance-like N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPY0
+contig_166	cds	1627	2106	-	GJIHNJ_00919	lptC	LPS export ABC transporter periplasmic protein LptC	SO:0001217, UniRef:UniRef50_A0A2N8HF73
+contig_166	cds	2103	2918	-	GJIHNJ_00920		2-dehydro-3-deoxyphosphooctonate aldolase	SO:0001217, UniRef:UniRef50_C1FAE6
+contig_166	cds	3203	3961	+	GJIHNJ_00921	cbiX	Cobalamin biosynthesis protein CbiX	SO:0001217, UniRef:UniRef50_A0A2N8HF74
+contig_167	cds	312	1952	-	GJIHNJ_00922		Sulfite reductase (NADPH)	SO:0001217, UniRef:UniRef50_B2URN3
+contig_167	cds	1968	2747	-	GJIHNJ_00923		ABC transmembrane type-1 domain-containing protein	SO:0001217, UniRef:UniRef50_Q6MFB0
+contig_167	cds	2732	3529	-	GJIHNJ_00924		Sugar ABC transporter ATPase	SO:0001217, UniRef:UniRef50_A0A4Q0SG56
+contig_167	cds	3522	3809	-	GJIHNJ_00925		hypothetical protein	
+contig_168	cds	143	397	+	GJIHNJ_00926		hypothetical protein	PFAM:PF18565.7
+contig_168	cds	552	3224	+	GJIHNJ_00927		Valine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A9E3Q7R6
+contig_169	cds	217	705	-	GJIHNJ_00928		hypothetical protein	
+contig_169	cds	706	2325	+	GJIHNJ_00929		beta-N-acetylhexosaminidase	SO:0001217, UniRef:UniRef50_B2UM43
+contig_169	cds	2384	3379	-	GJIHNJ_00930		Tat pathway signal sequence domain protein	SO:0001217, UniRef:UniRef50_A0A139TPS1
+contig_170	cds	13	156	+	GJIHNJ_00931		hypothetical protein	
+contig_170	cds	802	3021	+	GJIHNJ_00932		Carboxyl-terminal processing protease	SO:0001217, UniRef:UniRef50_A0A1M6LW95
+contig_170	cds	3179	3889	-	GJIHNJ_00933		hypothetical protein	
+contig_171	cds	277	690	+	GJIHNJ_00934		hypothetical protein	
+contig_171	cds	614	1585	-	GJIHNJ_00935		hypothetical protein	
+contig_171	cds	1802	2323	+	GJIHNJ_00936		hypothetical protein	
+contig_171	cds	2440	3546	+	GJIHNJ_00937		Alanine racemase	SO:0001217, UniRef:UniRef50_A0A2E5XGR3
+contig_172	cds	64	411	+	GJIHNJ_00938		hypothetical protein	
+contig_172	cds	328	1374	-	GJIHNJ_00939		Short-chain alcohol dehydrogenase like protein	SO:0001217, UniRef:UniRef50_I4YZR9
+contig_172	cds	1791	2018	-	GJIHNJ_00940		hypothetical protein	
+contig_172	cds	2126	2248	-	GJIHNJ_00941		hypothetical protein	
+contig_172	cds	2279	2746	+	GJIHNJ_00942		Thioesterase superfamily protein	SO:0001217, UniRef:UniRef50_R7BZW2
+contig_172	cds	2769	3872	-	GJIHNJ_00943		hypothetical protein	
+contig_173	cds	642	1223	+	GJIHNJ_00944	rlmB	23S rRNA (Guanosine(2251)-2'-O)-methyltransferase RlmB	SO:0001217, UniRef:UniRef50_A0A9D1VBZ9
+contig_173	cds	1257	2078	+	GJIHNJ_00945		Calcineurin-like phosphoesterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAE3BHE9
+contig_173	cds	2508	2915	+	GJIHNJ_00946		Iron dependent repressor	SO:0001217, UniRef:UniRef50_B2UR23
+contig_173	cds	2979	3863	-	GJIHNJ_00947		hypothetical protein	PFAM:PF00702.32, PFAM:PF08282.18
+contig_174	cds	37	1032	-	GJIHNJ_00948		Delta-aminolevulinic acid dehydratase	SO:0001217, UniRef:UniRef50_A0A3N5WDV0
+contig_174	cds	1087	2709	-	GJIHNJ_00949		DUF4019 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBJ4
+contig_175	cds	402	857	-	GJIHNJ_00950		Large ribosomal subunit protein bL9	SO:0001217, UniRef:UniRef50_B2URE5
+contig_175	cds	1103	2650	+	GJIHNJ_00951	purH	Bifunctional purine biosynthesis protein PurH	SO:0001217, UniRef:UniRef50_B3ELV3
+contig_175	cds	2690	3430	+	GJIHNJ_00952		Pyridoxine 5'-phosphate synthase	SO:0001217, UniRef:UniRef50_B2URE7
+contig_175	cds	3465	3851	+	GJIHNJ_00953		Holo-[acyl-carrier-protein] synthase	SO:0001217, UniRef:UniRef50_B2URE8
+contig_176	cds	49	672	+	GJIHNJ_00954		hypothetical protein	PFAM:PF03781.22
+contig_176	cds	686	886	+	GJIHNJ_00955		hypothetical protein	
+contig_176	cds	1351	2091	-	GJIHNJ_00956		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQT5
+contig_176	cds	2322	2858	+	GJIHNJ_00957		hypothetical protein	
+contig_176	cds	2918	3823	+	GJIHNJ_00958		hypothetical protein	
+contig_177	cds	193	1332	+	GJIHNJ_00959		hypothetical protein	
+contig_177	tRNA	1720	1797	+	GJIHNJ_00960	trnD	tRNA-Asp(gtc)	SO:0000256
+contig_177	cds	1921	3501	+	GJIHNJ_00961		L-threonine dehydratase	SO:0001217, UniRef:UniRef50_A0A9E3VR49
+contig_178	cds	519	1181	-	GJIHNJ_00962		DUF304 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HB75
+contig_178	cds	1479	3260	-	GJIHNJ_00963		Alpha-L-fucosidase	SO:0001217, UniRef:UniRef50_A0A416GJ68
+contig_178	cds	3266	3418	+	GJIHNJ_00964		hypothetical protein	
+contig_178	cds	3420	3848	-	GJIHNJ_00965		hypothetical protein	PFAM:PF07729.17
+contig_179	cds	110	538	+	GJIHNJ_00966		hypothetical protein	
+contig_179	cds	794	1420	+	GJIHNJ_00967		hypothetical protein	
+contig_179	cds	1572	2444	+	GJIHNJ_00968		hypothetical protein	
+contig_179	cds	2376	2903	-	GJIHNJ_00969		hypothetical protein	
+contig_179	cds	2907	3776	-	GJIHNJ_00970		hypothetical protein	
+contig_180	cds	705	1358	+	GJIHNJ_00971		Nitroreductase family protein	SO:0001217, UniRef:UniRef50_A0A6N2V0K3
+contig_180	cds	1730	3661	-	GJIHNJ_00972		Beta-galactosidase	SO:0001217, UniRef:UniRef50_B2UQ71
+contig_181	cds	84	239	+	GJIHNJ_00973		hypothetical protein	
+contig_181	cds	282	776	+	GJIHNJ_00974		hypothetical protein	
+contig_181	cds	1266	2447	+	GJIHNJ_00975		Succinate--CoA ligase [ADP-forming] subunit beta	SO:0001217, UniRef:UniRef50_O67546
+contig_181	cds	2469	3356	+	GJIHNJ_00976		Succinate--CoA ligase [ADP-forming] subunit alpha	SO:0001217, UniRef:UniRef50_A0A934BVB5
+contig_181	cds	3552	3788	-	GJIHNJ_00977		hypothetical protein	
+contig_182	cds	25	594	+	GJIHNJ_00978		hypothetical protein	PFAM:PF07931.18, PFAM:PF13671.12
+contig_182	tRNA	725	812	+	GJIHNJ_00979	trnS	tRNA-Ser(tga)	SO:0000269
+contig_182	cds	937	3819	-	GJIHNJ_00980		hypothetical protein	PFAM:PF00005.33, PFAM:PF13304.12, PFAM:PF17760.6
+contig_183	cds	18	1394	+	GJIHNJ_00981		hypothetical protein	
+contig_183	cds	1663	2511	+	GJIHNJ_00982		4-diphosphocytidyl-2-C-methyl-D-erythritol kinase	SO:0001217, UniRef:UniRef50_B2URD5
+contig_183	cds	2599	3141	+	GJIHNJ_00983		DUF302 domain-containing protein	SO:0001217, UniRef:UniRef50_B2URD6
+contig_183	cds	3212	3442	-	GJIHNJ_00984		hypothetical protein	
+contig_184	cds	192	2897	+	GJIHNJ_00985		hypothetical protein	
+contig_184	cds	3078	3788	-	GJIHNJ_00986		hypothetical protein	PFAM:PF00562.33, PFAM:PF04560.25
+contig_185	cds	39	2753	+	GJIHNJ_00987		O-GlcNAcase	SO:0001217, UniRef:UniRef50_A0A6N2RS64
+contig_185	cds	2966	3718	-	GJIHNJ_00988		hypothetical protein	
+contig_186	cds	963	1445	-	GJIHNJ_00989		Acetolactate synthase small subunit	SO:0001217, UniRef:UniRef50_A0A928DN23
+contig_186	cds	1567	3030	-	GJIHNJ_00990		PDZ domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFJ7
+contig_187	cds	299	1099	-	GJIHNJ_00991		Prepilin-type N-terminal cleavage/methylation domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULF8
+contig_187	cds	1132	1815	-	GJIHNJ_00992		Prepilin-type N-terminal cleavage/methylation domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULF7
+contig_187	cds	2150	3160	-	GJIHNJ_00993		Endonuclease/exonuclease/phosphatase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HCX5
+contig_188	cds	1	156	+	GJIHNJ_00994		hypothetical protein	
+contig_188	cds	350	3721	-	GJIHNJ_00995		hypothetical protein	PFAM:PF07691.17, PFAM:PF13004.13
+contig_189	cds	5	1135	+	GJIHNJ_00996		Alginate export domain-containing protein	SO:0001217, UniRef:UniRef50_B2UMC1
+contig_189	cds	1151	1888	-	GJIHNJ_00997		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMC0
+contig_189	cds	2037	3080	+	GJIHNJ_00998		Sel1 repeat family protein	SO:0001217, UniRef:UniRef50_A0A2N8HH83
+contig_189	cds	3077	3658	-	GJIHNJ_00999		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UMB8
+contig_190	cds	27	155	+	GJIHNJ_01000		hypothetical protein	
+contig_190	cds	263	1642	-	GJIHNJ_01001		L-serine dehydratase	SO:0001217, UniRef:UniRef50_A0A7I7M755
+contig_190	cds	1713	2666	-	GJIHNJ_01002		Thioredoxin reductase	SO:0001217, UniRef:UniRef50_A0A7Y0PDA0
+contig_190	cds	2639	3562	-	GJIHNJ_01003		SGNH/GDSL hydrolase family protein	SO:0001217, UniRef:UniRef50_A0A139TVU2
+contig_191	cds	70	564	+	GJIHNJ_01004		hypothetical protein	
+contig_191	cds	752	1207	+	GJIHNJ_01005		hypothetical protein	
+contig_191	cds	1146	2945	+	GJIHNJ_01006		hypothetical protein	PFAM:PF13472.12
+contig_191	cds	2908	3054	-	GJIHNJ_01007		hypothetical protein	
+contig_191	cds	3368	3619	-	GJIHNJ_01008		hypothetical protein	
+contig_192	cds	128	1486	+	GJIHNJ_01009		Isocitrate dehydrogenase [NADP]	SO:0001217, UniRef:UniRef50_A0A7G9P163
+contig_192	cds	1570	2151	-	GJIHNJ_01010		hypothetical protein	PFAM:PF01757.29
+contig_192	cds	2173	3033	+	GJIHNJ_01011		DUF4038 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NNT7
+contig_192	cds	3137	3592	+	GJIHNJ_01012		Nucleoside diphosphate kinase	SO:0001217, UniRef:UniRef50_A0A7Y2U6H9
+contig_193	cds	86	805	+	GJIHNJ_01013		hypothetical protein	
+contig_193	cds	1003	2127	+	GJIHNJ_01014		TIGR00730 family Rossman fold protein	SO:0001217, UniRef:UniRef50_B2UL52
+contig_193	cds	2120	3235	+	GJIHNJ_01015		Prepilin peptidase	SO:0001217, UniRef:UniRef50_A0AAP8NPJ2
+contig_194	cds	153	1340	+	GJIHNJ_01016		hypothetical protein	PFAM:PF13102.12, SO:0001217, UniRef:UniRef50_A0AAX0WLT1
+contig_194	cds	1374	2129	-	GJIHNJ_01017		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TU98
+contig_194	cds	2138	3631	-	GJIHNJ_01018		hypothetical protein	
+contig_195	cds	336	1265	-	GJIHNJ_01019		Cysteine synthase	SO:0001217, UniRef:UniRef50_A0A3D1HDF7
+contig_195	cds	1875	2549	-	GJIHNJ_01020	phoU	PhoU domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBG7
+contig_195	cds	2575	3354	-	GJIHNJ_01021	pstB	Phosphate import ATP-binding protein PstB 1	SO:0001217, UniRef:UniRef50_P46342
+contig_195	cds	3377	3622	-	GJIHNJ_01022		hypothetical protein	
+contig_196	cds	897	1253	+	GJIHNJ_01023		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAE2WM45
+contig_196	cds	1278	2258	-	GJIHNJ_01024		Bile acid:sodium symporter	SO:0001217, UniRef:UniRef50_B2ULT9
+contig_196	cds	2295	3476	-	GJIHNJ_01025		Tyrosine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A960LIF4
+contig_197	cds	823	1323	-	GJIHNJ_01026		hypothetical protein	PFAM:PF00436.31
+contig_197	cds	1516	2733	+	GJIHNJ_01027	tonB	TonB family protein	SO:0001217, UniRef:UniRef50_A0A9P3ZRS0
+contig_197	cds	2772	3404	+	GJIHNJ_01028		MotA/TolQ/ExbB proton channel	SO:0001217, UniRef:UniRef50_B2UN68
+contig_198	cds	100	267	+	GJIHNJ_01029		hypothetical protein	
+contig_198	cds	271	1119	+	GJIHNJ_01030	sunS	SPBc2 prophage-derived glycosyltransferase SunS	SO:0001217, UniRef:UniRef50_A0A6N2S139
+contig_198	cds	1144	2148	+	GJIHNJ_01031		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HDJ5
+contig_198	cds	2203	3240	+	GJIHNJ_01032		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HDK2
+contig_199	cds	156	1739	+	GJIHNJ_01033		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAP8NJS1
+contig_199	cds	1742	2749	+	GJIHNJ_01034		ABC transporter related	SO:0001217, UniRef:UniRef50_B2URA8
+contig_199	cds	2670	3152	-	GJIHNJ_01035		hypothetical protein	
+contig_199	cds	3210	3302	-	GJIHNJ_01036		hypothetical protein	
+contig_200	cds	118	2946	+	GJIHNJ_01037		Pyruvate:ferredoxin (Flavodoxin) oxidoreductase	SO:0001217, UniRef:UniRef50_A0A6M0JEF3
+contig_201	cds	24	716	-	GJIHNJ_01038		Pseudouridine synthase	SO:0001217, UniRef:UniRef50_B2UKZ1
+contig_201	cds	853	2235	+	GJIHNJ_01039		Tetratricopeptide repeat	SO:0001217, UniRef:UniRef50_A0A1H6MIQ6
+contig_201	cds	2068	2457	-	GJIHNJ_01040		hypothetical protein	
+contig_201	cds	2544	2642	+	GJIHNJ_01041		hypothetical protein	
+contig_201	cds	2639	3154	+	GJIHNJ_01042		Zeta toxin domain-containing protein	SO:0001217, UniRef:UniRef50_B2UKZ3
+contig_201	cds	3284	3550	-	GJIHNJ_01043		hypothetical protein	
+contig_202	cds	97	288	+	GJIHNJ_01044		hypothetical protein	
+contig_202	cds	457	642	+	GJIHNJ_01045		hypothetical protein	
+contig_202	cds	639	1469	-	GJIHNJ_01046		Glycosyl transferase family 11	SO:0001217, UniRef:UniRef50_F5IU19
+contig_202	cds	1459	2598	-	GJIHNJ_01047		O-antigen ligase-related domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPL7
+contig_202	cds	2639	3547	-	GJIHNJ_01048		Glycosyltransferase family 1 protein	SO:0001217, UniRef:UniRef50_B2UPL6
+contig_203	cds	23	370	-	GJIHNJ_01049		hypothetical protein	PFAM:PF05175.20, PFAM:PF08241.18, PFAM:PF08242.18, PFAM:PF13489.12, PFAM:PF13649.12, PFAM:PF13847.12
+contig_203	cds	525	1373	+	GJIHNJ_01050		Outer membrane insertion signal domain protein	SO:0001217, UniRef:UniRef50_A0A139TNI1
+contig_203	cds	1473	2069	+	GJIHNJ_01051		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_B2UMK6
+contig_203	cds	2371	3303	+	GJIHNJ_01052		LicD/FKTN/FKRP nucleotidyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBJ8
+contig_203	cds	3270	3539	-	GJIHNJ_01053		hypothetical protein	
+contig_204	cds	660	1241	-	GJIHNJ_01054		NADH-quinone oxidoreductase subunit 2	SO:0001217, UniRef:UniRef50_A0A6N2U8U2
+contig_204	cds	1291	2535	-	GJIHNJ_01055		NADH-quinone oxidoreductase subunit D	SO:0001217, UniRef:UniRef50_A0A7S6N0Z9
+contig_204	cds	2989	3477	+	GJIHNJ_01056		hypothetical protein	
+contig_205	cds	499	1941	-	GJIHNJ_01057		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UNT3
+contig_205	cds	1931	2932	-	GJIHNJ_01058		Squalene-hopene cyclase-like protein	SO:0001217, UniRef:UniRef50_B2UNT2
+contig_205	cds	2986	3456	-	GJIHNJ_01059		hypothetical protein	
+contig_206	cds	14	976	+	GJIHNJ_01060		hypothetical protein	
+contig_206	cds	1035	1820	+	GJIHNJ_01061	fabG	3-oxoacyl-[acyl-carrier-protein] reductase FabG	SO:0001217, UniRef:UniRef50_A0A6N2TA90
+contig_206	cds	1999	2496	-	GJIHNJ_01062		HEAT repeat domain-containing protein	SO:0001217, UniRef:UniRef50_B2UMC3
+contig_206	tRNA	2691	2765	+	GJIHNJ_01063	trnT	tRNA-Thr(cgt)	SO:0000270
+contig_206	tRNA	2810	2885	+	GJIHNJ_01064	trnK	tRNA-Lys(ctt)	SO:0000265
+contig_206	tRNA	2922	2997	+	GJIHNJ_01065	trnK	tRNA-Lys(ctt)	SO:0000265
+contig_207	cds	33	290	+	GJIHNJ_01066		hypothetical protein	
+contig_207	cds	402	764	+	GJIHNJ_01067		hypothetical protein	
+contig_207	cds	700	1362	-	GJIHNJ_01068		Cytochrome c domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HGY1
+contig_207	cds	1359	1919	-	GJIHNJ_01069		DUF3341 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UN76
+contig_207	cds	1916	3202	-	GJIHNJ_01070	nrfD	Polysulphide reductase NrfD	SO:0001217, UniRef:UniRef50_B2UN75
+contig_208	cds	274	1092	+	GJIHNJ_01071		hypothetical protein	
+contig_208	cds	1110	1706	-	GJIHNJ_01072		Terminase small subunit	SO:0001217, UniRef:UniRef50_A0A5B3GKL1
+contig_208	cds	1699	2007	-	GJIHNJ_01073		hypothetical protein	PFAM:PF13412.12
+contig_208	cds	2004	3023	-	GJIHNJ_01074		DUF1376 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A5B3GJS9
+contig_208	cds	3041	3508	-	GJIHNJ_01075		Class I SAM-dependent methyltransferase	SO:0001217, UniRef:UniRef50_A0A3E2VCV5
+contig_209	cds	92	268	+	GJIHNJ_01076		hypothetical protein	
+contig_209	cds	383	1141	+	GJIHNJ_01077		Zinc metallopeptidase	SO:0001217, UniRef:UniRef50_A0A2N8HC68
+contig_209	cds	1618	2061	-	GJIHNJ_01078		Beta-lactamase-inhibitor-like PepSY-like domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQJ1
+contig_209	cds	2110	3426	-	GJIHNJ_01079		hypothetical protein	PFAM:PF03797.25
+contig_210	cds	4	282	+	GJIHNJ_01080		hypothetical protein	
+contig_210	cds	304	2706	+	GJIHNJ_01081	purL	Phosphoribosylformylglycinamidine synthase subunit PurL	SO:0001217, UniRef:UniRef50_B2UP02
+contig_210	cds	2755	3462	+	GJIHNJ_01082		Phosphoribosylformylglycinamidine synthase I	SO:0001217, UniRef:UniRef50_A0A6B3LBG0
+contig_211	cds	100	1014	+	GJIHNJ_01083		hypothetical protein	
+contig_211	cds	1336	1791	-	GJIHNJ_01084	mraZ	Transcriptional regulator MraZ	SO:0001217, UniRef:UniRef50_B2UPK9
+contig_211	cds	1948	2727	+	GJIHNJ_01085		Metallo-beta-lactamase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HF44
+contig_211	cds	2756	3409	+	GJIHNJ_01086		Glycine transporter domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPK7
+contig_212	cds	162	1664	-	GJIHNJ_01087		Sulfatase-like hydrolase/transferase	SO:0001217, UniRef:UniRef50_A0A975IY94
+contig_212	cds	3236	3391	-	GJIHNJ_01088		hypothetical protein	
+contig_213	cds	164	730	+	GJIHNJ_01089		Elongation factor P	SO:0001217, UniRef:UniRef50_B2UQH2
+contig_213	cds	666	1778	-	GJIHNJ_01090		Glycoside hydrolase family 16 protein	SO:0001217, UniRef:UniRef50_A0A9P3ZP84
+contig_213	cds	1949	2677	-	GJIHNJ_01091		hypothetical protein	
+contig_213	cds	2801	3370	-	GJIHNJ_01092		hypothetical protein	
+contig_214	cds	163	717	+	GJIHNJ_01093		Peptidyl-tRNA hydrolase	SO:0001217, UniRef:UniRef50_B2UPQ2
+contig_214	cds	996	1886	-	GJIHNJ_01094		hypothetical protein	
+contig_214	cds	2136	2774	-	GJIHNJ_01095		hypothetical protein	
+contig_215	cds	120	341	+	GJIHNJ_01096		hypothetical protein	
+contig_215	cds	316	792	-	GJIHNJ_01097		RNA pyrophosphohydrolase	SO:0001217, UniRef:UniRef50_A0A6N2SRD9
+contig_215	cds	1140	2615	+	GJIHNJ_01098		hypothetical protein	PFAM:PF14864.11
+contig_215	cds	2853	3374	+	GJIHNJ_01099		DUF4468 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBT8
+contig_216	cds	97	498	+	GJIHNJ_01100		hypothetical protein	
+contig_216	cds	729	1193	-	GJIHNJ_01101		hypothetical protein	
+contig_216	cds	1286	1495	-	GJIHNJ_01102		hypothetical protein	
+contig_216	cds	1650	3182	-	GJIHNJ_01103		hypothetical protein	
+contig_217	cds	86	412	+	GJIHNJ_01104		hypothetical protein	
+contig_217	cds	405	2363	+	GJIHNJ_01105		hypothetical protein	
+contig_217	cds	2184	2711	-	GJIHNJ_01106		hypothetical protein	
+contig_217	cds	3113	3319	-	GJIHNJ_01107		hypothetical protein	
+contig_218	cds	258	527	+	GJIHNJ_01108		hypothetical protein	
+contig_218	cds	585	1148	-	GJIHNJ_01109		NADH-quinone oxidoreductase subunit I	SO:0001217, UniRef:UniRef50_A0A3D3DW18
+contig_218	cds	1183	2451	-	GJIHNJ_01110		NADH-quinone oxidoreductase subunit H	SO:0001217, UniRef:UniRef50_A0A2N9NJH3
+contig_218	cds	2487	3476	-	GJIHNJ_01111		hypothetical protein	PFAM:PF00384.28, PFAM:PF22151.2
+contig_219	cds	56	934	+	GJIHNJ_01112	mreB	Cell shape-determining protein MreB	SO:0001217, UniRef:UniRef50_A0A6N2UAA3
+contig_219	cds	1131	2726	+	GJIHNJ_01113		Ribonuclease G	SO:0001217, UniRef:UniRef50_A0A849Y8D8
+contig_219	cds	2735	3280	-	GJIHNJ_01114		hypothetical protein	
+contig_220	cds	90	410	-	GJIHNJ_01115		Polymer-forming cytoskeletal protein	SO:0001217, UniRef:UniRef50_B2URQ6
+contig_220	cds	436	1002	-	GJIHNJ_01116		Ribosome-recycling factor	SO:0001217, UniRef:UniRef50_B2UKL9
+contig_220	cds	1054	1779	-	GJIHNJ_01117		Uridylate kinase	SO:0001217, UniRef:UniRef50_Q2JJE2
+contig_220	cds	1846	2739	-	GJIHNJ_01118	mscS	MscS Mechanosensitive ion channel	SO:0001217, UniRef:UniRef50_B2UKM1
+contig_220	cds	3000	3311	-	GJIHNJ_01119		hypothetical protein	PFAM:PF10417.14
+contig_221	cds	87	761	-	GJIHNJ_01120		HTH tetR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HG19
+contig_221	cds	789	1481	-	GJIHNJ_01121		Redoxin family protein	SO:0001217, UniRef:UniRef50_A0A139TQD2
+contig_221	cds	1549	3390	-	GJIHNJ_01122		hypothetical protein	PFAM:PF00515.34, PFAM:PF07719.23, PFAM:PF09699.15, PFAM:PF13181.12, PFAM:PF13414.12, PFAM:PF13428.12, PFAM:PF13431.12, PFAM:PF13432.12, PFAM:PF13646.12, PFAM:PF14559.12, PFAM:PF14561.12, PFAM:PF23914.1
+contig_222	cds	116	733	+	GJIHNJ_01123		hypothetical protein	PFAM:PF07724.20, PFAM:PF10431.15
+contig_222	cds	896	3406	+	GJIHNJ_01124		Alpha-N-acetylglucosaminidase	SO:0001217, UniRef:UniRef50_B2ULB7
+contig_223	cds	24	200	+	GJIHNJ_01125		hypothetical protein	
+contig_223	cds	1910	3139	-	GJIHNJ_01126		RND efflux pump membrane fusion protein barrel-sandwich domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HHB2
+contig_223	cds	3165	3422	-	GJIHNJ_01127		hypothetical protein	
+contig_224	cds	9	785	+	GJIHNJ_01128		Ribosomal large subunit pseudouridine synthase C	SO:0001217, UniRef:UniRef50_A0A6N2TNN3
+contig_224	cds	799	1446	-	GJIHNJ_01129	yfkO	NAD(P)H nitroreductase YfkO	SO:0001217, UniRef:UniRef50_A0A6N2TNK3
+contig_224	cds	1791	3293	-	GJIHNJ_01130		hypothetical protein	
+contig_225	cds	12	455	+	GJIHNJ_01131		hypothetical protein	SO:0001217, UniRef:UniRef50_B2URF3
+contig_225	cds	563	3376	-	GJIHNJ_01132		4Fe-4S ferredoxin-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBC5
+contig_226	cds	613	1551	-	GJIHNJ_01133		Aminoglycoside phosphotransferase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HCC2
+contig_226	cds	1650	2873	-	GJIHNJ_01134		Tryptophan synthase beta chain	SO:0001217, UniRef:UniRef50_A5N7P0
+contig_226	cds	3034	3381	-	GJIHNJ_01135		hypothetical protein	PFAM:PF01047.28, PFAM:PF01325.25, PFAM:PF13412.12, PFAM:PF13463.12, PFAM:PF13601.12, PFAM:PF22381.2
+contig_227	cds	1	1329	-	GJIHNJ_01136		Deoxyguanosinetriphosphate triphosphohydrolase	SO:0001217, UniRef:UniRef50_A0A6N2S9T7
+contig_227	cds	1389	3368	-	GJIHNJ_01137		FtsP/CotA-like multicopper oxidase with cupredoxin domain	SO:0001217, UniRef:UniRef50_A0A4R1LUH7
+contig_228	tRNA	276	362	+	GJIHNJ_01138	trnL	tRNA-Leu(cag)	SO:0000264
+contig_228	cds	472	810	-	GJIHNJ_01139		Holin	SO:0001217, UniRef:UniRef50_A0AA49I686
+contig_228	cds	824	1411	-	GJIHNJ_01140		Peptidase M15B and M15C DD-carboxypeptidase VanY/endolysin	SO:0001217, UniRef:UniRef50_B2UR75
+contig_228	cds	1404	1601	-	GJIHNJ_01141		Holin	SO:0001217, UniRef:UniRef50_B2UR76
+contig_228	cds	1882	3135	+	GJIHNJ_01142		WYL domain-containing protein	SO:0001217, UniRef:UniRef50_B2UR77
+contig_229	cds	25	1539	+	GJIHNJ_01143		hypothetical protein	PFAM:PF01740.26
+contig_229	cds	1935	2462	-	GJIHNJ_01144		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UQD7
+contig_229	cds	2475	2966	-	GJIHNJ_01145	nrdR	Transcriptional repressor NrdR	SO:0001217, UniRef:UniRef50_A0A6G6K7Y2
+contig_229	cds	3041	3154	-	GJIHNJ_01146		hypothetical protein	
+contig_230	cds	302	1222	+	GJIHNJ_01147		DUF362 domain-containing protein	SO:0001217, UniRef:UniRef50_I6ANK9
+contig_230	cds	1291	3057	+	GJIHNJ_01148		4Fe-4S ferredoxin-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NJZ3
+contig_231	cds	480	1544	+	GJIHNJ_01149		Aromatic amino acid beta-eliminating lyase/threonine aldolase domain-containing protein	SO:0001217, UniRef:UniRef50_C0CML7
+contig_231	cds	1658	2968	+	GJIHNJ_01150		DUF4175 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P3ZQU9
+contig_231	cds	2961	3299	-	GJIHNJ_01151		hypothetical protein	
+contig_232	cds	25	759	+	GJIHNJ_01152		hypothetical protein	
+contig_232	cds	845	2065	+	GJIHNJ_01153	hydA	Hydrogenase (NiFe) small subunit HydA	SO:0001217, UniRef:UniRef50_B2UPQ9
+contig_232	cds	2107	3258	-	GJIHNJ_01154		hypothetical protein	
+contig_233	cds	974	2221	-	GJIHNJ_01155		PA14 domain-containing protein	SO:0001217, UniRef:UniRef50_B2URI6
+contig_233	cds	2332	3174	-	GJIHNJ_01156		hypothetical protein	PFAM:PF03553.21
+contig_234	cds	187	996	+	GJIHNJ_01157	glmU	Bifunctional protein GlmU	SO:0001217, UniRef:UniRef50_A0A2N8HFN1
+contig_234	cds	1088	1771	-	GJIHNJ_01158	lamG	LamG domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQB3
+contig_234	cds	2094	3233	-	GJIHNJ_01159		hypothetical protein	
+contig_235	cds	188	1084	+	GJIHNJ_01160		hypothetical protein	
+contig_235	cds	1457	1963	+	GJIHNJ_01161		hypothetical protein	
+contig_235	cds	3043	3234	-	GJIHNJ_01162		hypothetical protein	
+contig_236	cds	23	1483	+	GJIHNJ_01163		hypothetical protein	PFAM:PF14559.12
+contig_236	cds	1753	2901	+	GJIHNJ_01164		NADP-dependent oxidoreductase domain-containing protein	SO:0001217, UniRef:UniRef50_G1UT75
+contig_236	cds	3128	3295	-	GJIHNJ_01165		hypothetical protein	
+contig_237	cds	53	2536	+	GJIHNJ_01166		hypothetical protein	PFAM:PF03797.25
+contig_238	cds	14	901	+	GJIHNJ_01167		Permease	SO:0001217, UniRef:UniRef50_A0A0G1YMF4
+contig_238	cds	1018	2082	+	GJIHNJ_01168		Metal dependent phosphohydrolase	SO:0001217, UniRef:UniRef50_B2UQE5
+contig_238	cds	2571	3194	-	GJIHNJ_01169		hypothetical protein	
+contig_239	cds	165	419	+	GJIHNJ_01170		hypothetical protein	
+contig_239	cds	471	1034	-	GJIHNJ_01171		L,D-TPase catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HAK3
+contig_239	cds	2503	2739	-	GJIHNJ_01172		hypothetical protein	
+contig_239	cds	2864	2956	-	GJIHNJ_01173		hypothetical protein	
+contig_240	cds	15	968	+	GJIHNJ_01174		Carbamoyl-phosphate synthase large chain	SO:0001217, UniRef:UniRef50_A0A1V4X722
+contig_240	cds	1000	2118	+	GJIHNJ_01175		Carbamoyl phosphate synthase small chain	SO:0001217, UniRef:UniRef50_A0A3M1YB02
+contig_240	cds	2289	3212	-	GJIHNJ_01176		hypothetical protein	
+contig_241	cds	26	268	-	GJIHNJ_01177		Small ribosomal subunit protein bS16	SO:0001217, UniRef:UniRef50_A0A2Z6EUA2
+contig_241	cds	434	712	-	GJIHNJ_01178		hypothetical protein	
+contig_241	cds	1076	1978	-	GJIHNJ_01179	xerC	Tyrosine recombinase XerC	SO:0001217, UniRef:UniRef50_A0A9D1VB70
+contig_241	cds	1989	2840	-	GJIHNJ_01180		EF-hand domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFT8
+contig_241	cds	2965	3231	-	GJIHNJ_01181		hypothetical protein	
+contig_242	cds	123	1850	+	GJIHNJ_01182		Aerotolerance regulator N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P3ZRC1
+contig_242	cds	2938	3246	-	GJIHNJ_01183		hypothetical protein	
+contig_243	cds	28	795	+	GJIHNJ_01184		hypothetical protein	PFAM:PF03054.22, PFAM:PF20258.4, PFAM:PF20259.3
+contig_243	cds	792	2141	+	GJIHNJ_01185		hypothetical protein	PFAM:PF02421.24
+contig_244	cds	336	1175	-	GJIHNJ_01186		DUF2589 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQV2
+contig_244	cds	1335	1820	-	GJIHNJ_01187		HTH LytTR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HAU3
+contig_244	cds	2082	3176	-	GJIHNJ_01188		4Fe-4S binding protein	SO:0001217, UniRef:UniRef50_UPI001F096B6B
+contig_245	cds	260	1648	-	GJIHNJ_01189		Nicotinate-nucleotide adenylyltransferase	SO:0001217, UniRef:UniRef50_B2UPQ5
+contig_245	cds	1675	3225	-	GJIHNJ_01190		Zinc ribbon domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2RZT9
+contig_246	cds	201	830	+	GJIHNJ_01191		L,D-TPase catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8T9S3
+contig_246	cds	821	2497	-	GJIHNJ_01192		hypothetical protein	
+contig_247	cds	88	327	+	GJIHNJ_01193		hypothetical protein	PFAM:PF02110.20
+contig_247	cds	636	1100	+	GJIHNJ_01194		Antitoxin SocA-like Panacea domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HBY1
+contig_247	tRNA	1235	1309	+	GJIHNJ_01195	trnQ	tRNA-Gln(ctg)	SO:0000261
+contig_247	cds	1461	2507	+	GJIHNJ_01196		hypothetical protein	PFAM:PF00728.28, PFAM:PF02838.20
+contig_247	cds	2556	2942	+	GJIHNJ_01197		hypothetical protein	PFAM:PF00728.28
+contig_248	cds	433	1740	+	GJIHNJ_01198		3-phosphoshikimate 1-carboxyvinyltransferase	SO:0001217, UniRef:UniRef50_A0A838YC38
+contig_248	cds	1826	2173	-	GJIHNJ_01199	ykgJ	YkgJ family cysteine cluster protein	SO:0001217, UniRef:UniRef50_B2UN96
+contig_248	cds	2180	3013	-	GJIHNJ_01200		Glycosyl transferase family 2	SO:0001217, UniRef:UniRef50_B2UN95
+contig_249	cds	15	1718	+	GJIHNJ_01201		hypothetical protein	
+contig_249	cds	1851	2399	-	GJIHNJ_01202		Adenosylcobinamide kinase	SO:0001217, UniRef:UniRef50_A0A9P3ZQA9
+contig_249	cds	2416	3156	-	GJIHNJ_01203		Xylose isomerase-like TIM barrel domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAE6TBR2
+contig_250	cds	5	694	+	GJIHNJ_01204		2,3-bisphosphoglycerate-dependent phosphoglycerate mutase	SO:0001217, UniRef:UniRef50_D1AUW2
+contig_250	cds	713	1735	+	GJIHNJ_01205		4-phosphoerythronate dehydrogenase	SO:0001217, UniRef:UniRef50_C9MLC2
+contig_250	cds	1867	3015	+	GJIHNJ_01206		Acyltransferase 3 domain-containing protein	SO:0001217, UniRef:UniRef50_K9E9H9
+contig_251	cds	1166	2548	-	GJIHNJ_01207		UDP-N-acetylmuramate--L-alanine ligase	SO:0001217, UniRef:UniRef50_A0A0B6X0J9
+contig_251	cds	2574	3164	-	GJIHNJ_01208		hypothetical protein	
+contig_252	tRNA	1	65	-	GJIHNJ_01209	trnL	(pseudo) tRNA-Leu(tag)	SO:0000264
+contig_252	cds	234	512	+	GJIHNJ_01210		hypothetical protein	
+contig_252	cds	553	933	-	GJIHNJ_01211	tctB	Tripartite tricarboxylate transporter TctB family protein	SO:0001217, UniRef:UniRef50_B2ULI8
+contig_252	cds	2646	3089	-	GJIHNJ_01212		hypothetical protein	
+contig_253	cds	281	3088	+	GJIHNJ_01213		Beta-galactosidase	SO:0001217, UniRef:UniRef50_A0A6N2RBE8
+contig_254	cds	177	335	+	GJIHNJ_01214		hypothetical protein	
+contig_254	cds	641	1813	-	GJIHNJ_01215		Tryptophan synthase beta chain 1	SO:0001217, UniRef:UniRef50_Q7M9S1
+contig_254	cds	1810	2457	-	GJIHNJ_01216		N-(5'-phosphoribosyl)anthranilate isomerase	SO:0001217, UniRef:UniRef50_A0A1K1LCC2
+contig_254	cds	2454	3092	-	GJIHNJ_01217		hypothetical protein	PFAM:PF00218.27
+contig_255	cds	95	1021	+	GJIHNJ_01218		1,4-dihydroxy-2-naphthoate octaprenyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8I375
+contig_255	cds	1062	1493	+	GJIHNJ_01219		DUF5666 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UL42
+contig_255	cds	1499	1978	+	GJIHNJ_01220		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A2N8HD41
+contig_255	cds	2035	2880	-	GJIHNJ_01221		Glutamate--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A2S6U3M2
+contig_256	cds	325	1599	+	GJIHNJ_01222		Valine--pyruvate transaminase	SO:0001217, UniRef:UniRef50_A0AAE2WLB8
+contig_256	cds	1620	2495	+	GJIHNJ_01223	yicC	YicC family protein	SO:0001217, UniRef:UniRef50_B2UL37
+contig_256	cds	2492	3094	+	GJIHNJ_01224		Guanylate kinase	SO:0001217, UniRef:UniRef50_A0A7Y2T4I1
+contig_257	cds	12	629	+	GJIHNJ_01225		Acetyltransferase	SO:0001217, UniRef:UniRef50_A0A6N2T2V7
+contig_257	cds	676	1779	+	GJIHNJ_01226		Acyltransferase 3 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPK0
+contig_257	cds	1760	2500	+	GJIHNJ_01227		SGNH hydrolase-type esterase domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPK1
+contig_258	cds	1	177	+	GJIHNJ_01228		hypothetical protein	PFAM:PF02873.21
+contig_258	cds	200	1135	+	GJIHNJ_01229		D-alanine--D-alanine ligase	SO:0001217, UniRef:UniRef50_A0A2F0A5I2
+contig_258	cds	1234	2133	+	GJIHNJ_01230		POTRA domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HF57
+contig_258	cds	2377	2775	-	GJIHNJ_01231		hypothetical protein	
+contig_259	cds	144	1604	+	GJIHNJ_01232		CTP synthase (glutamine hydrolyzing)	SO:0001217, UniRef:UniRef50_A0A2D5BU19
+contig_259	cds	1572	2696	-	GJIHNJ_01233		hypothetical protein	
+contig_260	cds	36	839	-	GJIHNJ_01234		TIGR00282 family metallophosphoesterase	SO:0001217, UniRef:UniRef50_A0A1M6EEP5
+contig_260	cds	872	1342	-	GJIHNJ_01235		Universal stress protein	SO:0001217, UniRef:UniRef50_B2ULC7
+contig_260	cds	1421	2386	-	GJIHNJ_01236		Tryptophan--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A2V6G9Q2
+contig_260	cds	2577	2894	-	GJIHNJ_01237		hypothetical protein	
+contig_261	cds	1	492	+	GJIHNJ_01238		hypothetical protein	PFAM:PF08282.18
+contig_261	cds	596	2578	+	GJIHNJ_01239		Peptidase M60 domain-containing protein	SO:0001217, UniRef:UniRef50_B2ULE8
+contig_262	cds	9	920	+	GJIHNJ_01240		Hydroxymethylbilane synthase	SO:0001217, UniRef:UniRef50_A0A9P4DRL1
+contig_262	cds	1257	1613	-	GJIHNJ_01241		DUF488 domain-containing protein	SO:0001217, UniRef:UniRef50_A5GCZ1
+contig_262	cds	2010	3014	-	GJIHNJ_01242		hypothetical protein	
+contig_263	cds	46	1647	+	GJIHNJ_01243		hypothetical protein	PFAM:PF00270.35, PFAM:PF00271.37
+contig_263	cds	1644	2840	-	GJIHNJ_01244		Glycosyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8HB08
+contig_264	cds	188	1108	+	GJIHNJ_01245		Phage major capsid protein	SO:0001217, UniRef:UniRef50_B2UL46
+contig_264	cds	1315	2109	-	GJIHNJ_01246		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UL45
+contig_265	cds	47	1543	-	GJIHNJ_01247		Propionyl-CoA:succinate CoA transferase	SO:0001217, UniRef:UniRef50_A0A180FK46
+contig_265	cds	1605	2384	-	GJIHNJ_01248		biotin--[biotin carboxyl-carrier protein] ligase	SO:0001217, UniRef:UniRef50_A0A6N2TBS5
+contig_265	cds	2422	3003	-	GJIHNJ_01249		Glutaconyl-CoA decarboxylase subunit beta	SO:0001217, UniRef:UniRef50_A0A7U9SF26
+contig_266	cds	188	2602	+	GJIHNJ_01250		hypothetical protein	
+contig_266	cds	2632	2787	-	GJIHNJ_01251		hypothetical protein	
+contig_267	cds	17	1438	-	GJIHNJ_01252		Alpha-N-acetylgalactosaminidase	SO:0001217, UniRef:UniRef50_Q8ECL7
+contig_267	cds	1605	2621	+	GJIHNJ_01253		Chromosome partition protein Smc	SO:0001217, UniRef:UniRef50_B2UQL6
+contig_267	ncRNA	2673	2767	+	GJIHNJ_01254	Bacteria_small_SRP	Bacterial small signal recognition particle RNA	RFAM:RF00169, SO:0000655
+contig_268	cds	297	1181	+	GJIHNJ_01255		DUF3472 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HCP5
+contig_268	cds	1184	1336	+	GJIHNJ_01256		hypothetical protein	SO:0001217, UniRef:UniRef50_B2ULN5
+contig_268	cds	1569	2042	-	GJIHNJ_01257		hypothetical protein	SO:0001217, UniRef:UniRef50_B2ULN4
+contig_268	cds	2049	2594	-	GJIHNJ_01258		MIP18 family-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1H6KM90
+contig_269	cds	357	1118	+	GJIHNJ_01259		hypothetical protein	
+contig_269	cds	1144	2913	-	GJIHNJ_01260		Transglutaminase-like domain-containing protein	SO:0001217, UniRef:UniRef50_B2URL6
+contig_270	cds	145	1500	+	GJIHNJ_01261		hypothetical protein	
+contig_270	cds	1929	2414	+	GJIHNJ_01262		Transcription regulator AsnC/Lrp ligand binding domain-containing protein	SO:0001217, UniRef:UniRef50_A0A5E6MKG6
+contig_271	cds	105	512	+	GJIHNJ_01263		ATP synthase subunit delta	SO:0001217, UniRef:UniRef50_A0AAP8NNI3
+contig_271	cds	529	2061	+	GJIHNJ_01264		ATP synthase subunit alpha	SO:0001217, UniRef:UniRef50_B2UNX6
+contig_271	cds	2083	2955	+	GJIHNJ_01265		ATP synthase gamma chain	SO:0001217, UniRef:UniRef50_B2UNX5
+contig_272	cds	161	2713	+	GJIHNJ_01266		Major facilitator superfamily (MFS) profile domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NPQ7
+contig_273	cds	51	509	+	GJIHNJ_01267		hypothetical protein	PFAM:PF00587.30
+contig_273	cds	546	1325	+	GJIHNJ_01268		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UPP5
+contig_273	cds	1620	1763	-	GJIHNJ_01269		hypothetical protein	
+contig_273	cds	1808	2422	-	GJIHNJ_01270		DUF148 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8NKL8
+contig_274	cds	400	2601	+	GJIHNJ_01271		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UNY1
+contig_275	cds	10	1158	+	GJIHNJ_01272		N-acetylhexosamine 1-kinase	SO:0001217, UniRef:UniRef50_A0A6N2UVY2
+contig_275	cds	1229	1648	+	GJIHNJ_01273		L-fucose mutarotase	SO:0001217, UniRef:UniRef50_A0A7Y7YN01
+contig_275	cds	1674	2876	+	GJIHNJ_01274		cysteine-S-conjugate beta-lyase	SO:0001217, UniRef:UniRef50_B3JPP9
+contig_276	cds	123	554	-	GJIHNJ_01275		Acyl-CoA thioester hydrolase, YbgC/YbaW family	SO:0001217, UniRef:UniRef50_A0A139TP01
+contig_276	cds	584	1837	+	GJIHNJ_01276		histidine kinase	SO:0001217, UniRef:UniRef50_A0A6N2QYC1
+contig_276	cds	1759	2388	-	GJIHNJ_01277		hypothetical protein	
+contig_276	cds	2689	2940	-	GJIHNJ_01278		hypothetical protein	
+contig_277	cds	43	162	+	GJIHNJ_01279		hypothetical protein	
+contig_277	cds	149	844	+	GJIHNJ_01280		Haloacid dehalogenase	SO:0001217, UniRef:UniRef50_A0A2A2Q0E5
+contig_277	cds	1045	1242	+	GJIHNJ_01281		hypothetical protein	
+contig_277	cds	1309	2235	-	GJIHNJ_01282		Malonyl CoA-acyl carrier protein transacylase	SO:0001217, UniRef:UniRef50_A0A2T6CUA1
+contig_277	cds	2380	2790	-	GJIHNJ_01283		Large ribosomal subunit protein bL17	SO:0001217, UniRef:UniRef50_D1AGS8
+contig_277	cds	2827	2949	-	GJIHNJ_01284		hypothetical protein	
+contig_278	cds	18	377	+	GJIHNJ_01285		hypothetical protein	
+contig_278	cds	489	1073	+	GJIHNJ_01286		hypothetical protein	
+contig_278	cds	1170	1631	+	GJIHNJ_01287		hypothetical protein	
+contig_278	cds	1649	2650	-	GJIHNJ_01288		Dihydroorotate dehydrogenase (quinone)	SO:0001217, UniRef:UniRef50_A0A522B1J8
+contig_279	cds	796	1131	+	GJIHNJ_01289		hypothetical protein	
+contig_279	cds	1545	2672	-	GJIHNJ_01290		Rnd mfp: efflux transporter rnd family mfp subunit	SO:0001217, UniRef:UniRef50_A0A1C7PFB2
+contig_280	cds	14	649	+	GJIHNJ_01291		hypothetical protein	
+contig_280	cds	646	906	+	GJIHNJ_01292		hypothetical protein	
+contig_280	cds	903	1646	+	GJIHNJ_01293		hypothetical protein	
+contig_280	cds	1756	2325	+	GJIHNJ_01294		hypothetical protein	
+contig_281	cds	122	1036	+	GJIHNJ_01295		Endonuclease/exonuclease/phosphatase	SO:0001217, UniRef:UniRef50_B2UPG7
+contig_281	cds	1055	1756	-	GJIHNJ_01296		Ribosomal RNA small subunit methyltransferase I	SO:0001217, UniRef:UniRef50_A0A960MZQ8
+contig_281	cds	1786	2301	-	GJIHNJ_01297		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A139TTF3
+contig_281	cds	2320	2922	-	GJIHNJ_01298		hypothetical protein	PFAM:PF07719.23, PFAM:PF13174.12, PFAM:PF13428.12, PFAM:PF13512.12, PFAM:PF13525.12
+contig_282	cds	586	2331	-	GJIHNJ_01299		Sulfatase	SO:0001217, UniRef:UniRef50_B2UR15
+contig_282	cds	2563	2925	-	GJIHNJ_01300		hypothetical protein	
+contig_283	cds	83	256	-	GJIHNJ_01301		hypothetical protein	
+contig_283	cds	294	593	+	GJIHNJ_01302		hypothetical protein	PFAM:PF02261.22
+contig_283	cds	635	1090	+	GJIHNJ_01303		hypothetical protein	
+contig_283	cds	1252	1893	+	GJIHNJ_01304		Prepilin-type N-terminal cleavage/methylation domain-containing protein	SO:0001217, UniRef:UniRef50_B2UQ46
+contig_283	cds	1897	2055	+	GJIHNJ_01305		hypothetical protein	
+contig_283	cds	2423	2713	-	GJIHNJ_01306		hypothetical protein	
+contig_284	cds	140	1624	-	GJIHNJ_01307		SecDF P1 head subdomain domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPS2
+contig_284	cds	1898	2386	-	GJIHNJ_01308		Transcriptional regulator	SO:0001217, UniRef:UniRef50_B2UPS1
+contig_284	cds	2541	2753	+	GJIHNJ_01309	copG	CopG family transcriptional regulator	SO:0001217, UniRef:UniRef50_B2UPS0
+contig_284	cds	2750	2887	+	GJIHNJ_01310		hypothetical protein	
+contig_285	cds	7	522	+	GJIHNJ_01311		hypothetical protein	PFAM:PF00202.27
+contig_285	cds	931	1506	+	GJIHNJ_01312		Thymidylate synthase	SO:0001217, UniRef:UniRef50_B2UNW2
+contig_285	cds	1466	2665	+	GJIHNJ_01313		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UNW3
+contig_286	cds	143	640	-	GJIHNJ_01314		DUF4313 domain-containing protein	SO:0001217, UniRef:UniRef50_A6LIN3
+contig_286	cds	691	942	-	GJIHNJ_01315		50S ribosomal protein L29	SO:0001217, UniRef:UniRef50_I9E8U6
+contig_286	cds	1012	1899	-	GJIHNJ_01316		SIR2-like domain-containing protein	SO:0001217, UniRef:UniRef50_A6LIN1
+contig_286	cds	1903	2775	-	GJIHNJ_01317		hypothetical protein	
+contig_287	cds	79	426	-	GJIHNJ_01318		hypothetical protein	
+contig_287	cds	515	700	-	GJIHNJ_01319		Large ribosomal subunit protein bL34	SO:0001217, UniRef:UniRef50_A3DHZ3
+contig_287	cds	911	2818	-	GJIHNJ_01320		Glutamate--ammonia ligase, catalytic domain protein	SO:0001217, UniRef:UniRef50_B1C525
+contig_288	cds	31	555	+	GJIHNJ_01321	ruvA	Holliday junction branch migration complex subunit RuvA	SO:0001217, UniRef:UniRef50_B4D6N1
+contig_288	cds	782	1807	+	GJIHNJ_01322		Glyceraldehyde-3-phosphate dehydrogenase	SO:0001217, UniRef:UniRef50_P17721
+contig_289	cds	34	414	+	GJIHNJ_01323		hypothetical protein	
+contig_289	cds	2135	2593	-	GJIHNJ_01324		Biopolymer transport protein ExbD/TolR	SO:0001217, UniRef:UniRef50_A0A139TNJ7
+contig_290	cds	1065	2033	+	GJIHNJ_01325		PEP-CTERM protein-sorting domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6N2TGD5
+contig_290	cds	2168	2842	-	GJIHNJ_01326		Clp ATPase C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A3D4Z6C3
+contig_291	cds	149	583	+	GJIHNJ_01327		hypothetical protein	
+contig_291	cds	643	1161	+	GJIHNJ_01328		hypothetical protein	
+contig_291	cds	1145	2071	+	GJIHNJ_01329		hypothetical protein	SO:0001217, UniRef:UniRef50_B2ULV0
+contig_291	cds	2197	2733	-	GJIHNJ_01330		hypothetical protein	
+contig_292	cds	26	1414	+	GJIHNJ_01331		hypothetical protein	PFAM:PF00702.32
+contig_292	cds	1580	2779	-	GJIHNJ_01332		Transcription termination factor Rho	SO:0001217, UniRef:UniRef50_B2UR37
+contig_293	cds	198	578	+	GJIHNJ_01333		hypothetical protein	
+contig_294	cds	50	769	+	GJIHNJ_01334		hypothetical protein	
+contig_294	cds	1017	1955	+	GJIHNJ_01335		2-oxoisovalerate dehydrogenase subunit alpha	SO:0001217, UniRef:UniRef50_A0A928HHH6
+contig_295	cds	78	665	+	GJIHNJ_01336		hypothetical protein	
+contig_295	cds	681	1283	+	GJIHNJ_01337		hypothetical protein	
+contig_295	cds	1340	1786	-	GJIHNJ_01338		hypothetical protein	
+contig_295	cds	1787	2791	-	GJIHNJ_01339		hypothetical protein	
+contig_296	cds	170	1528	+	GJIHNJ_01340		Glutamate--tRNA ligase	SO:0001217, UniRef:UniRef50_B2UN91
+contig_296	cds	1740	1961	-	GJIHNJ_01341		hypothetical protein	
+contig_296	cds	2235	2498	-	GJIHNJ_01342		hypothetical protein	
+contig_297	cds	31	681	+	GJIHNJ_01343		hypothetical protein	
+contig_297	cds	635	1726	-	GJIHNJ_01344		Phosphate acetyl/butaryl transferase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HD88
+contig_297	cds	1871	2680	+	GJIHNJ_01345		Histidinol-phosphatase	SO:0001217, UniRef:UniRef50_A0A6N2TNM1
+contig_298	cds	81	353	+	GJIHNJ_01346		hypothetical protein	
+contig_298	cds	355	1641	+	GJIHNJ_01347		3-deoxy-D-manno-octulosonic acid transferase	SO:0001217, UniRef:UniRef50_B2UNU2
+contig_298	cds	1625	2593	-	GJIHNJ_01348		Aspartyl protease	SO:0001217, UniRef:UniRef50_A0A139TQF3
+contig_298	cds	2647	2853	-	GJIHNJ_01349		hypothetical protein	
+contig_299	cds	1299	1994	-	GJIHNJ_01350		hypothetical protein	
+contig_299	cds	2041	2280	-	GJIHNJ_01351		hypothetical protein	
+contig_300	cds	114	1130	+	GJIHNJ_01352		Aminodeoxychorismate synthase component 1	SO:0001217, UniRef:UniRef50_A0A6N2SFI2
+contig_300	cds	1111	1725	+	GJIHNJ_01353		4-amino-4-deoxychorismate lyase	SO:0001217, UniRef:UniRef50_B2UNP5
+contig_300	cds	1792	2829	-	GJIHNJ_01354		Cellobiose 2-epimerase	SO:0001217, UniRef:UniRef50_A0A518HI95
+contig_301	cds	981	2075	+	GJIHNJ_01355		Methionyl-tRNA formyltransferase	SO:0001217, UniRef:UniRef50_B2UQR9
+contig_302	cds	369	2798	-	GJIHNJ_01356		DNA polymerase I	SO:0001217, UniRef:UniRef50_A0A851GH26
+contig_303	cds	18	656	+	GJIHNJ_01357		hypothetical protein	
+contig_303	cds	1297	2175	-	GJIHNJ_01358		hypothetical protein	
+contig_304	cds	29	649	+	GJIHNJ_01359		hypothetical protein	
+contig_304	cds	744	1010	+	GJIHNJ_01360		hypothetical protein	
+contig_304	cds	1063	2382	-	GJIHNJ_01361		PDZ domain-containing protein	SO:0001217, UniRef:UniRef50_A0A139TLS4
+contig_305	cds	27	191	+	GJIHNJ_01362		hypothetical protein	
+contig_305	cds	274	2283	+	GJIHNJ_01363		DNA 3'-5' helicase	SO:0001217, UniRef:UniRef50_A0A2V6GH94
+contig_306	cds	2	1198	+	GJIHNJ_01364		hypothetical protein	
+contig_306	cds	1463	2359	+	GJIHNJ_01365		GH16 domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8T921
+contig_306	cds	2521	2748	-	GJIHNJ_01366		hypothetical protein	PFAM:PF19778.5
+contig_307	cds	4	2376	+	GJIHNJ_01367		RNA helicase	SO:0001217, UniRef:UniRef50_A0A1H6KH44
+contig_307	cds	2497	2733	-	GJIHNJ_01368		hypothetical protein	
+contig_308	cds	46	459	+	GJIHNJ_01369		hypothetical protein	
+contig_308	cds	853	1539	+	GJIHNJ_01370		hypothetical protein	PFAM:PF07589.16
+contig_309	cds	392	1516	-	GJIHNJ_01371		UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase	SO:0001217, UniRef:UniRef50_A0A1H6L855
+contig_309	cds	1513	2655	-	GJIHNJ_01372	ftsW	putative peptidoglycan glycosyltransferase FtsW	SO:0001217, UniRef:UniRef50_B2UPW0
+contig_309	cds	2680	2775	-	GJIHNJ_01373		hypothetical protein	
+contig_310	cds	88	615	+	GJIHNJ_01374		hypothetical protein	
+contig_311	cds	432	1772	-	GJIHNJ_01375		Efflux RND transporter periplasmic adaptor subunit	SO:0001217, UniRef:UniRef50_A0AAP8NMT9
+contig_311	cds	1851	2150	-	GJIHNJ_01376		hypothetical protein	PFAM:PF01047.28
+contig_311	cds	2150	2290	-	GJIHNJ_01377		hypothetical protein	
+contig_311	cds	2569	2757	-	GJIHNJ_01378		hypothetical protein	PFAM:PF18389.7
+contig_312	cds	8	376	+	GJIHNJ_01379		hypothetical protein	
+contig_312	cds	788	1894	+	GJIHNJ_01380	bchC	Chlorophyll synthesis pathway protein BchC	SO:0001217, UniRef:UniRef50_S0JJD3
+contig_312	cds	1993	2502	-	GJIHNJ_01381		hypothetical protein	SO:0001217, UniRef:UniRef50_A0AAE3BIJ5
+contig_312	cds	2525	2737	-	GJIHNJ_01382		hypothetical protein	
+contig_313	cds	148	291	-	GJIHNJ_01383		hypothetical protein	
+contig_313	cds	717	1571	-	GJIHNJ_01384		Zinc ribbon domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPV0
+contig_313	cds	1757	2257	+	GJIHNJ_01385		Acetyltransferase	SO:0001217, UniRef:UniRef50_A0A0P0L6E9
+contig_314	cds	55	798	+	GJIHNJ_01386		hypothetical protein	PFAM:PF21307.2, PFAM:PF22124.2
+contig_314	cds	1046	2419	-	GJIHNJ_01387		hypothetical protein	
+contig_315	cds	455	709	+	GJIHNJ_01388		hypothetical protein	
+contig_315	cds	889	2334	-	GJIHNJ_01389		Zinc metalloprotease	SO:0001217, UniRef:UniRef50_A0A2N8HCU5
+contig_316	cds	694	1146	+	GJIHNJ_01390		hypothetical protein	PFAM:PF01242.24
+contig_316	cds	1247	2020	-	GJIHNJ_01391		DUF3313 domain-containing protein	SO:0001217, UniRef:UniRef50_B2UPS7
+contig_316	cds	2141	2746	-	GJIHNJ_01392		hypothetical protein	PFAM:PF00728.28
+contig_317	cds	622	1908	-	GJIHNJ_01393		hypothetical protein	
+contig_317	cds	1893	2567	-	GJIHNJ_01394		hypothetical protein	
+contig_318	cds	104	934	+	GJIHNJ_01395		hypothetical protein	
+contig_318	cds	889	2730	-	GJIHNJ_01396		hypothetical protein	
+contig_319	cds	298	885	+	GJIHNJ_01397		hypothetical protein	
+contig_319	cds	1182	2645	-	GJIHNJ_01398		hypothetical protein	PFAM:PF08676.16
+contig_320	cds	663	1358	-	GJIHNJ_01399		hypothetical protein	
+contig_320	cds	1524	2120	-	GJIHNJ_01400		hypothetical protein	
+contig_321	cds	256	1251	+	GJIHNJ_01401		hypothetical protein	
+contig_321	cds	1319	1834	+	GJIHNJ_01402		hypothetical protein	
+contig_321	cds	1762	2361	-	GJIHNJ_01403	mntP	Putative manganese efflux pump MntP	SO:0001217, UniRef:UniRef50_A0A1Q6UE43
+contig_322	cds	21	413	+	GJIHNJ_01404	mauE	Methylamine utilisation protein MauE domain-containing protein	SO:0001217, UniRef:UniRef50_B2UP06
+contig_322	cds	693	1799	-	GJIHNJ_01405		Peptidase M42 family protein	SO:0001217, UniRef:UniRef50_B2UP05
+contig_322	cds	1915	2463	-	GJIHNJ_01406		hypothetical protein	
+contig_322	cds	2467	2640	+	GJIHNJ_01407		hypothetical protein	
+contig_323	cds	278	538	-	GJIHNJ_01408		Exodeoxyribonuclease 7 small subunit	SO:0001217, UniRef:UniRef50_B2UMV0
+contig_323	cds	546	2423	-	GJIHNJ_01409		Glycosyltransferase RgtA/B/C/D-like domain-containing protein	SO:0001217, UniRef:UniRef50_B2UMU9
+contig_324	cds	169	2307	+	GJIHNJ_01410		F5/8 type C domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2N8HFJ9
+contig_324	cds	2391	2645	-	GJIHNJ_01411	marR	Transcriptional regulator, MarR family	SO:0001217, UniRef:UniRef50_D5AGH5
+contig_325	cds	450	800	-	GJIHNJ_01412	rsfS	Ribosomal silencing factor RsfS	SO:0001217, UniRef:UniRef50_B2UMY0
+contig_325	cds	822	2654	-	GJIHNJ_01413	ftsH	ATP-dependent zinc metalloprotease FtsH	SO:0001217, UniRef:UniRef50_A0A5B8NB55
+contig_326	cds	64	669	+	GJIHNJ_01414		hypothetical protein	
+contig_326	cds	1281	2231	-	GJIHNJ_01415		hypothetical protein	
+contig_327	cds	5	802	+	GJIHNJ_01416		hypothetical protein	PFAM:PF07687.19
+contig_327	cds	1056	2480	+	GJIHNJ_01417		Adenylosuccinate lyase	SO:0001217, UniRef:UniRef50_A0A2S8BRE3
+contig_328	cds	31	441	+	GJIHNJ_01418		hypothetical protein	PFAM:PF00248.27
+contig_328	cds	795	2633	-	GJIHNJ_01419		hypothetical protein	PFAM:PF00515.34, PFAM:PF07719.23
+contig_329	cds	232	1143	+	GJIHNJ_01420		Sulfate adenylyltransferase subunit 2	SO:0001217, UniRef:UniRef50_C1DQ71
+contig_329	cds	1201	2466	-	GJIHNJ_01421		hypothetical protein	
+contig_329	cds	2515	2643	-	GJIHNJ_01422		hypothetical protein	
+contig_330	cds	49	567	+	GJIHNJ_01423		hypothetical protein	PFAM:PF00754.31, PFAM:PF22633.2
+contig_330	cds	811	2547	-	GJIHNJ_01424		hypothetical protein	
+contig_331	cds	37	1161	+	GJIHNJ_01425		ABC transmembrane type-1 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Z8XV56
+contig_331	cds	1518	2042	-	GJIHNJ_01426		hypothetical protein	
+contig_332	cds	91	891	+	GJIHNJ_01427		hypothetical protein	
+contig_332	cds	888	2000	-	GJIHNJ_01428		hypothetical protein	PFAM:PF03717.20
+contig_332	cds	2017	2361	-	GJIHNJ_01429	ftsL	Cell division protein FtsL	SO:0001217, UniRef:UniRef50_A0A9P3ZP80
+contig_332	cds	2384	2611	-	GJIHNJ_01430		hypothetical protein	
+contig_333	cds	9	464	+	GJIHNJ_01431		hypothetical protein	
+contig_333	cds	681	1940	+	GJIHNJ_01432		Efflux transporter, RND family, MFP subunit	SO:0001217, UniRef:UniRef50_B2UP80
+contig_333	cds	1826	2098	-	GJIHNJ_01433		hypothetical protein	
+contig_334	cds	71	1000	-	GJIHNJ_01434		Cysteine synthase	SO:0001217, UniRef:UniRef50_A0A3D1HDF7
+contig_334	cds	1037	2323	-	GJIHNJ_01435		Methionine gamma-lyase	SO:0001217, UniRef:UniRef50_A0A0L0LTQ6
+contig_335	cds	373	906	+	GJIHNJ_01436		hypothetical protein	
+contig_335	cds	924	1928	-	GJIHNJ_01437		Methanol dehydrogenase regulator (MoxR)-like protein	SO:0001217, UniRef:UniRef50_Q7UM89
+contig_336	cds	302	1672	-	GJIHNJ_01438		Glycosyltransferase subfamily 4-like N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAP8T910
+contig_336	cds	1942	2523	-	GJIHNJ_01439		hypothetical protein	
+contig_337	cds	335	1945	+	GJIHNJ_01440		ABC-F family ATP-binding cassette domain-containing protein	SO:0001217, UniRef:UniRef50_A0A960QHV0
+contig_337	cds	2033	2266	-	GJIHNJ_01441		hypothetical protein	
+contig_338	cds	393	1643	+	GJIHNJ_01442		Glycosyltransferase subfamily 4-like N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0AAX0WJC5
+contig_338	cds	1667	2485	-	GJIHNJ_01443		hypothetical protein	
+contig_339	cds	1137	1544	-	GJIHNJ_01444		Tat pathway signal sequence domain protein	SO:0001217, UniRef:UniRef50_A0A139TUC6
+contig_339	cds	1612	2475	-	GJIHNJ_01445		SGNH hydrolase-type esterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9P4DRM5
+contig_340	cds	346	1545	+	GJIHNJ_01446		Glycosyltransferase	SO:0001217, UniRef:UniRef50_B2UQP1
+contig_340	cds	1731	2399	-	GJIHNJ_01447		hypothetical protein	
+contig_341	cds	543	752	+	GJIHNJ_01448		hypothetical protein	SO:0001217, UniRef:UniRef50_B2UQ83
+contig_341	cds	749	2044	+	GJIHNJ_01449		Phosphoadenosine phosphosulfate reductase	SO:0001217, UniRef:UniRef50_B2UQ82
+contig_342	cds	93	665	+	GJIHNJ_01450		hypothetical protein	PFAM:PF24621.2
+contig_342	cds	656	862	-	GJIHNJ_01451		hypothetical protein	
+contig_342	cds	1195	1980	-	GJIHNJ_01452		ABC transporter domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2S7U2K1
+contig_343	cds	322	1449	+	GJIHNJ_01453		hypothetical protein	
+contig_343	cds	1403	1663	-	GJIHNJ_01454	fmdB	Putative regulatory protein FmdB zinc ribbon domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4P5Z0I7
+contig_343	cds	1736	2005	-	GJIHNJ_01455		Small ribosomal subunit protein uS14	SO:0001217, UniRef:UniRef50_Q2S3Q1
+contig_344	cds	86	451	+	GJIHNJ_01456		hypothetical protein	
+contig_344	cds	497	1474	+	GJIHNJ_01457		hypothetical protein	
+contig_344	cds	1986	2510	+	GJIHNJ_01458		hypothetical protein	
+contig_345	cds	127	468	+	GJIHNJ_01459		hypothetical protein	
+contig_345	cds	637	1152	+	GJIHNJ_01460		Secreted protein	SO:0001217, UniRef:UniRef50_A0A139TS06
+contig_345	cds	1310	2134	-	GJIHNJ_01461		CDP-diacylglycerol--serine O-phosphatidyltransferase	SO:0001217, UniRef:UniRef50_A0A2N8IMW1
+contig_345	cds	2167	2460	-	GJIHNJ_01462		hypothetical protein	PFAM:PF02272.25
+contig_346	cds	1181	1936	-	GJIHNJ_01463		putative transcriptional regulatory protein Amuc_0709	SO:0001217, UniRef:UniRef50_B2UQ11
+contig_347	cds	15	1247	+	GJIHNJ_01464		hypothetical protein	PFAM:PF03781.22
+contig_347	cds	1282	2124	+	GJIHNJ_01465		Molecular chaperone	SO:0001217, UniRef:UniRef50_B2UMQ1
+contig_347	cds	2225	2413	-	GJIHNJ_01466		hypothetical protein	

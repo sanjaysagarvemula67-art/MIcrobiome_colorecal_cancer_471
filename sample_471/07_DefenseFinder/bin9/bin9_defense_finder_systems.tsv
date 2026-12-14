@@ -1,0 +1,4 @@
+sys_id	type	subtype	activity	sys_beg	sys_end	protein_in_syst	genes_count	name_of_profiles_in_sys
+contig_6_PARIS_II_1	Paris	PARIS_II	Defense	contig_6_41	contig_6_42	contig_6_41,contig_6_42	2	Paris_II__AriA_AAA21,Paris_II__AriB_DUF4435_II
+contig_14_CAS_Class2-Subtype-II-C_3	Cas	CAS_Class2-Subtype-II-C	Defense	contig_14_42	contig_14_45	contig_14_42,contig_14_43,contig_14_45	3	cas1_I_II_III_IV_V_VI_5,cas2_I_II_III_IV_V_VI_6,cas9_II-A_II-B_II-C_1
+contig_30_SNIPE_2	SNIPE	SNIPE	Defense	contig_30_15	contig_30_15	contig_30_15	1	PD-Lambda-1__PD-Lambda-1

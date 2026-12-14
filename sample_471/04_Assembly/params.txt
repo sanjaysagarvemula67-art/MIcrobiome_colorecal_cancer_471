@@ -1,0 +1,37 @@
+Command line: /opt/anaconda3/envs/cancer_microbiome/bin/metaspades.py	-1	/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198471_R1.fastq.gz	-2	/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198471_R2.fastq.gz	-o	/Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198471	-t	2	-m	10	
+
+System information:
+  SPAdes version: 4.3.0
+  Python version: 3.11.16
+  OS: macOS-27.0-arm64-arm-64bit
+
+Output dir: /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198471
+Mode: read error correction and assembling
+Debug mode is turned OFF
+
+Dataset parameters:
+  Metagenomic mode
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198471_R1.fastq.gz']
+      right reads: ['/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198471_R2.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Read error correction parameters:
+  Iterations: 1
+  PHRED offset will be auto-detected
+  Corrected reads will be compressed
+Assembly parameters:
+  k: [21, 33, 55]
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+  Assembly graph output will use GFA v1.2 format
+Other parameters:
+  Dir for temp files: /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198471/tmp
+  Threads: 2
+  Memory limit (in Gb): 10
+

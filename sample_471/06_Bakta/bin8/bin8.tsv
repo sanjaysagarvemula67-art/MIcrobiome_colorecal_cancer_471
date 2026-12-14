@@ -1,0 +1,1125 @@
+# Annotated with Bakta
+# Software: v1.12.2
+# Database: v6.0, light
+# DOI: 10.1099/mgen.0.000685
+# URL: github.com/oschwengers/bakta
+#Sequence Id	Type	Start	Stop	Strand	Locus Tag	Gene	Product	DbXrefs
+contig_1	cds	10	1374	+	IGCNKM_00001		Terminase large subunit gp17-like C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WTW0
+contig_1	cds	1388	1804	+	IGCNKM_00002		hypothetical protein	
+contig_1	cds	1804	4344	+	IGCNKM_00003		Phage head morphogenesis domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WU49
+contig_1	cds	4578	4994	+	IGCNKM_00004		Virion morphogenesis protein	SO:0001217, UniRef:UniRef50_A0A4Y1WTX1
+contig_1	cds	5030	5524	-	IGCNKM_00005		Gp37 protein	SO:0001217, UniRef:UniRef50_A0A1H4DBL2
+contig_1	cds	5533	5766	-	IGCNKM_00006		hypothetical protein	
+contig_1	cds	5884	6549	-	IGCNKM_00007		DUF3164 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WUG9
+contig_1	cds	6561	6896	-	IGCNKM_00008		hypothetical protein	
+contig_1	cds	6899	7267	-	IGCNKM_00009		hypothetical protein	SO:0001217, UniRef:UniRef50_U6RAH2
+contig_1	cds	7277	7738	-	IGCNKM_00010		DUF1018 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A5B3G8T1
+contig_1	cds	7754	8377	-	IGCNKM_00011		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1H4DBT2
+contig_1	cds	8380	9252	-	IGCNKM_00012		ORC1/DEAH AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A7J0AJA4
+contig_1	cds	9277	11259	-	IGCNKM_00013		Integrase catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_A0A255TCF5
+contig_1	tRNA	11275	11362	-	IGCNKM_00014	trnF	tRNA-Phe(aaa)	SO:0000267
+contig_1	cds	11375	11593	-	IGCNKM_00015		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A5B3G8M8
+contig_1	cds	11605	12063	-	IGCNKM_00016		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A4Y1WU37
+contig_1	cds	12067	12264	-	IGCNKM_00017		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A3E4UNF0
+contig_2	cds	2	889	+	IGCNKM_00018		hypothetical protein	
+contig_2	cds	731	2209	-	IGCNKM_00019		YjgP/YjgQ family permease	SO:0001217, UniRef:UniRef50_A0AA37KSL0
+contig_2	cds	2193	3062	-	IGCNKM_00020		Metal ABC transporter permease	SO:0001217, UniRef:UniRef50_A0A354WXF6
+contig_2	cds	3560	5524	+	IGCNKM_00021		Fibronectin type III domain protein	SO:0001217, UniRef:UniRef50_B0MT80
+contig_2	cds	5543	7318	+	IGCNKM_00022		PDZ domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6FBE7
+contig_2	cds	7463	8764	+	IGCNKM_00023		tRNA (N(6)-L-threonylcarbamoyladenosine(37)-C(2))-methylthiotransferase	SO:0001217, UniRef:UniRef50_A0A7X7BZH5
+contig_2	cds	9140	9904	+	IGCNKM_00024		Chemotaxis methyl-accepting receptor HlyB-like 4HB MCP domain-containing protein	SO:0001217, UniRef:UniRef50_B0MT84
+contig_2	cds	9911	11356	+	IGCNKM_00025		Cation transporter	SO:0001217, UniRef:UniRef50_G5H951
+contig_2	cds	11380	12351	-	IGCNKM_00026		hypothetical protein	
+contig_3	cds	13	1107	+	IGCNKM_00027		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A9D2L521
+contig_3	cds	1394	2710	-	IGCNKM_00028		DNA-damage-inducible protein F	SO:0001217, UniRef:UniRef50_A0A143XPG8
+contig_3	cds	3055	4410	+	IGCNKM_00029		Pseudouridine synthase	SO:0001217, UniRef:UniRef50_A0A143XPB1
+contig_3	cds	4509	5756	-	IGCNKM_00030		Clostripain family	SO:0001217, UniRef:UniRef50_B0MSS5
+contig_3	cds	5955	6692	-	IGCNKM_00031		DUF4919 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IJ64
+contig_3	cds	6772	7773	-	IGCNKM_00032		4-hydroxy-tetrahydrodipicolinate synthase	SO:0001217, UniRef:UniRef50_E4M8I6
+contig_3	cds	7961	10069	-	IGCNKM_00033		DNA ligase	SO:0001217, UniRef:UniRef50_Q7MV47
+contig_3	cds	10425	10748	+	IGCNKM_00034		DNA primase	SO:0001217, UniRef:UniRef50_A0A3D1NQD4
+contig_4	cds	67	954	+	IGCNKM_00035		Glyceraldehyde-3-phosphate dehydrogenase	SO:0001217, UniRef:UniRef50_A0A254SNS5
+contig_4	cds	1088	1495	-	IGCNKM_00036		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MW38
+contig_4	cds	1684	2265	+	IGCNKM_00037		DUF177 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9D8SX10
+contig_4	cds	2287	2472	+	IGCNKM_00038		Large ribosomal subunit protein bL32	SO:0001217, UniRef:UniRef50_Q8A138
+contig_4	cds	2546	3496	+	IGCNKM_00039		Phosphate acyltransferase	SO:0001217, UniRef:UniRef50_A0A7X8I965
+contig_4	cds	3509	4513	+	IGCNKM_00040		Beta-ketoacyl-[acyl-carrier-protein] synthase III 1	SO:0001217, UniRef:UniRef50_Q8ABI8
+contig_4	cds	4869	5390	+	IGCNKM_00041		Ferritin	SO:0001217, UniRef:UniRef50_A0A7Y4Z4M6
+contig_4	cds	5535	5969	+	IGCNKM_00042		Putative beta-lactamase-inhibitor-like PepSY-like domain-containing protein	SO:0001217, UniRef:UniRef50_K0XLI7
+contig_4	cds	6052	6777	-	IGCNKM_00043		DUF5131 domain-containing protein	SO:0001217, UniRef:UniRef50_A6L5B8
+contig_4	cds	7185	8270	-	IGCNKM_00044		AI-2E family transporter	SO:0001217, UniRef:UniRef50_F9Z509
+contig_4	cds	8350	8823	-	IGCNKM_00045		VTT domain-containing protein	SO:0001217, UniRef:UniRef50_Q8A2Q4
+contig_4	cds	9078	9551	-	IGCNKM_00046		GNAT family N-acetyltransferase	SO:0001217, UniRef:UniRef50_A0A9D2ICK6
+contig_4	cds	10222	10725	-	IGCNKM_00047		Thiol peroxidase	SO:0001217, UniRef:UniRef50_A0A7Y1ZZW3
+contig_5	cds	460	1176	+	IGCNKM_00048		Hemolysin III	SO:0001217, UniRef:UniRef50_A0AA36NMZ9
+contig_5	cds	1311	1745	+	IGCNKM_00049	yjaB	Putative N-acetyltransferase YjaB	SO:0001217, UniRef:UniRef50_A0A517VU85
+contig_5	cds	1779	2597	-	IGCNKM_00050		2-hydroxy-6-oxo-6-(2'-aminophenyl)hexa-2, 4-dienoic acid hydrolase	SO:0001217, UniRef:UniRef50_A0A143XR11
+contig_5	cds	2612	2806	-	IGCNKM_00051		hypothetical protein	
+contig_5	cds	2830	3636	-	IGCNKM_00052		hypothetical protein	PFAM:PF01678.24
+contig_5	cds	3862	4608	+	IGCNKM_00053		FMN reductase (NADPH)	SO:0001217, UniRef:UniRef50_A0A379MPC2
+contig_5	cds	4617	7004	+	IGCNKM_00054		Bacterial surface antigen (D15) domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Y4A9K2
+contig_5	cds	7242	7754	-	IGCNKM_00055		hypothetical protein	PFAM:PF03938.19
+contig_5	cds	7877	8293	-	IGCNKM_00056		hypothetical protein	PFAM:PF03938.19
+contig_5	cds	8366	10312	-	IGCNKM_00057		hypothetical protein	PFAM:PF01103.29, PFAM:PF07244.20
+contig_6	cds	69	1085	+	IGCNKM_00058	traJ	Conjugative transposon protein TraJ	SO:0001217, UniRef:UniRef50_A0A5B3GNN8
+contig_6	cds	1104	1727	+	IGCNKM_00059	traK	Bacteroides conjugative transposon TraK protein	SO:0001217, UniRef:UniRef50_D4IQ26
+contig_6	cds	1901	3073	+	IGCNKM_00060	traM	Conjugative transposon protein TraM	SO:0001217, UniRef:UniRef50_A0A3D1NPU3
+contig_6	cds	3081	3935	+	IGCNKM_00061	traN	Conjugative transposon protein TraN	SO:0001217, UniRef:UniRef50_A0A9P3ZHQ3
+contig_6	cds	4034	4279	+	IGCNKM_00062		Antitoxin	SO:0001217, UniRef:UniRef50_A0A1W9R780
+contig_6	cds	4272	4574	+	IGCNKM_00063		Toxin	SO:0001217, UniRef:UniRef50_A0A345H708
+contig_6	cds	4643	4918	-	IGCNKM_00064		Integration host factor subunit beta	SO:0001217, UniRef:UniRef50_A0A2N4X8H0
+contig_6	cds	5043	6374	-	IGCNKM_00065		PcfJ-like protein	SO:0001217, UniRef:UniRef50_A0A1Q6F2T4
+contig_6	cds	6378	6794	-	IGCNKM_00066		PcfK-like protein	SO:0001217, UniRef:UniRef50_A0A4Y1WNP7
+contig_6	cds	6878	8857	-	IGCNKM_00067	parB	Chromosome partitioning protein ParB	SO:0001217, UniRef:UniRef50_A0A3D1NRX0
+contig_7	cds	158	2593	+	IGCNKM_00068		hypothetical protein	
+contig_7	cds	2824	3768	-	IGCNKM_00069	eamA	EamA domain-containing protein	SO:0001217, UniRef:UniRef50_R5AXU6
+contig_7	cds	3981	4943	-	IGCNKM_00070		DUF2851 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MWH8
+contig_7	cds	4947	5267	-	IGCNKM_00071		MIP18 family-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A979GPT6
+contig_7	cds	5280	5696	-	IGCNKM_00072	sufE	Fe-S metabolism protein SufE	SO:0001217, UniRef:UniRef50_A0A1Y4UCV8
+contig_7	cds	5699	7330	-	IGCNKM_00073		Alkaline phosphatase family protein	SO:0001217, UniRef:UniRef50_A0A4Y1X3A9
+contig_7	cds	7439	8062	-	IGCNKM_00074		Chloramphenicol O-acetyltransferase	SO:0001217, UniRef:UniRef50_K0X4S1
+contig_7	cds	8070	9029	-	IGCNKM_00075		GSCFA domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WYG1
+contig_8	cds	364	612	-	IGCNKM_00076		Helicase ATP-binding domain-containing protein	SO:0001217, UniRef:UniRef50_B0MYU1
+contig_8	cds	1464	2324	+	IGCNKM_00077		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MYT9
+contig_8	cds	2490	3023	+	IGCNKM_00078		hypothetical protein	
+contig_8	cds	3088	4299	-	IGCNKM_00079	xerD	Site-specific recombinase XerD	SO:0001217, UniRef:UniRef50_I3YPG9
+contig_8	tRNA	4456	4527	-	IGCNKM_00080	trnT	tRNA-Thr(cgt)	SO:0000270
+contig_8	cds	4761	5450	+	IGCNKM_00081		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_D4IPN1
+contig_8	cds	5740	6987	-	IGCNKM_00082		Collagenase	SO:0001217, UniRef:UniRef50_P33437
+contig_8	cds	7000	7971	-	IGCNKM_00083		Geranylgeranyl pyrophosphate synthase	SO:0001217, UniRef:UniRef50_D4IKZ9
+contig_8	cds	8154	9149	+	IGCNKM_00084		Glucokinase	SO:0001217, UniRef:UniRef50_A0A1G0QT32
+contig_9	cds	93	554	+	IGCNKM_00085		hypothetical protein	PFAM:PF01223.29
+contig_9	cds	936	2405	+	IGCNKM_00086		Competence protein ComEC	SO:0001217, UniRef:UniRef50_A0A1Q6FDE8
+contig_9	cds	2360	3553	+	IGCNKM_00087		SAM-dependent methyltransferase	SO:0001217, UniRef:UniRef50_A0A1Y4A6X6
+contig_9	cds	3577	4947	+	IGCNKM_00088	brkB	YihY/virulence factor BrkB family protein	SO:0001217, UniRef:UniRef50_A0A1Y3QZI7
+contig_9	cds	4944	5726	+	IGCNKM_00089		NADP oxidoreductase	SO:0001217, UniRef:UniRef50_A0A1Y3VIB4
+contig_9	cds	5699	6244	+	IGCNKM_00090		3-deoxy-D-manno-octulosonate 8-phosphate phosphatase	SO:0001217, UniRef:UniRef50_G5HAJ6
+contig_9	cds	6303	8315	-	IGCNKM_00091		Leucine-rich repeat domain-containing protein	SO:0001217, UniRef:UniRef50_A0A358S0V7
+contig_9	cds	8444	8947	-	IGCNKM_00092		hypothetical protein	
+contig_10	cds	763	2700	-	IGCNKM_00093		Peptide transporter	SO:0001217, UniRef:UniRef50_A0A1F0FU04
+contig_10	cds	2915	3883	-	IGCNKM_00094		Hydrolase, alpha/beta domain protein	SO:0001217, UniRef:UniRef50_B0MWG2
+contig_10	cds	3910	5253	-	IGCNKM_00095		hypothetical protein	PFAM:PF01225.30, PFAM:PF02875.26, PFAM:PF08245.18
+contig_10	cds	5315	6391	-	IGCNKM_00096		Mannose-1-phosphate guanylyltransferase	SO:0001217, UniRef:UniRef50_A0A449I2Y7
+contig_10	cds	6643	7215	-	IGCNKM_00097		LUD domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1X0F4
+contig_10	cds	7212	8600	-	IGCNKM_00098		4Fe-4S ferredoxin-type domain-containing protein	SO:0001217, UniRef:UniRef50_G1WEQ1
+contig_10	cds	8597	8854	-	IGCNKM_00099		hypothetical protein	PFAM:PF02754.22
+contig_11	cds	187	1014	-	IGCNKM_00100		DUF4121 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6H0H8
+contig_11	cds	1371	1937	+	IGCNKM_00101		hypothetical protein	
+contig_11	cds	1949	2383	+	IGCNKM_00102		Translesion error-prone DNA polymerase V autoproteolytic subunit	SO:0001217, UniRef:UniRef50_A0A5B3H021
+contig_11	cds	2392	3651	+	IGCNKM_00103		DNA polymerase IV	SO:0001217, UniRef:UniRef50_A0A143XEN8
+contig_11	cds	3653	3943	+	IGCNKM_00104		Nitrous oxide-stimulated promoter	SO:0001217, UniRef:UniRef50_A0A0J1FVD7
+contig_11	cds	3980	6115	-	IGCNKM_00105	recD2	ATP-dependent RecD2 DNA helicase	SO:0001217, UniRef:UniRef50_A0A1E5L4M0
+contig_11	cds	6264	6968	-	IGCNKM_00106		Methyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_I3YJE3
+contig_11	cds	6979	7164	-	IGCNKM_00107		hypothetical protein	
+contig_11	cds	7425	7718	-	IGCNKM_00108	yubB	YubB ferredoxin-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6H092
+contig_11	cds	7763	8122	-	IGCNKM_00109		hypothetical protein	
+contig_12	cds	559	1224	-	IGCNKM_00110		ABC-type branched-chain amino acid transport systems, ATPase component	SO:0001217, UniRef:UniRef50_D4IJ85
+contig_12	cds	1211	1486	-	IGCNKM_00111		hypothetical protein	
+contig_12	cds	1575	2348	-	IGCNKM_00112		DUF5689 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A356I3V0
+contig_12	cds	2326	3096	-	IGCNKM_00113		DUF5689 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MSR5
+contig_12	cds	3103	4338	-	IGCNKM_00114		phosphoserine phosphatase	SO:0001217, UniRef:UniRef50_F9D078
+contig_12	cds	4414	5328	+	IGCNKM_00115		Small-conductance mechanosensitive channel	SO:0001217, UniRef:UniRef50_A0A143XG37
+contig_12	cds	5355	5783	+	IGCNKM_00116		hypothetical protein	
+contig_12	cds	5886	6293	+	IGCNKM_00117		DUF5606 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A928G136
+contig_12	cds	6423	7208	+	IGCNKM_00118		Pyrroline-5-carboxylate reductase	SO:0001217, UniRef:UniRef50_K0WUE4
+contig_12	cds	7517	7993	+	IGCNKM_00119		Methylglyoxal synthase	SO:0001217, UniRef:UniRef50_C6BZQ4
+contig_13	cds	134	889	+	IGCNKM_00120		hypothetical protein	
+contig_13	cds	886	1344	+	IGCNKM_00121		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A4Y1WWT4
+contig_13	cds	1535	1657	+	IGCNKM_00122		hypothetical protein	
+contig_13	cds	1654	2790	+	IGCNKM_00123		Cysteine desulfurase ATPase component	SO:0001217, UniRef:UniRef50_A0A1V0RT98
+contig_13	cds	2735	3268	+	IGCNKM_00124		Formyl transferase N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_K5CAI5
+contig_13	cds	3444	5171	-	IGCNKM_00125		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A1Y3VIK6
+contig_13	cds	5364	7577	-	IGCNKM_00126		Polyribonucleotide nucleotidyltransferase	SO:0001217, UniRef:UniRef50_A0A379MU07
+contig_13	cds	7667	7939	-	IGCNKM_00127		Small ribosomal subunit protein uS15	SO:0001217, UniRef:UniRef50_A0A2E5WJZ9
+contig_14	cds	169	1044	+	IGCNKM_00128		hypothetical protein	
+contig_14	cds	1057	1458	+	IGCNKM_00129		hypothetical protein	
+contig_14	cds	1513	1827	+	IGCNKM_00130		hypothetical protein	
+contig_14	cds	2157	2399	-	IGCNKM_00131		Integral membrane protein	SO:0001217, UniRef:UniRef50_A0A9E0XWS9
+contig_14	cds	2430	4394	+	IGCNKM_00132		Tape measure protein N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WWC0
+contig_14	cds	4396	5028	+	IGCNKM_00133		hypothetical protein	PFAM:PF19512.4
+contig_14	cds	5049	5999	+	IGCNKM_00134		Phage protein D	SO:0001217, UniRef:UniRef50_A0A1H4DD99
+contig_14	cds	5992	6609	+	IGCNKM_00135		DUF3540 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A5B3G9K8
+contig_14	cds	6612	6947	+	IGCNKM_00136		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A5B3G8C3
+contig_14	cds	6925	7221	+	IGCNKM_00137	lysM	LysM domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1H4DDN1
+contig_15	cds	721	2085	-	IGCNKM_00138	dnaA	Chromosomal replication initiator protein DnaA	SO:0001217, UniRef:UniRef50_A0A9D9GHM5
+contig_15	cds	2362	4107	+	IGCNKM_00139		Phosphoglucomutase	SO:0001217, UniRef:UniRef50_A0A379MRE0
+contig_15	cds	4229	5380	-	IGCNKM_00140		cysteine-S-conjugate beta-lyase	SO:0001217, UniRef:UniRef50_A0A416GHH9
+contig_15	cds	5739	6059	-	IGCNKM_00141		Nucleotide pyrophosphohydrolase	SO:0001217, UniRef:UniRef50_A0A7X6XCR5
+contig_15	cds	6188	6835	-	IGCNKM_00142		O-methyltransferase	SO:0001217, UniRef:UniRef50_G5H989
+contig_15	cds	6865	7890	-	IGCNKM_00143		hypothetical protein	PFAM:PF05193.26
+contig_16	cds	52	219	-	IGCNKM_00144		hypothetical protein	
+contig_16	cds	253	1188	-	IGCNKM_00145		Cytochrome bd oxidase, subunit II	SO:0001217, UniRef:UniRef50_A8ETS4
+contig_16	cds	1194	2759	-	IGCNKM_00146		Cytochrome ubiquinol oxidase subunit I	SO:0001217, UniRef:UniRef50_S3XJ20
+contig_16	cds	2826	3056	-	IGCNKM_00147		DUF4492 domain-containing protein	SO:0001217, UniRef:UniRef50_R5GF29
+contig_16	cds	3262	4929	-	IGCNKM_00148		Formate--tetrahydrofolate ligase	SO:0001217, UniRef:UniRef50_Q8A9S8
+contig_16	cds	5290	5925	+	IGCNKM_00149		Phosphoglycolate phosphatase	SO:0001217, UniRef:UniRef50_A0A1Y4CD34
+contig_16	cds	5931	7058	-	IGCNKM_00150		Response regulator with CheY-like receiver, AAA-type ATPase, and DNA-binding domains	SO:0001217, UniRef:UniRef50_I3YN13
+contig_16	cds	7195	7890	-	IGCNKM_00151		hypothetical protein	
+contig_17	cds	172	1845	+	IGCNKM_00152		Phosphoribulokinase/uridine kinase domain-containing protein	SO:0001217, UniRef:UniRef50_G5H654
+contig_17	cds	1901	4729	+	IGCNKM_00153		Glycine dehydrogenase (decarboxylating)	SO:0001217, UniRef:UniRef50_F9YRI2
+contig_17	cds	4804	5337	-	IGCNKM_00154		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_B0MSL1
+contig_17	cds	5451	6011	+	IGCNKM_00155		Peptidyl-prolyl cis-trans isomerase	SO:0001217, UniRef:UniRef50_A0A379MTC1
+contig_17	cds	6113	7270	+	IGCNKM_00156		Protein kinase domain-containing protein	SO:0001217, UniRef:UniRef50_B0MSK9
+contig_18	cds	7	516	+	IGCNKM_00157		hypothetical protein	
+contig_18	cds	1106	1492	+	IGCNKM_00158		MmcQ-like protein	SO:0001217, UniRef:UniRef50_C6XSH7
+contig_18	cds	1517	2095	-	IGCNKM_00159	pnuC	Nicotinamide mononucleotide transporter PnuC	SO:0001217, UniRef:UniRef50_B0MWX5
+contig_18	cds	2099	4345	-	IGCNKM_00160		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0A1Y3QWT1
+contig_18	cds	4750	5805	-	IGCNKM_00161		Aldose 1-epimerase	SO:0001217, UniRef:UniRef50_A0A4Y1WY06
+contig_18	cds	5808	7340	-	IGCNKM_00162		Glutamate--tRNA ligase	SO:0001217, UniRef:UniRef50_A6LEA1
+contig_19	cds	149	238	-	IGCNKM_00163		hypothetical protein	
+contig_19	cds	363	959	-	IGCNKM_00164		DUF2284 domain-containing protein	SO:0001217, UniRef:UniRef50_Q8A6D5
+contig_19	cds	1171	1908	-	IGCNKM_00165		Transmembrane protein	SO:0001217, UniRef:UniRef50_Q8A944
+contig_19	cds	1912	2412	-	IGCNKM_00166		Uncharacterized conserved protein	SO:0001217, UniRef:UniRef50_D4IQL2
+contig_19	cds	2409	3176	-	IGCNKM_00167		Threonine/serine exporter-like N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_Q8A942
+contig_19	cds	3191	3946	-	IGCNKM_00168		ABC transporter domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7Y5
+contig_19	cds	3943	4923	-	IGCNKM_00169		Iron ABC transporter permease	SO:0001217, UniRef:UniRef50_I9H5L3
+contig_19	cds	4924	6063	-	IGCNKM_00170		Fe/B12 periplasmic-binding domain-containing protein	SO:0001217, UniRef:UniRef50_I9SGQ5
+contig_19	cds	6068	7342	-	IGCNKM_00171		hypothetical protein	PFAM:PF00593.30
+contig_20	cds	1488	2720	-	IGCNKM_00172		Bacterial surface antigen (D15) domain-containing protein	SO:0001217, UniRef:UniRef50_D4IJM5
+contig_20	cds	2730	3251	-	IGCNKM_00173		DUF4252 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IJM6
+contig_20	cds	3295	3768	-	IGCNKM_00174		hypothetical protein	
+contig_20	cds	4113	4676	+	IGCNKM_00175		Maltose/galactoside acetyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_F5ITN0
+contig_20	cds	5050	5742	+	IGCNKM_00176		Xaa-Pro dipeptidyl-peptidase-like domain-containing protein	SO:0001217, UniRef:UniRef50_U1QAX8
+contig_20	cds	5953	6432	+	IGCNKM_00177	yfkJ	Low molecular weight protein-tyrosine-phosphatase YfkJ	SO:0001217, UniRef:UniRef50_A0A143XU00
+contig_20	cds	6544	7413	-	IGCNKM_00178	porV	Type IX secretion system protein PorV domain-containing protein	SO:0001217, UniRef:UniRef50_B0MXU0
+contig_21	cds	1202	1984	-	IGCNKM_00179		DUF4493 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MWC5
+contig_21	cds	2005	3804	-	IGCNKM_00180		BACON domain-containing protein	SO:0001217, UniRef:UniRef50_B0MWC4
+contig_21	cds	4007	4348	-	IGCNKM_00181		hypothetical protein	PFAM:PF13201.12
+contig_21	cds	4288	6387	-	IGCNKM_00182		Putative carbohydrate metabolism domain-containing protein	SO:0001217, UniRef:UniRef50_B0MWC3
+contig_21	cds	6405	6551	-	IGCNKM_00183		hypothetical protein	
+contig_21	cds	6746	7363	-	IGCNKM_00184		hypothetical protein	PFAM:PF00326.27, PFAM:PF00561.26, PFAM:PF01738.24, PFAM:PF20434.5
+contig_22	cds	369	1067	-	IGCNKM_00185		ABC transporter domain-containing protein	SO:0001217, UniRef:UniRef50_F8WXG5
+contig_22	cds	1280	2833	-	IGCNKM_00186		DUF4836 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MW31
+contig_22	cds	3335	3772	-	IGCNKM_00187	doxX	DoxX family protein	SO:0001217, UniRef:UniRef50_A6LI98
+contig_22	cds	4061	5410	-	IGCNKM_00188		Adenylosuccinate lyase	SO:0001217, UniRef:UniRef50_Q7MVE4
+contig_22	cds	5647	6060	+	IGCNKM_00189		hypothetical protein	
+contig_22	cds	6069	6812	+	IGCNKM_00190		ABC transporter permease	SO:0001217, UniRef:UniRef50_F9ZA33
+contig_23	cds	51	1019	+	IGCNKM_00191		hypothetical protein	PFAM:PF02836.23
+contig_23	cds	943	1545	-	IGCNKM_00192		hypothetical protein	
+contig_23	cds	1542	3047	-	IGCNKM_00193		4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)	SO:0001217, UniRef:UniRef50_D4IKZ3
+contig_23	cds	3159	3560	-	IGCNKM_00194	terB	TerB family tellurite resistance protein	SO:0001217, UniRef:UniRef50_I3YNR3
+contig_23	cds	3943	6054	+	IGCNKM_00195	recG	ATP-dependent DNA helicase RecG	SO:0001217, UniRef:UniRef50_Q8A0U7
+contig_23	cds	6315	7118	+	IGCNKM_00196		DUF3108 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IKZ5
+contig_24	cds	196	1302	-	IGCNKM_00197		Major capsid protein E	SO:0001217, UniRef:UniRef50_B0MUJ8
+contig_24	cds	1318	1881	-	IGCNKM_00198		hypothetical protein	
+contig_24	cds	1897	2538	-	IGCNKM_00199		hypothetical protein	
+contig_24	tRNA	2931	3003	-	IGCNKM_00200	trnF	tRNA-Phe(gaa)	SO:0000267
+contig_24	cds	3221	3868	+	IGCNKM_00201		Nitroreductase domain-containing protein	SO:0001217, UniRef:UniRef50_E4MEH3
+contig_24	cds	4368	5651	+	IGCNKM_00202		UPF0597 protein BT_2080	SO:0001217, UniRef:UniRef50_Q8A606
+contig_24	cds	5828	7063	-	IGCNKM_00203		3-deoxy-D-manno-octulosonic acid transferase	SO:0001217, UniRef:UniRef50_A0A2T0X629
+contig_25	cds	23	991	+	IGCNKM_00204		DUF4988 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MV01
+contig_25	cds	1119	1871	-	IGCNKM_00205		Metal-dependent hydrolase	SO:0001217, UniRef:UniRef50_A0AA37NZV0
+contig_25	cds	1893	3095	-	IGCNKM_00206		L-serine ammonia-lyase	SO:0001217, UniRef:UniRef50_A0A379CH27
+contig_25	cds	3720	4082	+	IGCNKM_00207		hypothetical protein	
+contig_25	cds	4454	4747	-	IGCNKM_00208		hypothetical protein	
+contig_25	cds	4901	5095	-	IGCNKM_00209		Large ribosomal subunit protein bL35	SO:0001217, UniRef:UniRef50_Q9I0A1
+contig_25	cds	5658	6344	+	IGCNKM_00210		Methyltransferase	SO:0001217, UniRef:UniRef50_A0A174B2J9
+contig_25	cds	6360	7082	+	IGCNKM_00211		DUF1919 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F296
+contig_26	cds	64	738	+	IGCNKM_00212		hypothetical protein	
+contig_26	cds	1232	1843	-	IGCNKM_00213		hypothetical protein	
+contig_26	cds	2003	2476	-	IGCNKM_00214		hypothetical protein	
+contig_26	cds	2477	3373	-	IGCNKM_00215		ParB/RepB/Spo0J family partition protein	SO:0001217, UniRef:UniRef50_A0A9D9CIU6
+contig_26	cds	3378	4157	-	IGCNKM_00216		Sporulation initiation inhibitor protein Soj	SO:0001217, UniRef:UniRef50_A0A143XR82
+contig_26	cds	4291	5229	+	IGCNKM_00217		CAAX amino terminal protease family protein	SO:0001217, UniRef:UniRef50_B0MZY5
+contig_26	cds	5513	6394	+	IGCNKM_00218		hypothetical protein	
+contig_27	cds	289	1191	+	IGCNKM_00219		1,4-dihydroxy-2-naphthoate octaprenyltransferase	SO:0001217, UniRef:UniRef50_B0MSL7
+contig_27	cds	1671	2897	+	IGCNKM_00220		Exodeoxyribonuclease 7 large subunit	SO:0001217, UniRef:UniRef50_B0MSN1
+contig_27	cds	2911	3099	+	IGCNKM_00221		Exodeoxyribonuclease 7 small subunit	SO:0001217, UniRef:UniRef50_A0A6I0E8W0
+contig_27	cds	3101	3880	+	IGCNKM_00222		Methyltransferase type 11 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A143XKZ4
+contig_27	cds	3862	4746	-	IGCNKM_00223	araC	Transcriptional regulator, AraC family	SO:0001217, UniRef:UniRef50_B0MSM8
+contig_27	cds	4849	5511	+	IGCNKM_00224		3,4-dihydroxy-2-butanone 4-phosphate synthase	SO:0001217, UniRef:UniRef50_P59556
+contig_27	cds	5781	7064	-	IGCNKM_00225		S1 RNA-binding domain-containing protein	SO:0001217, UniRef:UniRef50_A0A520UE23
+contig_28	cds	39	1247	+	IGCNKM_00226		Thiamine pyrophosphate enzyme TPP-binding domain-containing protein	SO:0001217, UniRef:UniRef50_A0A3C0BA59
+contig_28	cds	1255	1839	+	IGCNKM_00227		Indolepyruvate ferredoxin oxidoreductase, beta chain	SO:0001217, UniRef:UniRef50_B0VHU4
+contig_28	cds	1839	3155	+	IGCNKM_00228		Aminotransferase	SO:0001217, UniRef:UniRef50_A0A139K739
+contig_28	cds	3395	4690	+	IGCNKM_00229		Acetyl-CoA hydrolase/transferase	SO:0001217, UniRef:UniRef50_E4MC07
+contig_28	cds	5192	5869	+	IGCNKM_00230	macB	Macrolide export ATP-binding/permease protein MacB	SO:0001217, UniRef:UniRef50_A0A1V6HAT2
+contig_28	cds	5992	6951	-	IGCNKM_00231		hypothetical protein	
+contig_29	cds	60	1736	+	IGCNKM_00232		hypothetical protein	
+contig_29	cds	1733	2557	+	IGCNKM_00233		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_D4ILY1
+contig_29	cds	2565	2909	+	IGCNKM_00234		Ribosome-binding factor A	SO:0001217, UniRef:UniRef50_B0MY67
+contig_29	cds	2985	4139	+	IGCNKM_00235		ABC-type transport system, involved in lipoprotein release, permease component	SO:0001217, UniRef:UniRef50_I3YL78
+contig_29	cds	4141	4995	+	IGCNKM_00236		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MY65
+contig_29	cds	5006	6070	+	IGCNKM_00237		Amidohydrolase	SO:0001217, UniRef:UniRef50_A0A4Y1WUS2
+contig_29	cds	6205	7002	-	IGCNKM_00238	xerC	Tyrosine recombinase XerC	SO:0001217, UniRef:UniRef50_A0A4Y1WSQ1
+contig_30	cds	270	1151	+	IGCNKM_00239		GTPase Era	SO:0001217, UniRef:UniRef50_A0AA97DBH8
+contig_30	cds	1173	3188	+	IGCNKM_00240		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A1Y4AKU7
+contig_30	cds	3214	4614	+	IGCNKM_00241		Lysosomal dipeptide transporter MFSD1	SO:0001217, UniRef:UniRef50_F4KNP7
+contig_30	cds	4787	5923	-	IGCNKM_00242		Glycosyltransferase, group 1 family protein	SO:0001217, UniRef:UniRef50_B0MX33
+contig_30	cds	6117	6950	-	IGCNKM_00243		hypothetical protein	PFAM:PF13899.12
+contig_31	cds	126	1103	+	IGCNKM_00244		hypothetical protein	PFAM:PF02080.26
+contig_31	cds	1246	1701	+	IGCNKM_00245		GAF domain-containing protein	SO:0001217, UniRef:UniRef50_A0A062XX06
+contig_31	cds	1801	1971	+	IGCNKM_00246		hypothetical protein	
+contig_31	cds	1968	3242	-	IGCNKM_00247	ompA	OmpA family protein	SO:0001217, UniRef:UniRef50_B0MYW7
+contig_31	cds	3434	3649	-	IGCNKM_00248		hypothetical protein	
+contig_31	cds	3673	5937	-	IGCNKM_00249		Vitamin B12-dependent ribonucleotide reductase	SO:0001217, UniRef:UniRef50_A0A132H119
+contig_31	cds	6479	6814	-	IGCNKM_00250	ridA	RidA family protein	SO:0001217, UniRef:UniRef50_A0A0K8J532
+contig_32	cds	79	1455	-	IGCNKM_00251		N-acetyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_I3YNP6
+contig_32	cds	1452	3350	-	IGCNKM_00252		Sulfatase N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7C2
+contig_32	cds	3382	4233	-	IGCNKM_00253		nicotinate-nucleotide diphosphorylase (carboxylating)	SO:0001217, UniRef:UniRef50_A0A4Q3W2Y5
+contig_32	cds	4669	5457	-	IGCNKM_00254		tRNA (guanine-N(7)-)-methyltransferase	SO:0001217, UniRef:UniRef50_A0A3D1NN65
+contig_32	cds	5464	5892	-	IGCNKM_00255		YtkA-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A894KKT5
+contig_32	cds	5902	6723	-	IGCNKM_00256		hypothetical protein	
+contig_33	cds	22	240	+	IGCNKM_00257		hypothetical protein	PFAM:PF02272.25
+contig_33	cds	247	1134	+	IGCNKM_00258		HTH lysR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Y4C568
+contig_33	cds	1363	1917	+	IGCNKM_00259		Acetyltransferase, GNAT family	SO:0001217, UniRef:UniRef50_B0MTX1
+contig_33	cds	2002	2955	-	IGCNKM_00260		Sulfate exporter family transporter	SO:0001217, UniRef:UniRef50_A0A254RZB8
+contig_33	cds	3088	4566	-	IGCNKM_00261		Peptidase dimerization domain protein	SO:0001217, UniRef:UniRef50_B0MTX5
+contig_33	cds	4871	5299	+	IGCNKM_00262		Lipoprotein	SO:0001217, UniRef:UniRef50_B0MTX6
+contig_33	tRNA	5533	5616	-	IGCNKM_00263	trnL	tRNA-Leu(gag)	SO:0000264
+contig_33	cds	5792	6595	-	IGCNKM_00264		hypothetical protein	
+contig_34	cds	288	1220	-	IGCNKM_00265		Glycosyltransferase family 2 protein	SO:0001217, UniRef:UniRef50_K1RIC6
+contig_34	tRNA	1716	1790	-	IGCNKM_00266	trnE	tRNA-Glu(ctc)	SO:0000259
+contig_34	cds	2000	2740	+	IGCNKM_00267		DUF3298 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MUQ2
+contig_34	cds	2852	2986	-	IGCNKM_00268		hypothetical protein	
+contig_34	cds	3060	3644	-	IGCNKM_00269	sigE	ECF RNA polymerase sigma factor SigE	SO:0001217, UniRef:UniRef50_A0A949RB84
+contig_34	cds	3863	4804	-	IGCNKM_00270	fieF	Ferrous-iron efflux pump FieF	SO:0001217, UniRef:UniRef50_A0A1V5VIU6
+contig_34	cds	4801	5328	-	IGCNKM_00271		Pyridoxamine 5'-phosphate oxidase family protein	SO:0001217, UniRef:UniRef50_B3JQD3
+contig_34	cds	5411	6589	-	IGCNKM_00272		Proline--tRNA ligase	SO:0001217, UniRef:UniRef50_M4ZST0
+contig_35	cds	2	493	+	IGCNKM_00273		hypothetical protein	PFAM:PF20258.4, PFAM:PF20259.3
+contig_35	cds	857	1801	+	IGCNKM_00274		DUF368 domain-containing protein	SO:0001217, UniRef:UniRef50_F9Z9E7
+contig_35	cds	1808	2542	+	IGCNKM_00275		Shikimate 5-dehydrogenase	SO:0001217, UniRef:UniRef50_H6KZ69
+contig_35	cds	2772	2984	-	IGCNKM_00276		DUF2007 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IJP8
+contig_36	cds	28	939	+	IGCNKM_00277		hypothetical protein	
+contig_36	cds	1235	1789	-	IGCNKM_00278		Bacterial Pleckstrin-like y domain-containing protein	SO:0001217, UniRef:UniRef50_A0A943AQ23
+contig_36	cds	1773	2471	-	IGCNKM_00279		2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase	SO:0001217, UniRef:UniRef50_A0A943M1G5
+contig_36	cds	2447	2866	-	IGCNKM_00280		Pyridoxamine 5'-phosphate oxidase N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A7X9I8L4
+contig_36	cds	2863	4176	-	IGCNKM_00281	mepM	Murein DD-endopeptidase MepM	SO:0001217, UniRef:UniRef50_A0A143XJU9
+contig_36	cds	4409	5431	+	IGCNKM_00282		Tetraacyldisaccharide 4'-kinase	SO:0001217, UniRef:UniRef50_D4INA7
+contig_36	cds	5415	6221	+	IGCNKM_00283		Purine nucleoside phosphorylase	SO:0001217, UniRef:UniRef50_A0A0A2E970
+contig_37	cds	456	545	-	IGCNKM_00284		Mitochondrial mRNA-processing protein COX24 C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_G5H6U2
+contig_37	cds	574	846	-	IGCNKM_00285		DNA-binding protein HU	SO:0001217, UniRef:UniRef50_H1HJA8
+contig_37	cds	1342	2892	+	IGCNKM_00286	pglZ	PglZ domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9D8SV48
+contig_37	cds	2896	3312	+	IGCNKM_00287	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE	SO:0001217, UniRef:UniRef50_A0A5B8A6B4
+contig_37	cds	3865	4278	+	IGCNKM_00288		Coenzyme Q-binding protein COQ10 START domain-containing protein	SO:0001217, UniRef:UniRef50_G5H6S9
+contig_37	cds	4485	5084	-	IGCNKM_00289		hypothetical protein	PFAM:PF00293.34
+contig_37	cds	5156	6340	-	IGCNKM_00290		hypothetical protein	
+contig_38	cds	287	1222	+	IGCNKM_00291		Carboxylesterase type B domain-containing protein	SO:0001217, UniRef:UniRef50_B0MXU6
+contig_38	cds	1487	3331	-	IGCNKM_00292		Glutamine--fructose-6-phosphate aminotransferase [isomerizing]	SO:0001217, UniRef:UniRef50_Q8AAB1
+contig_38	cds	3817	5181	-	IGCNKM_00293		Peptidase M20 dimerisation domain-containing protein	SO:0001217, UniRef:UniRef50_A0A5M4BAL9
+contig_38	cds	5191	5616	-	IGCNKM_00294	nlpE	Lipoprotein NlpE	SO:0001217, UniRef:UniRef50_U6RTV2
+contig_38	cds	5621	6508	-	IGCNKM_00295		Phosphoglucosamine mutase	SO:0001217, UniRef:UniRef50_A0A3S0BMC5
+contig_39	cds	752	1042	-	IGCNKM_00296		Zn-ribbon-containing, possibly RNA-binding protein and truncated derivatives	SO:0001217, UniRef:UniRef50_D4INI0
+contig_39	cds	1039	2127	-	IGCNKM_00297	recF	DNA replication and repair protein RecF	SO:0001217, UniRef:UniRef50_G5H6B2
+contig_39	cds	2223	2375	-	IGCNKM_00298		hypothetical protein	
+contig_39	cds	2529	2969	-	IGCNKM_00299		Large ribosomal subunit protein bL9	SO:0001217, UniRef:UniRef50_A6H0P1
+contig_39	cds	2988	3266	-	IGCNKM_00300		Small ribosomal subunit protein bS18	SO:0001217, UniRef:UniRef50_Q11RW9
+contig_39	cds	3270	3614	-	IGCNKM_00301		Small ribosomal subunit protein bS6	SO:0001217, UniRef:UniRef50_A6H0P3
+contig_39	cds	3957	4535	-	IGCNKM_00302		Adenylate kinase	SO:0001217, UniRef:UniRef50_A0A4Y1WZ26
+contig_39	cds	4707	5744	+	IGCNKM_00303		Thiamine-monophosphate kinase	SO:0001217, UniRef:UniRef50_A0A379MTR5
+contig_39	cds	5747	6253	-	IGCNKM_00304		hypothetical protein	
+contig_40	cds	81	3920	+	IGCNKM_00305		DNA-directed RNA polymerase subunit beta'	SO:0001217, UniRef:UniRef50_Q7MX26
+contig_40	tRNA	4252	4323	-	IGCNKM_00306	trnR	tRNA-Arg(cct)	SO:0001036
+contig_40	cds	4491	5975	-	IGCNKM_00307		Long-chain fatty acid transporter	SO:0001217, UniRef:UniRef50_A0AA37NP42
+contig_40	tRNA	6334	6418	+	IGCNKM_00308	trnS	tRNA-Ser(tga)	SO:0000269
+contig_41	cds	29	895	+	IGCNKM_00309		hypothetical protein	
+contig_41	cds	965	3595	-	IGCNKM_00310		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0A1Y3QQX9
+contig_41	cds	3966	4448	-	IGCNKM_00311		hypothetical protein	PFAM:PF01381.28
+contig_41	cds	5104	5490	-	IGCNKM_00312		HIT domain-containing protein	SO:0001217, UniRef:UniRef50_K0WRV3
+contig_41	cds	5680	6036	-	IGCNKM_00313		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MSQ6
+contig_41	cds	6049	6426	-	IGCNKM_00314		hypothetical protein	PFAM:PF13291.12
+contig_42	cds	140	361	+	IGCNKM_00315		hypothetical protein	
+contig_42	cds	413	1549	+	IGCNKM_00316		Periplasmic binding protein	SO:0001217, UniRef:UniRef50_B0MU74
+contig_42	cds	1554	2558	+	IGCNKM_00317		Iron ABC transporter permease	SO:0001217, UniRef:UniRef50_I9H5L3
+contig_42	cds	2555	3313	+	IGCNKM_00318		ABC transporter domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7Y5
+contig_42	cds	3961	4362	+	IGCNKM_00319		hypothetical protein	
+contig_42	cds	4365	5642	+	IGCNKM_00320		Phosphoadenosine phosphosulphate reductase domain-containing protein	SO:0001217, UniRef:UniRef50_Q8A5C8
+contig_42	cds	5626	6195	+	IGCNKM_00321		ParB/Sulfiredoxin domain-containing protein	SO:0001217, UniRef:UniRef50_Q9CFL9
+contig_43	cds	112	1452	+	IGCNKM_00322		hypothetical protein	PFAM:PF13004.13
+contig_43	cds	1990	2634	-	IGCNKM_00323		MPN domain-containing protein	SO:0001217, UniRef:UniRef50_A0A143XTK1
+contig_43	cds	2631	3425	-	IGCNKM_00324		Ribonuclease 3	SO:0001217, UniRef:UniRef50_A0A928FYK6
+contig_43	cds	3441	4688	-	IGCNKM_00325		3-oxoacyl-[acyl-carrier-protein] synthase 2	SO:0001217, UniRef:UniRef50_H6L5M1
+contig_43	cds	4731	4967	-	IGCNKM_00326		Acyl carrier protein	SO:0001217, UniRef:UniRef50_Q8A2E6
+contig_43	cds	5133	5834	+	IGCNKM_00327	pepE	Dipeptidase PepE	SO:0001217, UniRef:UniRef50_A0A434AWN2
+contig_44	cds	37	1227	+	IGCNKM_00328		UvrABC system protein A	SO:0001217, UniRef:UniRef50_A0A3M1EVC2
+contig_44	cds	1270	1821	+	IGCNKM_00329		DUF4251 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MST8
+contig_44	cds	2110	2685	+	IGCNKM_00330		DNA-3-methyladenine glycosylase I	SO:0001217, UniRef:UniRef50_A0A7Y9L8T3
+contig_44	cds	2860	3261	+	IGCNKM_00331		Peptidyl-prolyl cis-trans isomerase	SO:0001217, UniRef:UniRef50_E3E821
+contig_44	cds	3625	4107	-	IGCNKM_00332		2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	SO:0001217, UniRef:UniRef50_Q06756
+contig_44	cds	4409	4903	+	IGCNKM_00333		Exonuclease	SO:0001217, UniRef:UniRef50_A0A120A2Q6
+contig_44	cds	5298	5882	-	IGCNKM_00334		hypothetical protein	
+contig_45	cds	1	1551	+	IGCNKM_00335	yhbU	Putative protease YhbU	SO:0001217, UniRef:UniRef50_A0A143XVJ3
+contig_45	cds	1762	2646	+	IGCNKM_00336		S-adenosylmethionine-dependent methyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_E4ME39
+contig_45	cds	2701	2994	+	IGCNKM_00337		hypothetical protein	
+contig_45	cds	3001	3561	-	IGCNKM_00338		Chromate transporter	SO:0001217, UniRef:UniRef50_A0A4Y1WNL1
+contig_45	cds	3558	4100	-	IGCNKM_00339		hypothetical protein	
+contig_45	cds	4097	4858	-	IGCNKM_00340		Ribosomal RNA small subunit methyltransferase E	SO:0001217, UniRef:UniRef50_A0A143XUU6
+contig_45	cds	5239	6189	-	IGCNKM_00341		hypothetical protein	
+contig_46	cds	63	155	+	IGCNKM_00342		hypothetical protein	
+contig_46	cds	190	1347	+	IGCNKM_00343		Fucose permease	SO:0001217, UniRef:UniRef50_A0A1H3YYR3
+contig_46	cds	1352	1993	+	IGCNKM_00344		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_B0MXD0
+contig_46	cds	1997	2980	+	IGCNKM_00345		PhoH-like protein	SO:0001217, UniRef:UniRef50_A0A132H186
+contig_46	cds	3010	4473	+	IGCNKM_00346		Peptidase M20 dimerisation domain-containing protein	SO:0001217, UniRef:UniRef50_G5H9K6
+contig_46	cds	4489	5481	+	IGCNKM_00347		DAGKc domain-containing protein	SO:0001217, UniRef:UniRef50_R6WR43
+contig_47	cds	5	481	+	IGCNKM_00348		Urease accessory protein UreH-like transmembrane domain-containing protein	SO:0001217, UniRef:UniRef50_K5ZFS4
+contig_47	cds	509	817	+	IGCNKM_00349		Cupin type-2 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A7J5V0V2
+contig_47	cds	1221	2693	-	IGCNKM_00350		OmpA-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A413B2T6
+contig_47	cds	2747	4201	-	IGCNKM_00351		Plasmid recombination enzyme	SO:0001217, UniRef:UniRef50_U2CXG8
+contig_47	cds	4419	5243	-	IGCNKM_00352	marR	MarR family transcriptional regulator	SO:0001217, UniRef:UniRef50_S0FBQ1
+contig_47	cds	5255	5824	-	IGCNKM_00353		hypothetical protein	
+contig_47	cds	5821	6075	-	IGCNKM_00354		hypothetical protein	
+contig_48	cds	154	393	+	IGCNKM_00355		hypothetical protein	
+contig_48	cds	912	2033	-	IGCNKM_00356		Tryptophan--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A1C6FA72
+contig_48	cds	2156	3049	+	IGCNKM_00357		Transcriptional regulator	SO:0001217, UniRef:UniRef50_I3YP20
+contig_48	cds	3209	3559	+	IGCNKM_00358	rsfS	Ribosomal silencing factor RsfS	SO:0001217, UniRef:UniRef50_A0A7D3XJK9
+contig_48	cds	3599	5662	+	IGCNKM_00359	ftsH	ATP-dependent zinc metalloprotease FtsH	SO:0001217, UniRef:UniRef50_A0A1Y4AKR4
+contig_49	cds	6	1022	+	IGCNKM_00360		hypothetical protein	
+contig_49	cds	1211	1522	+	IGCNKM_00361		hypothetical protein	
+contig_49	cds	1619	1957	-	IGCNKM_00362		TIGR04076 family protein	SO:0001217, UniRef:UniRef50_F9ZAD3
+contig_49	cds	2030	3121	-	IGCNKM_00363		hypothetical protein	PFAM:PF03147.19, PFAM:PF03484.21, PFAM:PF17759.6
+contig_49	cds	3153	4487	-	IGCNKM_00364		hypothetical protein	PFAM:PF01588.26, PFAM:PF03483.22
+contig_49	cds	4548	5423	-	IGCNKM_00365		Putative 4-hydroxybenzoate polyprenyltransferase	SO:0001217, UniRef:UniRef50_B0MYB7
+contig_50	cds	17	598	+	IGCNKM_00366		hypothetical protein	PFAM:PF00365.25
+contig_50	cds	625	1626	+	IGCNKM_00367	ydjH	Putative sugar kinase YdjH	SO:0001217, UniRef:UniRef50_A0A143XEE1
+contig_50	cds	2130	3038	-	IGCNKM_00368		Glycosyltransferase, group 2 family protein	SO:0001217, UniRef:UniRef50_B0MV15
+contig_50	cds	3338	4204	-	IGCNKM_00369		Lipoprotein	SO:0001217, UniRef:UniRef50_B0MV16
+contig_50	cds	4481	5008	-	IGCNKM_00370		Protein ppBat	SO:0001217, UniRef:UniRef50_Q8A8A4
+contig_50	cds	5166	5525	+	IGCNKM_00371		HTH hxlR-type domain-containing protein	SO:0001217, UniRef:UniRef50_H1DDL8
+contig_50	cds	5610	6059	-	IGCNKM_00372		hypothetical protein	
+contig_51	cds	5	1336	+	IGCNKM_00373		Glucose-6-phosphate isomerase	SO:0001217, UniRef:UniRef50_Q8A5W2
+contig_51	cds	1773	2279	-	IGCNKM_00374		hypothetical protein	PFAM:PF13648.12
+contig_51	cds	2473	3123	-	IGCNKM_00375		DNA-binding response regulator	SO:0001217, UniRef:UniRef50_H1DHC7
+contig_51	cds	3126	4079	-	IGCNKM_00376		histidine kinase	SO:0001217, UniRef:UniRef50_A0A928ARJ6
+contig_51	cds	4373	5146	-	IGCNKM_00377	surE	5'-nucleotidase SurE	SO:0001217, UniRef:UniRef50_G5H821
+contig_52	cds	207	1115	-	IGCNKM_00378		hypothetical protein	
+contig_52	cds	1262	1930	+	IGCNKM_00379		hypothetical protein	PFAM:PF00892.27
+contig_52	cds	1918	2196	+	IGCNKM_00380		hypothetical protein	
+contig_52	cds	2366	3601	+	IGCNKM_00381		Efflux transporter periplasmic adaptor subunit	SO:0001217, UniRef:UniRef50_A0A3B9UBN3
+contig_53	cds	263	730	+	IGCNKM_00382	rimP	Ribosome maturation factor RimP	SO:0001217, UniRef:UniRef50_A0A4Y1WTQ4
+contig_53	cds	764	1996	+	IGCNKM_00383	nusA	Transcription termination/antitermination protein NusA	SO:0001217, UniRef:UniRef50_A0A0A2G6W1
+contig_53	cds	2030	4756	+	IGCNKM_00384		Translation initiation factor IF-2	SO:0001217, UniRef:UniRef50_A0A949R4V5
+contig_54	cds	11	850	-	IGCNKM_00385		Glyoxal reductase	SO:0001217, UniRef:UniRef50_F5VY58
+contig_54	cds	870	2060	-	IGCNKM_00386		4-carboxymuconolactone decarboxylase	SO:0001217, UniRef:UniRef50_A0A1H3XLA4
+contig_54	cds	2160	2696	-	IGCNKM_00387	ywqN	Putative NAD(P)H-dependent FMN-containing oxidoreductase ywqN	SO:0001217, UniRef:UniRef50_A0A1C6IID4
+contig_54	cds	2800	3981	-	IGCNKM_00388		1,3-propanediol dehydrogenase	SO:0001217, UniRef:UniRef50_A0A1V4SIZ7
+contig_54	cds	4625	5536	+	IGCNKM_00389	adaA	Bifunctional transcriptional activator/DNA repair enzyme AdaA	SO:0001217, UniRef:UniRef50_A0A1A7KG88
+contig_55	cds	7	144	+	IGCNKM_00390		hypothetical protein	PFAM:PF03118.21
+contig_55	cds	150	764	+	IGCNKM_00391		Large ribosomal subunit protein bL17	SO:0001217, UniRef:UniRef50_A0A1M6H8K9
+contig_55	cds	1567	2928	-	IGCNKM_00392		Tryptophan synthase beta chain	SO:0001217, UniRef:UniRef50_A0A1M5M1Q0
+contig_55	cds	3274	4386	-	IGCNKM_00393		hypothetical protein	PFAM:PF00121.24
+contig_55	cds	4400	5818	-	IGCNKM_00394		Lysine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A3M1KQP8
+contig_56	cds	730	1437	-	IGCNKM_00395		Cytidylate kinase	SO:0001217, UniRef:UniRef50_A0A7X7INE6
+contig_56	cds	1418	2095	-	IGCNKM_00396	rhtB	Threonine transporter RhtB	SO:0001217, UniRef:UniRef50_A0A4Y1X259
+contig_56	cds	2300	2617	+	IGCNKM_00397		Transcriptional accessory protein	SO:0001217, UniRef:UniRef50_A0A1P9X4S5
+contig_56	cds	2837	4129	-	IGCNKM_00398		tetrahydrofolate synthase	SO:0001217, UniRef:UniRef50_B0MYL2
+contig_56	cds	4196	5761	-	IGCNKM_00399		Apolipoprotein N-acyltransferase	SO:0001217, UniRef:UniRef50_D4ILU3
+contig_57	cds	47	1333	+	IGCNKM_00400		hypothetical protein	
+contig_57	cds	1436	3049	-	IGCNKM_00401		RNA pseudouridine synthase	SO:0001217, UniRef:UniRef50_A0A1Y4CUX1
+contig_57	cds	3140	3541	-	IGCNKM_00402		6-phosphogluconate dehydrogenase	SO:0001217, UniRef:UniRef50_F9YSI1
+contig_57	cds	3919	4920	-	IGCNKM_00403		Bro-N domain-containing protein	SO:0001217, UniRef:UniRef50_I9A2A4
+contig_57	cds	4923	5774	-	IGCNKM_00404		DUF4868 domain-containing protein	SO:0001217, UniRef:UniRef50_F8NCI9
+contig_58	cds	429	1124	-	IGCNKM_00405		SIMPL domain-containing protein	SO:0001217, UniRef:UniRef50_I3YLU0
+contig_58	cds	1213	2622	-	IGCNKM_00406		23S rRNA (Uracil-C(5))-methyltransferase RlmCD	SO:0001217, UniRef:UniRef50_A0A1V6CVV0
+contig_58	cds	2663	3805	-	IGCNKM_00407		Chemotaxis protein	SO:0001217, UniRef:UniRef50_B0MTU1
+contig_58	cds	3958	4626	+	IGCNKM_00408		Metallo-beta-lactamase domain-containing protein	SO:0001217, UniRef:UniRef50_G5H9H3
+contig_58	cds	4644	5375	+	IGCNKM_00409	fkbM	FkbM family methyltransferase	SO:0001217, UniRef:UniRef50_A0A943M1G3
+contig_59	cds	31	258	+	IGCNKM_00410		hypothetical protein	PFAM:PF13507.12
+contig_59	cds	281	997	+	IGCNKM_00411		Phosphoribosylaminoimidazole-succinocarboxamide synthase	SO:0001217, UniRef:UniRef50_B0KBQ8
+contig_59	cds	1004	2437	+	IGCNKM_00412		Amidophosphoribosyltransferase	SO:0001217, UniRef:UniRef50_A8RAN4
+contig_59	cds	2549	3574	+	IGCNKM_00413		Phosphoribosylformylglycinamidine cyclo-ligase	SO:0001217, UniRef:UniRef50_Q3AD62
+contig_59	cds	3579	4145	+	IGCNKM_00414		Phosphoribosylglycinamide formyltransferase	SO:0001217, UniRef:UniRef50_A0A1Y4AI25
+contig_59	cds	4453	5664	-	IGCNKM_00415		hypothetical protein	
+contig_60	cds	112	315	+	IGCNKM_00416		hypothetical protein	
+contig_60	cds	334	531	+	IGCNKM_00417		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MZ74
+contig_60	cds	675	1199	-	IGCNKM_00418		hypothetical protein	
+contig_60	cds	1449	1739	-	IGCNKM_00419		Large polyvalent protein associated domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WXL0
+contig_60	cds	1876	2550	+	IGCNKM_00420		HTH cro/C1-type domain-containing protein	SO:0001217, UniRef:UniRef50_G5H592
+contig_60	cds	2874	4721	+	IGCNKM_00421		2-oxoglutarate ferredoxin oxidoreductase subunit alpha	SO:0001217, UniRef:UniRef50_A0A840CGI1
+contig_60	cds	4690	5370	-	IGCNKM_00422		hypothetical protein	
+contig_61	cds	14	190	+	IGCNKM_00423		hypothetical protein	
+contig_61	cds	224	1576	+	IGCNKM_00424		Enzyme of heme biosynthesis	SO:0001217, UniRef:UniRef50_A0AA37NKA3
+contig_61	cds	1597	2325	+	IGCNKM_00425		hypothetical protein	
+contig_61	cds	2322	3563	+	IGCNKM_00426		CBS domain-containing protein	SO:0001217, UniRef:UniRef50_G5H6T6
+contig_61	cds	3738	4832	-	IGCNKM_00427		hypothetical protein	
+contig_62	cds	12	458	+	IGCNKM_00428		hypothetical protein	
+contig_62	cds	474	1409	+	IGCNKM_00429		DAGKc domain-containing protein	SO:0001217, UniRef:UniRef50_D4IKX9
+contig_62	cds	1391	2284	+	IGCNKM_00430		AraC-type arabinose-binding/dimerisation domain-containing protein	SO:0001217, UniRef:UniRef50_K1SFF0
+contig_62	cds	2491	3756	-	IGCNKM_00431		Glycoside hydrolase family 57 N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_G5H5J5
+contig_62	cds	3771	5078	-	IGCNKM_00432		starch synthase	SO:0001217, UniRef:UniRef50_A0A1F3T4Z4
+contig_63	cds	47	511	+	IGCNKM_00433		hypothetical protein	PFAM:PF01029.23
+contig_63	cds	508	921	+	IGCNKM_00434		hypothetical protein	PFAM:PF22544.2
+contig_63	cds	1190	1513	+	IGCNKM_00435	yajC	Preprotein translocase subunit YajC	SO:0001217, UniRef:UniRef50_A0A4Y1WXR1
+contig_63	cds	1781	2191	+	IGCNKM_00436		hypothetical protein	PFAM:PF12637.12
+contig_63	tRNA	2478	2548	-	IGCNKM_00437	trnQ	tRNA-Gln(ttg)	SO:0000261
+contig_63	cds	2751	4082	+	IGCNKM_00438		Citrate transporter-like domain-containing protein	SO:0001217, UniRef:UniRef50_K5ZCX6
+contig_63	cds	4253	4627	-	IGCNKM_00439		Fluoroacetyl-CoA thioesterase	SO:0001217, UniRef:UniRef50_A0A143XGQ5
+contig_63	cds	4922	5503	+	IGCNKM_00440		hypothetical protein	
+contig_64	cds	711	1397	+	IGCNKM_00441		CDP-diacylglycerol--serine O-phosphatidyltransferase	SO:0001217, UniRef:UniRef50_A0A396M623
+contig_64	cds	1439	3601	+	IGCNKM_00442		Porin	SO:0001217, UniRef:UniRef50_D4IQC2
+contig_64	cds	3644	4318	+	IGCNKM_00443		Transglycosylase SLT domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1WR41
+contig_64	cds	4463	5098	-	IGCNKM_00444		hypothetical protein	PFAM:PF13201.12
+contig_65	cds	32	2446	+	IGCNKM_00445		hypothetical protein	PFAM:PF19838.5
+contig_65	cds	2596	2778	+	IGCNKM_00446		hypothetical protein	SO:0001217, UniRef:UniRef50_UPI001898F4E5
+contig_65	cds	2797	4872	+	IGCNKM_00447		BACON domain-containing protein	SO:0001217, UniRef:UniRef50_B0MVL7
+contig_66	cds	94	1596	+	IGCNKM_00448		hypothetical protein	PFAM:PF13306.12
+contig_66	cds	2115	3461	-	IGCNKM_00449	mnmA	tRNA-specific 2-thiouridylase MnmA	SO:0001217, UniRef:UniRef50_E4MEJ6
+contig_66	cds	3742	3909	-	IGCNKM_00450		hypothetical protein	
+contig_66	cds	4030	4326	-	IGCNKM_00451		hypothetical protein	PFAM:PF13302.13
+contig_66	cds	4420	4911	-	IGCNKM_00452	rimM	Ribosome maturation factor RimM	SO:0001217, UniRef:UniRef50_D4ILH7
+contig_66	cds	4923	5369	-	IGCNKM_00453		hypothetical protein	
+contig_67	cds	153	683	+	IGCNKM_00454		hypothetical protein	
+contig_67	cds	715	1617	-	IGCNKM_00455		Phosphate acetyl/butaryl transferase domain-containing protein	SO:0001217, UniRef:UniRef50_G5HB57
+contig_67	cds	1648	2853	-	IGCNKM_00456		Acetate kinase	SO:0001217, UniRef:UniRef50_Q59331
+contig_67	cds	2899	3270	-	IGCNKM_00457	fluC	Fluoride-specific ion channel FluC	SO:0001217, UniRef:UniRef50_A0AA37NNF5
+contig_67	cds	3379	4032	-	IGCNKM_00458	hssR	Heme response regulator HssR	SO:0001217, UniRef:UniRef50_A0A1H5JLF0
+contig_67	cds	4158	4805	+	IGCNKM_00459		hypothetical protein	PFAM:PF03993.17
+contig_68	cds	86	2587	-	IGCNKM_00460		hypothetical protein	PFAM:PF00488.27, PFAM:PF01713.27
+contig_68	cds	2610	3611	-	IGCNKM_00461		Organic solvent ABC transporter substrate-binding protein	SO:0001217, UniRef:UniRef50_A0A1Q6FD56
+contig_68	cds	3634	4779	-	IGCNKM_00462		hypothetical protein	PFAM:PF01520.23
+contig_69	cds	38	1123	-	IGCNKM_00463		Peptide chain release factor 1	SO:0001217, UniRef:UniRef50_B3EK11
+contig_69	cds	1461	1949	+	IGCNKM_00464		Flavodoxin	SO:0001217, UniRef:UniRef50_A0A316RKF3
+contig_69	cds	1961	2329	+	IGCNKM_00465		DUF2023 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IPN9
+contig_69	cds	2405	5161	-	IGCNKM_00466		Leucine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0M5T1
+contig_70	cds	28	576	+	IGCNKM_00467		hypothetical protein	
+contig_70	cds	576	1004	+	IGCNKM_00468		Cupin domain protein	SO:0001217, UniRef:UniRef50_B0MUT7
+contig_70	cds	1110	1733	-	IGCNKM_00469		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_B0MUT8
+contig_70	cds	2109	3410	+	IGCNKM_00470		Enolase	SO:0001217, UniRef:UniRef50_A0A4Y7RVM7
+contig_70	cds	3534	4133	-	IGCNKM_00471		DUF4397 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IQ40
+contig_70	cds	4371	4994	-	IGCNKM_00472		hypothetical protein	
+contig_71	cds	311	1264	+	IGCNKM_00473		hypothetical protein	
+contig_71	cds	1287	3548	-	IGCNKM_00474		Cell division protein FtsI/penicillin-binding protein 2	SO:0001217, UniRef:UniRef50_D4IM07
+contig_71	cds	3548	4066	-	IGCNKM_00475	ftsL	Cell division protein FtsL	SO:0001217, UniRef:UniRef50_A0A1Y4AFV0
+contig_71	cds	4082	4996	-	IGCNKM_00476		Ribosomal RNA small subunit methyltransferase H	SO:0001217, UniRef:UniRef50_Q11RG6
+contig_72	cds	240	947	-	IGCNKM_00477		Uridylate kinase	SO:0001217, UniRef:UniRef50_Q3B5T8
+contig_72	cds	1028	2917	+	IGCNKM_00478		1-deoxy-D-xylulose-5-phosphate synthase	SO:0001217, UniRef:UniRef50_A0A379MR95
+contig_72	cds	2937	3491	+	IGCNKM_00479		Lipocalin/cytosolic fatty-acid binding domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6FA15
+contig_72	cds	3591	4187	-	IGCNKM_00480	recR	Recombination protein RecR	SO:0001217, UniRef:UniRef50_A0A353R7I4
+contig_72	cds	4228	5055	-	IGCNKM_00481		hypothetical protein	PFAM:PF00515.34, PFAM:PF07719.23, PFAM:PF08239.17, PFAM:PF13414.12, PFAM:PF13428.12, PFAM:PF14559.12
+contig_73	cds	104	424	-	IGCNKM_00482		hypothetical protein	
+contig_73	cds	673	1971	-	IGCNKM_00483	rimO	Ribosomal protein uS12 methylthiotransferase RimO	SO:0001217, UniRef:UniRef50_Q8A9A2
+contig_73	cds	1984	3081	-	IGCNKM_00484	ftsY	Signal recognition particle receptor FtsY	SO:0001217, UniRef:UniRef50_M4ZSC4
+contig_73	cds	3597	3755	-	IGCNKM_00485		DUF4295 domain-containing protein	SO:0001217, UniRef:UniRef50_F2IG45
+contig_73	cds	3768	3950	-	IGCNKM_00486		Large ribosomal subunit protein bL33	SO:0001217, UniRef:UniRef50_A2BWJ7
+contig_73	cds	3965	4198	-	IGCNKM_00487		Large ribosomal subunit protein bL28	SO:0001217, UniRef:UniRef50_A0A651H021
+contig_73	cds	4317	5186	-	IGCNKM_00488		hypothetical protein	
+contig_74	cds	38	364	+	IGCNKM_00489		hypothetical protein	PFAM:PF02873.21
+contig_74	cds	384	1730	+	IGCNKM_00490		tRNA(Ile)-lysidine synthase	SO:0001217, UniRef:UniRef50_D4IP67
+contig_74	cds	1734	2804	+	IGCNKM_00491		DNA polymerase III subunit delta	SO:0001217, UniRef:UniRef50_A0A359G1V8
+contig_74	cds	2804	3610	+	IGCNKM_00492		Aminotransferase, class IV	SO:0001217, UniRef:UniRef50_B0N028
+contig_74	cds	3826	4299	+	IGCNKM_00493		Phosphopantetheine adenylyltransferase	SO:0001217, UniRef:UniRef50_A0A928G1A1
+contig_75	cds	433	972	-	IGCNKM_00494		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MXJ1
+contig_75	cds	988	1935	-	IGCNKM_00495		M23 family metallopeptidase	SO:0001217, UniRef:UniRef50_A0AA37KSZ8
+contig_75	cds	1937	5116	-	IGCNKM_00496		hypothetical protein	PFAM:PF01551.29
+contig_76	cds	693	1769	-	IGCNKM_00497		Adenine DNA glycosylase	SO:0001217, UniRef:UniRef50_B0MYW3
+contig_76	cds	1836	3296	-	IGCNKM_00498		Major facilitator superfamily (MFS) profile domain-containing protein	SO:0001217, UniRef:UniRef50_G5HAC1
+contig_76	cds	3491	4486	+	IGCNKM_00499		4-phosphoerythronate dehydrogenase	SO:0001217, UniRef:UniRef50_C9MLC2
+contig_77	cds	435	1487	+	IGCNKM_00500		Iron-sulfur cluster carrier protein	SO:0001217, UniRef:UniRef50_A0A379MQT8
+contig_77	cds	1649	1846	+	IGCNKM_00501		hypothetical protein	
+contig_77	cds	1888	2826	+	IGCNKM_00502		Quinolinate synthase	SO:0001217, UniRef:UniRef50_W0IWI8
+contig_77	cds	3121	4719	-	IGCNKM_00503		hypothetical protein	
+contig_78	cds	366	893	+	IGCNKM_00504		hypothetical protein	
+contig_78	cds	794	2020	-	IGCNKM_00505		Putative N-methylproline demethylase	SO:0001217, UniRef:UniRef50_A0A143XPP5
+contig_78	cds	2031	2792	-	IGCNKM_00506		hypothetical protein	
+contig_78	cds	3151	4563	+	IGCNKM_00507		Glutamate decarboxylase	SO:0001217, UniRef:UniRef50_A0A0F5JKT1
+contig_79	cds	608	1888	-	IGCNKM_00508		Serine hydroxymethyltransferase	SO:0001217, UniRef:UniRef50_Q8A9S7
+contig_79	cds	2150	2896	+	IGCNKM_00509		3-oxoacyl-[acyl-carrier-protein] reductase	SO:0001217, UniRef:UniRef50_A5I7X4
+contig_79	cds	2989	3831	-	IGCNKM_00510		hypothetical protein	
+contig_80	cds	343	1368	+	IGCNKM_00511		hypothetical protein	
+contig_80	cds	1462	4248	-	IGCNKM_00512	cirA	Catecholate siderophore receptor CirA	SO:0001217, UniRef:UniRef50_A0A143XUB1
+contig_81	cds	275	2197	+	IGCNKM_00513		hypothetical protein	
+contig_81	cds	2536	3357	+	IGCNKM_00514		site-specific DNA-methyltransferase (adenine-specific)	SO:0001217, UniRef:UniRef50_A0A143XE03
+contig_81	cds	3720	4166	-	IGCNKM_00515		Restriction endonuclease subunit R	SO:0001217, UniRef:UniRef50_A0A1Y3QWM9
+contig_81	cds	4326	4862	-	IGCNKM_00516		hypothetical protein	
+contig_82	cds	742	2385	-	IGCNKM_00517	recN	DNA repair protein RecN	SO:0001217, UniRef:UniRef50_B0MZ26
+contig_82	cds	2388	3584	-	IGCNKM_00518		Coenzyme A biosynthesis bifunctional protein CoaBC	SO:0001217, UniRef:UniRef50_A0A0D8JAK5
+contig_82	cds	3595	3915	-	IGCNKM_00519		DNA-directed RNA polymerase subunit omega	SO:0001217, UniRef:UniRef50_F0FAI2
+contig_82	cds	3872	4735	-	IGCNKM_00520	yfiO	Outer membrane assembly lipoprotein YfiO	SO:0001217, UniRef:UniRef50_B0MZ29
+contig_83	cds	25	366	+	IGCNKM_00521		hypothetical protein	PFAM:PF02518.31
+contig_83	cds	626	3505	-	IGCNKM_00522		DNA polymerase I	SO:0001217, UniRef:UniRef50_A0A9D9CHB0
+contig_83	cds	3512	3982	-	IGCNKM_00523		6-carboxy-5,6,7,8-tetrahydropterin synthase	SO:0001217, UniRef:UniRef50_A0A376G4A8
+contig_83	cds	4099	4581	-	IGCNKM_00524	asnC	Transcriptional regulator, AsnC family	SO:0001217, UniRef:UniRef50_A0A1D7XRW5
+contig_83	cds	4611	4964	-	IGCNKM_00525		hypothetical protein	PFAM:PF00155.27
+contig_84	cds	390	1931	-	IGCNKM_00526		Tail specific protease domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F5A4
+contig_84	cds	1928	2584	-	IGCNKM_00527		Endonuclease III	SO:0001217, UniRef:UniRef50_A0A7X9H8V9
+contig_84	cds	2625	4934	-	IGCNKM_00528		hypothetical protein	PFAM:PF00580.27, PFAM:PF13245.12, PFAM:PF13361.12, PFAM:PF13538.12, PFAM:PF21196.3
+contig_85	cds	114	1034	+	IGCNKM_00529		Thioredoxin reductase	SO:0001217, UniRef:UniRef50_Q8F3B3
+contig_85	cds	1508	2437	+	IGCNKM_00530		Ribonuclease Z	SO:0001217, UniRef:UniRef50_A0A143XWC2
+contig_85	cds	2434	3183	+	IGCNKM_00531	rlmB	23S rRNA (Guanosine-2'-O-)-methyltransferase RlmB	SO:0001217, UniRef:UniRef50_A0A174JFY4
+contig_85	cds	3606	4820	-	IGCNKM_00532		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_B0MU11
+contig_86	cds	22	1389	+	IGCNKM_00533	yifB	YifB family Mg chelatase-like AAA ATPase	SO:0001217, UniRef:UniRef50_A0A949BJZ8
+contig_86	cds	1408	1665	+	IGCNKM_00534	dnaJ	Molecular chaperone DnaJ	SO:0001217, UniRef:UniRef50_A0A356I2P5
+contig_86	cds	1662	2771	+	IGCNKM_00535		UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase	SO:0001217, UniRef:UniRef50_D4IMD5
+contig_86	cds	2862	4319	+	IGCNKM_00536		UDP-N-acetylmuramate--L-alanine ligase	SO:0001217, UniRef:UniRef50_D4IMD6
+contig_87	cds	470	1462	+	IGCNKM_00537		Peptidase	SO:0001217, UniRef:UniRef50_F9Z8G5
+contig_87	cds	1487	2392	+	IGCNKM_00538		P22 coat protein-protein 5 domain protein	SO:0001217, UniRef:UniRef50_F9Z8G4
+contig_87	cds	2396	2896	+	IGCNKM_00539	flgJ	Peptidoglycan hydrolase FlgJ	SO:0001217, UniRef:UniRef50_A0A143XW98
+contig_87	cds	2923	3477	+	IGCNKM_00540		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A1Q6F311
+contig_87	cds	3850	4596	+	IGCNKM_00541		BACON domain-containing protein	SO:0001217, UniRef:UniRef50_F9Z8G1
+contig_88	cds	5	316	+	IGCNKM_00542		hypothetical protein	
+contig_88	cds	316	1008	+	IGCNKM_00543	yohK	Inner membrane protein YohK	SO:0001217, UniRef:UniRef50_A0A143XU41
+contig_88	cds	1142	2800	+	IGCNKM_00544	trkA	TrkA protein	SO:0001217, UniRef:UniRef50_A0A133XXB0
+contig_88	cds	3589	4785	-	IGCNKM_00545		hypothetical protein	PFAM:PF07670.19
+contig_89	cds	105	503	+	IGCNKM_00546		HAD family hydrolase	SO:0001217, UniRef:UniRef50_A0A151Z1S6
+contig_89	cds	398	616	-	IGCNKM_00547		hypothetical protein	
+contig_89	cds	660	1751	+	IGCNKM_00548		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_B0MU57
+contig_89	cds	1912	2637	+	IGCNKM_00549		hypothetical protein	PFAM:PF01814.28
+contig_89	cds	2630	3241	+	IGCNKM_00550	luxR	Transcriptional regulator, LuxR family	SO:0001217, UniRef:UniRef50_B0MU59
+contig_89	cds	3573	3884	+	IGCNKM_00551		hypothetical protein	
+contig_89	cds	3835	3951	+	IGCNKM_00552		hypothetical protein	
+contig_89	cds	4275	4682	+	IGCNKM_00553		hypothetical protein	
+contig_90	cds	10	321	+	IGCNKM_00554		hypothetical protein	
+contig_90	cds	311	1231	+	IGCNKM_00555		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_B0MTI5
+contig_90	cds	1320	2210	+	IGCNKM_00556	cysQ	3'(2'),5'-bisphosphate nucleotidase CysQ	SO:0001217, UniRef:UniRef50_G5H683
+contig_90	cds	2311	2589	-	IGCNKM_00557		hypothetical protein	
+contig_90	cds	2711	4051	+	IGCNKM_00558	trkA	Trk system potassium uptake protein TrkA	SO:0001217, UniRef:UniRef50_A0A0S2I1U1
+contig_91	cds	41	469	+	IGCNKM_00559		Phosphoesterase	SO:0001217, UniRef:UniRef50_A0A0U4AC43
+contig_91	cds	643	3102	+	IGCNKM_00560	clpC	Clp protease ClpC	SO:0001217, UniRef:UniRef50_A0A1Q6F625
+contig_91	cds	3469	3756	-	IGCNKM_00561		hypothetical protein	
+contig_91	cds	3764	4771	+	IGCNKM_00562		hypothetical protein	
+contig_92	cds	125	1498	-	IGCNKM_00563		tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase	SO:0001217, UniRef:UniRef50_Q8A2W0
+contig_92	cds	1588	2589	-	IGCNKM_00564		DUF2179 domain-containing protein	SO:0001217, UniRef:UniRef50_E6SND4
+contig_92	cds	2750	3409	+	IGCNKM_00565		Glycerol-3-phosphate acyltransferase	SO:0001217, UniRef:UniRef50_R6VHB7
+contig_93	cds	72	2102	-	IGCNKM_00566		Peptidase M13	SO:0001217, UniRef:UniRef50_K0X685
+contig_93	cds	2197	3456	-	IGCNKM_00567		Phosphoglycerate kinase	SO:0001217, UniRef:UniRef50_A0A132HZD5
+contig_93	cds	3501	3656	-	IGCNKM_00568		hypothetical protein	
+contig_94	cds	122	613	+	IGCNKM_00569		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A4Y1WTX7
+contig_94	cds	616	1566	+	IGCNKM_00570		Phage tail collar domain-containing protein	SO:0001217, UniRef:UniRef50_R9H9F5
+contig_94	cds	1590	2735	+	IGCNKM_00571		hypothetical protein	
+contig_94	cds	2752	3579	+	IGCNKM_00572		hypothetical protein	PFAM:PF18454.7
+contig_94	cds	3737	4633	+	IGCNKM_00573		hypothetical protein	
+contig_95	cds	385	1125	-	IGCNKM_00574		Histidine kinase N-terminal 7TM region domain-containing protein	SO:0001217, UniRef:UniRef50_E5CHL7
+contig_95	cds	1135	4710	-	IGCNKM_00575		CobN/Magnesium Chelatase	SO:0001217, UniRef:UniRef50_A0A1R3T5F9
+contig_96	cds	335	1606	-	IGCNKM_00576		NADP-dependent malic enzyme	SO:0001217, UniRef:UniRef50_C0QS04
+contig_96	cds	1715	2578	-	IGCNKM_00577		4Fe-4S ferredoxin-type domain-containing protein	SO:0001217, UniRef:UniRef50_G5H649
+contig_96	cds	2611	3456	-	IGCNKM_00578		hypothetical protein	
+contig_96	cds	3512	4528	-	IGCNKM_00579	ruvB	Holliday junction branch migration complex subunit RuvB	SO:0001217, UniRef:UniRef50_Q254B4
+contig_97	cds	1099	2070	-	IGCNKM_00580		Phosphohexomutase	SO:0001217, UniRef:UniRef50_A0A379E8S7
+contig_97	cds	2224	4167	+	IGCNKM_00581		Cadmium, zinc and cobalt-transporting ATPase	SO:0001217, UniRef:UniRef50_A0A1R3SVF6
+contig_97	cds	4184	4606	+	IGCNKM_00582		Transcriptional repressor	SO:0001217, UniRef:UniRef50_U6RME8
+contig_98	cds	163	765	+	IGCNKM_00583		hypothetical protein	
+contig_98	cds	839	2056	-	IGCNKM_00584		S-adenosylmethionine:tRNA ribosyltransferase-isomerase	SO:0001217, UniRef:UniRef50_A0A4Y1X198
+contig_98	cds	2497	4062	+	IGCNKM_00585		L-aspartate oxidase	SO:0001217, UniRef:UniRef50_A0A7V6L9G8
+contig_99	cds	87	3605	+	IGCNKM_00586		Cell surface protein	SO:0001217, UniRef:UniRef50_A0A4Y1WR47
+contig_100	cds	62	502	+	IGCNKM_00587		hypothetical protein	
+contig_100	cds	1929	2918	+	IGCNKM_00588		DUF4249 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A3D1NU25
+contig_100	cds	2960	4330	+	IGCNKM_00589		DUF5723 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MV64
+contig_101	cds	7	420	-	IGCNKM_00590		OsmC-like protein	SO:0001217, UniRef:UniRef50_A0M3J6
+contig_101	cds	918	2405	+	IGCNKM_00591		Polysaccharide biosynthesis protein C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Y3QT22
+contig_101	cds	2402	2578	+	IGCNKM_00592		hypothetical protein	
+contig_101	cds	2580	3725	+	IGCNKM_00593		DNA polymerase III subunit delta	SO:0001217, UniRef:UniRef50_A0A9E0XWP5
+contig_101	cds	3728	4240	+	IGCNKM_00594		2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase	SO:0001217, UniRef:UniRef50_A0A143XP17
+contig_102	cds	1	888	+	IGCNKM_00595		hypothetical protein	
+contig_102	cds	1349	4549	-	IGCNKM_00596		DUF2723 domain-containing protein	SO:0001217, UniRef:UniRef50_G5H818
+contig_103	tRNA	857	927	+	IGCNKM_00597	trnC	tRNA-Cys(gca)	SO:0000258
+contig_103	cds	1398	1766	+	IGCNKM_00598		hypothetical protein	PFAM:PF00072.30
+contig_103	cds	1957	3126	+	IGCNKM_00599		histidine kinase	SO:0001217, UniRef:UniRef50_U5Q8A7
+contig_103	cds	3130	4521	-	IGCNKM_00600		hypothetical protein	PFAM:PF00271.37, PFAM:PF03880.21
+contig_104	cds	147	266	+	IGCNKM_00601		hypothetical protein	
+contig_104	cds	507	1604	+	IGCNKM_00602		Nitronate monooxygenase domain-containing protein	SO:0001217, UniRef:UniRef50_F8X3U3
+contig_104	cds	2121	3803	+	IGCNKM_00603		Sulphate transporter	SO:0001217, UniRef:UniRef50_F4LJP6
+contig_104	cds	3991	4401	-	IGCNKM_00604		hypothetical protein	PFAM:PF13648.12
+contig_105	cds	14	1003	-	IGCNKM_00605		Phage major capsid protein	SO:0001217, UniRef:UniRef50_D4ILZ2
+contig_105	cds	1122	2003	-	IGCNKM_00606		ATP-dependent Clp protease proteolytic subunit	SO:0001217, UniRef:UniRef50_B0MY38
+contig_105	cds	2191	4479	-	IGCNKM_00607		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A9D2IDE5
+contig_106	cds	206	2005	+	IGCNKM_00608		Integrase catalytic domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F2B1
+contig_106	cds	2026	2946	+	IGCNKM_00609		ORC1/DEAH AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A143XT51
+contig_106	cds	2968	3579	+	IGCNKM_00610		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A249STY5
+contig_106	cds	3599	3958	+	IGCNKM_00611		DUF4406 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F2L4
+contig_106	cds	3939	4412	+	IGCNKM_00612		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A1Q6F2C5
+contig_107	cds	73	666	+	IGCNKM_00613		hypothetical protein	
+contig_107	cds	1366	2193	+	IGCNKM_00614		2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase	SO:0001217, UniRef:UniRef50_A0A4P5TI74
+contig_107	cds	2204	2983	+	IGCNKM_00615	birA	Bifunctional ligase/repressor BirA	SO:0001217, UniRef:UniRef50_A0A143XS61
+contig_107	cds	3082	3459	+	IGCNKM_00616		Glycine cleavage system H protein	SO:0001217, UniRef:UniRef50_Q72C58
+contig_107	cds	3646	4371	-	IGCNKM_00617		hypothetical protein	
+contig_108	cds	49	729	+	IGCNKM_00618		hypothetical protein	PFAM:PF02836.23
+contig_108	cds	1945	4344	-	IGCNKM_00619		BACON domain-containing protein	SO:0001217, UniRef:UniRef50_B0MWL8
+contig_109	cds	63	836	+	IGCNKM_00620		Chorismate dehydratase	SO:0001217, UniRef:UniRef50_E4MFL0
+contig_109	cds	933	1886	+	IGCNKM_00621	corA	Magnesium transport protein CorA	SO:0001217, UniRef:UniRef50_A0A060R9U4
+contig_109	cds	2055	2777	-	IGCNKM_00622		Lipoprotein	SO:0001217, UniRef:UniRef50_K1S7K8
+contig_109	cds	2774	4168	-	IGCNKM_00623		Peptidase C10 family	SO:0001217, UniRef:UniRef50_B0MY46
+contig_110	cds	30	2339	+	IGCNKM_00624		TonB-dependent receptor plug domain-containing protein	SO:0001217, UniRef:UniRef50_F5ITF0
+contig_110	cds	2372	3775	+	IGCNKM_00625	hmuY	HmuY protein	SO:0001217, UniRef:UniRef50_A0A143XHU3
+contig_111	cds	15	1214	-	IGCNKM_00626		Acetylornithine/acetyl-lysine aminotransferase	SO:0001217, UniRef:UniRef50_A0A143XJX3
+contig_111	cds	1223	1909	-	IGCNKM_00627		tRNA (guanosine(18)-2'-O)-methyltransferase	SO:0001217, UniRef:UniRef50_A0A9D1Z0H0
+contig_111	cds	1890	2819	-	IGCNKM_00628	rsgA	Small ribosomal subunit biogenesis GTPase RsgA	SO:0001217, UniRef:UniRef50_A0A2E5MG48
+contig_111	cds	2792	3319	-	IGCNKM_00629	cvpA	CvpA family protein	SO:0001217, UniRef:UniRef50_A0A4Y1X0I2
+contig_111	cds	3849	4067	-	IGCNKM_00630		hypothetical protein	PFAM:PF01381.28, PFAM:PF12844.13, PFAM:PF13443.12, PFAM:PF13560.12, SO:0001217, UniRef:UniRef50_A0A3D2BHP6
+contig_112	cds	31	147	+	IGCNKM_00631		hypothetical protein	
+contig_112	cds	313	1389	-	IGCNKM_00632		Radical SAM core domain-containing protein	SO:0001217, UniRef:UniRef50_F8WZQ9
+contig_112	cds	1396	1671	-	IGCNKM_00633		hypothetical protein	
+contig_112	cds	1822	2022	+	IGCNKM_00634		Major cold shock protein	SO:0001217, UniRef:UniRef50_B9DW32
+contig_112	cds	2157	3413	+	IGCNKM_00635		Phosphofructokinase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A173DXL0
+contig_112	cds	3524	4165	-	IGCNKM_00636		hypothetical protein	
+contig_113	cds	25	264	+	IGCNKM_00637		hypothetical protein	PFAM:PF02882.25
+contig_113	cds	529	1500	-	IGCNKM_00638		Electron transfer flavoprotein alpha/beta-subunit N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_R5NYQ1
+contig_113	cds	1666	2448	-	IGCNKM_00639		Electron transfer flavoprotein small subunit	SO:0001217, UniRef:UniRef50_M1Z9S7
+contig_113	cds	2551	3690	-	IGCNKM_00640		Acyl-CoA dehydrogenase, short-chain specific	SO:0001217, UniRef:UniRef50_P52042
+contig_113	cds	3717	4325	-	IGCNKM_00641		3-oxoacyl-ACP reductase	SO:0001217, UniRef:UniRef50_A0A377CY98
+contig_114	cds	8	259	+	IGCNKM_00642		hypothetical protein	
+contig_114	cds	1055	2500	+	IGCNKM_00643		putative ATPase/kinase involved in NAD metabolism	SO:0001217, UniRef:UniRef50_A0A379MQT0
+contig_114	cds	2936	3550	+	IGCNKM_00644		V-type ATP synthase subunit E	SO:0001217, UniRef:UniRef50_D4IP71
+contig_115	cds	45	1343	+	IGCNKM_00645		hypothetical protein	PFAM:PF00574.28
+contig_115	cds	1359	2327	+	IGCNKM_00646	lptB	Lipopolysaccharide export system ATP-binding protein LptB	SO:0001217, UniRef:UniRef50_A0A1V6HMZ1
+contig_115	cds	2362	3693	+	IGCNKM_00647		ABC-2 type transporter transmembrane domain-containing protein	SO:0001217, UniRef:UniRef50_D4IM19
+contig_115	cds	3656	4141	-	IGCNKM_00648		hypothetical protein	
+contig_116	cds	18	947	+	IGCNKM_00649		hypothetical protein	
+contig_116	cds	1332	2633	+	IGCNKM_00650		GTPase Der	SO:0001217, UniRef:UniRef50_A6H103
+contig_116	cds	2750	3196	+	IGCNKM_00651		hypothetical protein	
+contig_116	tRNA	3308	3382	-	IGCNKM_00652	trnS	tRNA-Ser(cga)	SO:0000269
+contig_117	cds	152	472	+	IGCNKM_00653		hypothetical protein	
+contig_117	cds	476	940	+	IGCNKM_00654		Acetyl/propionyl-CoA carboxylase, alpha subunit	SO:0001217, UniRef:UniRef50_D4IJD5
+contig_117	cds	946	2139	+	IGCNKM_00655		oxaloacetate decarboxylase (Na(+) extruding)	SO:0001217, UniRef:UniRef50_A0A7C4WUU8
+contig_117	cds	2819	3349	+	IGCNKM_00656	tonB	TonB family domain protein	SO:0001217, UniRef:UniRef50_B0MXI8
+contig_117	cds	3627	4082	+	IGCNKM_00657		Large ribosomal subunit protein uL13	SO:0001217, UniRef:UniRef50_A0A1I5M9T5
+contig_118	cds	13	858	+	IGCNKM_00658		hypothetical protein	PFAM:PF00158.32, PFAM:PF02954.25, PFAM:PF14532.12
+contig_118	cds	879	1397	+	IGCNKM_00659		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A4Y1WTZ5
+contig_118	cds	1401	1883	+	IGCNKM_00660		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A1Q6F6C9
+contig_118	cds	1900	2274	+	IGCNKM_00661		hypothetical protein	
+contig_118	cds	2659	3234	-	IGCNKM_00662		Acetyltransferase PA3944	SO:0001217, UniRef:UniRef50_Q9HX72
+contig_118	cds	3257	4057	-	IGCNKM_00663		Diadenylate cyclase	SO:0001217, UniRef:UniRef50_A0A1Q6FRT7
+contig_119	cds	57	446	+	IGCNKM_00664		hypothetical protein	PFAM:PF19302.4
+contig_119	cds	547	933	+	IGCNKM_00665	dnaK	Molecular chaperone DnaK	SO:0001217, UniRef:UniRef50_A0A0A2F700
+contig_119	cds	1127	3037	-	IGCNKM_00666		hypothetical protein	PFAM:PF07715.20
+contig_119	cds	3000	4274	-	IGCNKM_00667		hypothetical protein	PFAM:PF05569.17
+contig_120	cds	7	1251	+	IGCNKM_00668		hypothetical protein	
+contig_120	cds	1355	2548	-	IGCNKM_00669		RNA-directed RNA polymerase	SO:0001217, UniRef:UniRef50_A0A7X8HRF2
+contig_120	cds	2715	3485	+	IGCNKM_00670		Radical SAM core domain-containing protein	SO:0001217, UniRef:UniRef50_X5DFC2
+contig_120	cds	3601	3984	+	IGCNKM_00671		hypothetical protein	
+contig_121	cds	80	880	-	IGCNKM_00672		putative nicotinate-nucleotide adenylyltransferase	SO:0001217, UniRef:UniRef50_B0MT58
+contig_121	cds	1023	1586	-	IGCNKM_00673		Guanylate kinase	SO:0001217, UniRef:UniRef50_F4KM51
+contig_121	cds	1600	2475	-	IGCNKM_00674	yicC	YicC family protein	SO:0001217, UniRef:UniRef50_G5H967
+contig_121	cds	2684	3769	+	IGCNKM_00675		Phosphoserine aminotransferase	SO:0001217, UniRef:UniRef50_Q8A8L4
+contig_122	cds	2	574	+	IGCNKM_00676		hypothetical protein	
+contig_122	tRNA	867	948	+	IGCNKM_00677	trnL	tRNA-Leu(tag)	SO:0000264
+contig_122	cds	1235	2464	+	IGCNKM_00678	xerC	Tyrosine recombinase XerC	SO:0001217, UniRef:UniRef50_A0A379MQE1
+contig_122	cds	3108	3515	+	IGCNKM_00679		Mobilization protein	SO:0001217, UniRef:UniRef50_K1TS75
+contig_123	cds	603	1259	-	IGCNKM_00680	lolD	Lipoprotein-releasing system ATP-binding protein LolD	SO:0001217, UniRef:UniRef50_Q5LI72
+contig_123	cds	1256	2077	-	IGCNKM_00681		dihydropteroate synthase	SO:0001217, UniRef:UniRef50_E4M8N0
+contig_123	cds	2052	2654	-	IGCNKM_00682		Dephospho-CoA kinase	SO:0001217, UniRef:UniRef50_D4IJ19
+contig_123	cds	2651	3049	-	IGCNKM_00683		YbbR-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6FRW4
+contig_123	cds	3137	4120	-	IGCNKM_00684		hypothetical protein	PFAM:PF02355.23, PFAM:PF07549.19
+contig_124	cds	4	2865	+	IGCNKM_00685		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_A0A4Y1X543
+contig_124	cds	3048	3362	-	IGCNKM_00686		hypothetical protein	
+contig_124	cds	3406	4119	-	IGCNKM_00687		hypothetical protein	PFAM:PF01061.29
+contig_125	cds	728	1153	-	IGCNKM_00688		DUF456 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MW68
+contig_125	cds	1456	1815	-	IGCNKM_00689		Aspartate 1-decarboxylase	SO:0001217, UniRef:UniRef50_G8QZJ8
+contig_125	cds	1812	2648	-	IGCNKM_00690		Pantothenate synthetase	SO:0001217, UniRef:UniRef50_Q7MWV8
+contig_125	cds	2836	3405	+	IGCNKM_00691	hdeD	HdeD family acid-resistance protein	SO:0001217, UniRef:UniRef50_B0MW65
+contig_126	cds	42	866	+	IGCNKM_00692		hypothetical protein	PFAM:PF00587.30, PFAM:PF03129.25
+contig_126	cds	1046	1516	+	IGCNKM_00693		Translation initiation factor IF-3	SO:0001217, UniRef:UniRef50_A0A7X8WC18
+contig_126	cds	2439	3410	+	IGCNKM_00694	luxE	Acyl-protein synthetase LuxE domain-containing protein	SO:0001217, UniRef:UniRef50_A0A7J5V4P6
+contig_126	cds	3544	4071	+	IGCNKM_00695		hypothetical protein	
+contig_127	cds	84	1022	+	IGCNKM_00696		hypothetical protein	PFAM:PF13533.12, PFAM:PF16576.10
+contig_127	cds	2903	3490	+	IGCNKM_00697		hypothetical protein	
+contig_128	cds	32	892	+	IGCNKM_00698		hypothetical protein	
+contig_128	cds	1133	1798	+	IGCNKM_00699		ATP-dependent Clp protease proteolytic subunit	SO:0001217, UniRef:UniRef50_A0AAU7QVG0
+contig_128	cds	2070	3359	+	IGCNKM_00700	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX	SO:0001217, UniRef:UniRef50_Q8A128
+contig_128	cds	3343	4050	-	IGCNKM_00701		hypothetical protein	
+contig_129	cds	223	1149	+	IGCNKM_00702		hypothetical protein	
+contig_129	cds	1232	1756	-	IGCNKM_00703		hypothetical protein	PFAM:PF00210.30, PFAM:PF02915.23
+contig_129	cds	1890	2615	-	IGCNKM_00704		Acyl-ACP thioesterase	SO:0001217, UniRef:UniRef50_D4IPY4
+contig_129	cds	3260	3979	+	IGCNKM_00705		DUF2975 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MX27
+contig_130	cds	645	1613	-	IGCNKM_00706		Ion-translocating oxidoreductase complex subunit D	SO:0001217, UniRef:UniRef50_D4ILK8
+contig_130	cds	1631	2980	-	IGCNKM_00707		Ion-translocating oxidoreductase complex subunit C	SO:0001217, UniRef:UniRef50_A0A969DNC7
+contig_130	cds	3010	3927	-	IGCNKM_00708		Ion-translocating oxidoreductase complex subunit B	SO:0001217, UniRef:UniRef50_A0A098QYV5
+contig_131	cds	450	1265	+	IGCNKM_00709		Endonuclease/exonuclease/phosphatase domain-containing protein	SO:0001217, UniRef:UniRef50_B0MUB8
+contig_132	cds	274	1026	+	IGCNKM_00710		hypothetical protein	
+contig_132	cds	995	2086	-	IGCNKM_00711		Carbamoyl phosphate synthase small chain	SO:0001217, UniRef:UniRef50_A0A1C5PW09
+contig_132	cds	2249	3526	-	IGCNKM_00712		Dihydroorotase	SO:0001217, UniRef:UniRef50_D4IQG7
+contig_133	cds	196	933	+	IGCNKM_00713		hypothetical protein	PFAM:PF02687.27, PFAM:PF12704.14
+contig_133	cds	1019	2101	+	IGCNKM_00714		Histidine kinase	SO:0001217, UniRef:UniRef50_B0MY90
+contig_133	cds	2098	2841	+	IGCNKM_00715		Response regulatory domain-containing protein	SO:0001217, UniRef:UniRef50_K0XH37
+contig_133	cds	2910	3899	-	IGCNKM_00716		hypothetical protein	
+contig_134	cds	955	1992	-	IGCNKM_00717		3-dehydroquinate synthase	SO:0001217, UniRef:UniRef50_A0A928BBR3
+contig_134	cds	2288	3556	+	IGCNKM_00718		Aminotransferase	SO:0001217, UniRef:UniRef50_A0A139KHM1
+contig_135	cds	1257	2600	-	IGCNKM_00719		Histidine--tRNA ligase	SO:0001217, UniRef:UniRef50_A0A2Z4LMR6
+contig_135	cds	2602	3927	-	IGCNKM_00720	ettA	Energy-dependent translational throttle protein EttA	SO:0001217, UniRef:UniRef50_A0A6L8C4X5
+contig_136	cds	368	1405	-	IGCNKM_00721		Thiamine-monophosphate kinase	SO:0001217, UniRef:UniRef50_A0A143XQS7
+contig_136	cds	1944	3422	+	IGCNKM_00722		Pyruvate kinase	SO:0001217, UniRef:UniRef50_B0MTQ2
+contig_137	cds	6	914	-	IGCNKM_00723		hypothetical protein	
+contig_137	cds	1028	1708	+	IGCNKM_00724		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_B0MY85
+contig_137	cds	1828	3057	+	IGCNKM_00725	hflX	GTPase HflX	SO:0001217, UniRef:UniRef50_A0A7V5PEL1
+contig_137	cds	3089	3742	+	IGCNKM_00726		Uracil phosphoribosyltransferase	SO:0001217, UniRef:UniRef50_G0L8J8
+contig_138	cds	164	616	-	IGCNKM_00727		Ribose 5-phosphate isomerase B	SO:0001217, UniRef:UniRef50_F0IF64
+contig_138	cds	889	2712	-	IGCNKM_00728		Major facilitator superfamily MFS_1	SO:0001217, UniRef:UniRef50_F9Z610
+contig_138	cds	3031	3393	+	IGCNKM_00729	ybaN	Inner membrane protein ybaN	SO:0001217, UniRef:UniRef50_K9E3A1
+contig_138	cds	3371	3718	-	IGCNKM_00730		hypothetical protein	PFAM:PF00892.27
+contig_139	cds	18	575	+	IGCNKM_00731		hypothetical protein	PFAM:PF16819.11
+contig_139	cds	580	1671	+	IGCNKM_00732		Cell surface protein	SO:0001217, UniRef:UniRef50_A0A4Y1WU27
+contig_139	cds	1695	3545	+	IGCNKM_00733		Bacteroidetes PKD-like domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F409
+contig_140	cds	430	1647	+	IGCNKM_00734		hypothetical protein	
+contig_140	cds	1659	2849	-	IGCNKM_00735	hemW	Heme chaperone HemW	SO:0001217, UniRef:UniRef50_A0A4Y1X068
+contig_140	cds	3046	3471	-	IGCNKM_00736		DUF306 domain-containing protein	SO:0001217, UniRef:UniRef50_K1T3D4
+contig_141	cds	4	1146	+	IGCNKM_00737		hypothetical protein	
+contig_141	cds	1334	1612	+	IGCNKM_00738		hypothetical protein	
+contig_141	cds	1630	3240	-	IGCNKM_00739		Fumarate hydratase class I	SO:0001217, UniRef:UniRef50_A0A5C1MBS7
+contig_142	cds	121	939	+	IGCNKM_00740		hypothetical protein	
+contig_142	cds	1542	2756	+	IGCNKM_00741		HTH araC/xylS-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F698
+contig_142	cds	3521	3802	-	IGCNKM_00742		hypothetical protein	
+contig_143	cds	412	1449	+	IGCNKM_00743		hypothetical protein	
+contig_143	cds	1657	3426	-	IGCNKM_00744	recJ	Single-stranded-DNA-specific exonuclease RecJ	SO:0001217, UniRef:UniRef50_A0A3D1CZ21
+contig_143	cds	3435	3647	-	IGCNKM_00745		hypothetical protein	PFAM:PF21948.1
+contig_144	cds	9	1094	+	IGCNKM_00746		Hint domain-containing protein	SO:0001217, UniRef:UniRef50_A0A534DD19
+contig_144	cds	1177	1929	+	IGCNKM_00747	sufC	Putative ATP-dependent transporter SufC	SO:0001217, UniRef:UniRef50_A0A6S6S4L8
+contig_144	cds	1917	2747	-	IGCNKM_00748		hypothetical protein	
+contig_145	cds	539	1849	+	IGCNKM_00749		UDP-N-acetylglucosamine 1-carboxyvinyltransferase	SO:0001217, UniRef:UniRef50_A0A2N0HFD0
+contig_145	cds	1898	2473	+	IGCNKM_00750		Thymidine kinase	SO:0001217, UniRef:UniRef50_T2KH72
+contig_145	cds	2964	3704	-	IGCNKM_00751		hypothetical protein	
+contig_146	cds	95	946	+	IGCNKM_00752		Glycosyltransferase	SO:0001217, UniRef:UniRef50_A0A524J9Y4
+contig_146	cds	1012	1476	+	IGCNKM_00753		DUF4293 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IPZ3
+contig_147	cds	337	831	-	IGCNKM_00754	hndA	NADP-reducing hydrogenase subunit HndA	SO:0001217, UniRef:UniRef50_A0A1V4I8P4
+contig_147	cds	838	2607	-	IGCNKM_00755		NAD(P)-dependent iron-only hydrogenase catalytic subunit	SO:0001217, UniRef:UniRef50_E3H6V7
+contig_147	cds	2631	3545	-	IGCNKM_00756		hypothetical protein	PFAM:PF00037.32, PFAM:PF10531.15, PFAM:PF10589.14, PFAM:PF12797.12, PFAM:PF12837.12, PFAM:PF12838.12, PFAM:PF13237.11
+contig_148	cds	226	756	+	IGCNKM_00757		hypothetical protein	
+contig_148	cds	847	2034	+	IGCNKM_00758		hypothetical protein	
+contig_148	cds	2182	2913	+	IGCNKM_00759		hypothetical protein	
+contig_148	cds	2778	3041	-	IGCNKM_00760		hypothetical protein	
+contig_149	cds	200	2830	+	IGCNKM_00761	mutS	DNA mismatch repair protein MutS	SO:0001217, UniRef:UniRef50_A0A9D2DFB1
+contig_150	cds	18	737	+	IGCNKM_00762		hypothetical protein	PFAM:PF23571.1, PFAM:PF23572.1
+contig_150	cds	898	1524	+	IGCNKM_00763		Deoxynucleoside kinase domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7T4
+contig_150	cds	1530	2888	+	IGCNKM_00764		SAM-dependent MTase RsmB/NOP-type domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7T3
+contig_150	cds	2924	3508	+	IGCNKM_00765	zntR	HTH-type transcriptional regulator ZntR	SO:0001217, UniRef:UniRef50_A0A143XUH5
+contig_151	cds	441	1019	-	IGCNKM_00766		hypothetical protein	
+contig_151	cds	1016	1513	-	IGCNKM_00767		hypothetical protein	
+contig_151	cds	1570	1839	+	IGCNKM_00768	pqqD	PqqD family protein	SO:0001217, UniRef:UniRef50_B0MTL8
+contig_151	cds	1860	2267	+	IGCNKM_00769		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MTL9
+contig_151	cds	2425	3054	-	IGCNKM_00770		hypothetical protein	
+contig_151	cds	3196	3687	-	IGCNKM_00771		hypothetical protein	
+contig_152	cds	61	948	+	IGCNKM_00772		hypothetical protein	PFAM:PF00571.33
+contig_152	cds	1007	1333	+	IGCNKM_00773		PAS fold-4 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MW80
+contig_152	cds	1574	1858	-	IGCNKM_00774		YCII-related domain-containing protein	SO:0001217, UniRef:UniRef50_B0MW81
+contig_152	cds	1864	2829	-	IGCNKM_00775		Arabinose 5-phosphate isomerase	SO:0001217, UniRef:UniRef50_A0A369WRS0
+contig_152	cds	2831	3589	-	IGCNKM_00776		3-deoxy-8-phosphooctulonate synthase	SO:0001217, UniRef:UniRef50_F9D5H3
+contig_153	cds	226	621	+	IGCNKM_00777		hypothetical protein	
+contig_153	cds	676	1578	+	IGCNKM_00778		hypothetical protein	
+contig_153	cds	1726	2220	+	IGCNKM_00779		hypothetical protein	
+contig_153	cds	3073	3330	+	IGCNKM_00780		hypothetical protein	
+contig_154	cds	4	573	+	IGCNKM_00781		hypothetical protein	PFAM:PF00639.27, PFAM:PF13616.12
+contig_154	cds	584	3295	+	IGCNKM_00782		hypothetical protein	PFAM:PF03968.19
+contig_155	cds	1023	3200	+	IGCNKM_00783		ENPP1-3/EXOG-like endonuclease/phosphodiesterase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F5J5
+contig_156	cds	90	1346	-	IGCNKM_00784		LTD domain-containing protein	SO:0001217, UniRef:UniRef50_B0MZE9
+contig_156	cds	2047	2241	+	IGCNKM_00785		hypothetical protein	
+contig_156	cds	2543	2839	-	IGCNKM_00786		hypothetical protein	
+contig_156	cds	2832	3035	-	IGCNKM_00787		hypothetical protein	
+contig_157	cds	13	819	+	IGCNKM_00788		hypothetical protein	
+contig_157	cds	1106	2887	+	IGCNKM_00789		Arginine--tRNA ligase	SO:0001217, UniRef:UniRef50_A6GZP8
+contig_157	cds	3280	3561	+	IGCNKM_00790		hypothetical protein	
+contig_158	cds	46	609	+	IGCNKM_00791		CTP synthase (glutamine hydrolyzing)	SO:0001217, UniRef:UniRef50_A0A963XC88
+contig_158	cds	655	2616	+	IGCNKM_00792	yidC	Membrane protein insertase YidC	SO:0001217, UniRef:UniRef50_A0A9D1QD25
+contig_158	cds	2759	3253	-	IGCNKM_00793		YbaK/aminoacyl-tRNA synthetase-associated domain-containing protein	SO:0001217, UniRef:UniRef50_G5H6I3
+contig_158	cds	3286	3591	-	IGCNKM_00794		hypothetical protein	
+contig_159	cds	1016	1816	+	IGCNKM_00795	zupT	Zinc transporter ZupT	SO:0001217, UniRef:UniRef50_Q72WF3
+contig_159	cds	2318	2545	+	IGCNKM_00796		2TM domain-containing protein	SO:0001217, UniRef:UniRef50_B0MV72
+contig_159	cds	2731	3384	+	IGCNKM_00797		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A143XKV9
+contig_160	cds	169	792	+	IGCNKM_00798		Ribosomal RNA small subunit methyltransferase G	SO:0001217, UniRef:UniRef50_A0A327S946
+contig_160	cds	1066	2088	+	IGCNKM_00799		UDP-glucose 4-epimerase	SO:0001217, UniRef:UniRef50_A0A9D9NB76
+contig_160	cds	2320	3225	+	IGCNKM_00800		Lipoyl synthase	SO:0001217, UniRef:UniRef50_D4IM63
+contig_161	cds	262	1677	-	IGCNKM_00801		ATP-dependent RecD-like DNA helicase	SO:0001217, UniRef:UniRef50_A0A1V5YST8
+contig_161	cds	1748	2392	+	IGCNKM_00802		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A928AEK0
+contig_161	cds	2364	2984	+	IGCNKM_00803		DUF3822 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MXQ6
+contig_161	cds	2975	3508	+	IGCNKM_00804	rsmD	RsmD family RNA methyltransferase	SO:0001217, UniRef:UniRef50_G5H8R0
+contig_162	cds	70	1791	+	IGCNKM_00805		hypothetical protein	
+contig_162	cds	1952	3532	-	IGCNKM_00806		hypothetical protein	
+contig_163	cds	37	2505	+	IGCNKM_00807		Phage head morphogenesis protein	SO:0001217, UniRef:UniRef50_F7LTQ5
+contig_163	cds	2732	3205	+	IGCNKM_00808		Phage virion morphogenesis protein	SO:0001217, UniRef:UniRef50_A0A1Y3WT40
+contig_164	cds	647	1345	+	IGCNKM_00809		Succinate dehydrogenase subunit C	SO:0001217, UniRef:UniRef50_D4IQN9
+contig_164	cds	1378	3324	+	IGCNKM_00810		Succinate dehydrogenase (Quinone) flavoprotein subunit	SO:0001217, UniRef:UniRef50_A0A6B2GH65
+contig_165	cds	274	1554	-	IGCNKM_00811	mscS	Mechanosensitive ion channel MscS domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Y4ACC7
+contig_165	cds	1886	2251	+	IGCNKM_00812		Glutaredoxin domain-containing protein	SO:0001217, UniRef:UniRef50_F5J1T6
+contig_165	cds	2308	2913	-	IGCNKM_00813		Flavin reductase like domain-containing protein	SO:0001217, UniRef:UniRef50_S0JFH9
+contig_165	cds	2964	3455	-	IGCNKM_00814		hypothetical protein	
+contig_166	cds	14	1849	+	IGCNKM_00815		hypothetical protein	
+contig_166	cds	1995	2321	-	IGCNKM_00816		hypothetical protein	
+contig_166	cds	2709	2813	+	IGCNKM_00817		hypothetical protein	
+contig_166	cds	2981	3190	+	IGCNKM_00818		hypothetical protein	
+contig_167	cds	105	1358	-	IGCNKM_00819		CinA-like protein	SO:0001217, UniRef:UniRef50_A0A143XRJ3
+contig_167	cds	1374	2435	-	IGCNKM_00820		Dihydroorotate dehydrogenase (quinone)	SO:0001217, UniRef:UniRef50_A0A1H4DYF1
+contig_167	cds	2491	3486	-	IGCNKM_00821		Erythronate-4-phosphate dehydrogenase	SO:0001217, UniRef:UniRef50_A0A9D1QE61
+contig_168	cds	12	599	+	IGCNKM_00822		hypothetical protein	
+contig_168	cds	1018	2382	-	IGCNKM_00823	oprM	Outer membrane protein OprM	SO:0001217, UniRef:UniRef50_A0A143XTY0
+contig_168	cds	2379	3428	-	IGCNKM_00824		hypothetical protein	
+contig_169	cds	353	1738	+	IGCNKM_00825	mepA	Multidrug export protein MepA	SO:0001217, UniRef:UniRef50_A0A928AUS1
+contig_169	cds	1997	3196	-	IGCNKM_00826		Aminopeptidase	SO:0001217, UniRef:UniRef50_G5H9B1
+contig_169	cds	3214	3417	-	IGCNKM_00827		hypothetical protein	PFAM:PF13368.11
+contig_170	cds	541	1005	+	IGCNKM_00828		AhpC/TSA family	SO:0001217, UniRef:UniRef50_D4IJD1
+contig_170	cds	1032	2147	+	IGCNKM_00829	meaB	Methylmalonyl Co-A mutase-associated GTPase MeaB	SO:0001217, UniRef:UniRef50_A0A7D3XTL2
+contig_170	cds	2220	2318	+	IGCNKM_00830		hypothetical protein	
+contig_171	cds	1	360	+	IGCNKM_00831		hypothetical protein	PFAM:PF00175.26
+contig_171	cds	509	2080	-	IGCNKM_00832	tonB	TonB C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F3Z8
+contig_171	cds	2077	2475	-	IGCNKM_00833		putative transcriptional regulator	SO:0001217, UniRef:UniRef50_D4IP92
+contig_172	cds	548	3439	-	IGCNKM_00834		DNA-directed RNA polymerase subunit beta	SO:0001217, UniRef:UniRef50_A0A431J2U6
+contig_173	cds	120	2393	-	IGCNKM_00835		Ribonuclease R	SO:0001217, UniRef:UniRef50_B0N045
+contig_173	cds	2390	3313	-	IGCNKM_00836		hypothetical protein	PFAM:PF07687.19
+contig_174	cds	173	2926	-	IGCNKM_00837		UvrABC system protein A	SO:0001217, UniRef:UniRef50_A0A9E0HPR2
+contig_174	cds	3024	3332	-	IGCNKM_00838		hypothetical protein	
+contig_175	cds	48	401	+	IGCNKM_00839		hypothetical protein	
+contig_175	cds	391	1314	+	IGCNKM_00840		Glycosyltransferase 2-like domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7E0
+contig_175	cds	1452	2183	-	IGCNKM_00841		putative transcriptional regulatory protein PG_0097	SO:0001217, UniRef:UniRef50_Q7MXR6
+contig_175	cds	2640	3023	+	IGCNKM_00842		Aldoketomutase	SO:0001217, UniRef:UniRef50_E6U894
+contig_176	cds	386	1153	-	IGCNKM_00843		Glutamate racemase	SO:0001217, UniRef:UniRef50_A0A8B3C740
+contig_176	cds	1146	1673	-	IGCNKM_00844		Shikimate kinase	SO:0001217, UniRef:UniRef50_D4IJ44
+contig_176	cds	1684	3309	-	IGCNKM_00845		hypothetical protein	
+contig_177	cds	321	737	+	IGCNKM_00846		Lipoprotein	SO:0001217, UniRef:UniRef50_B0MTK0
+contig_177	cds	727	927	+	IGCNKM_00847		HTH cro/C1-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A0D3VAG7
+contig_177	cds	1000	3237	-	IGCNKM_00848		Pyruvate-flavodoxin oxidoreductase	SO:0001217, UniRef:UniRef50_A0A1V5N952
+contig_178	cds	222	1898	+	IGCNKM_00849		PDZ domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7A9
+contig_178	cds	1905	3071	+	IGCNKM_00850		histidine kinase	SO:0001217, UniRef:UniRef50_A0A1Y3QXP4
+contig_179	cds	805	1047	-	IGCNKM_00851		hypothetical protein	
+contig_179	cds	1386	2858	-	IGCNKM_00852		Peptidylprolyl isomerase	SO:0001217, UniRef:UniRef50_A0A9D2RIM0
+contig_179	cds	2875	3147	-	IGCNKM_00853		hypothetical protein	PFAM:PF00254.34
+contig_180	cds	81	1613	+	IGCNKM_00854		Elongation factor G	SO:0001217, UniRef:UniRef50_A0A7X6UAV7
+contig_180	cds	1623	1928	+	IGCNKM_00855		Small ribosomal subunit protein uS10	SO:0001217, UniRef:UniRef50_B2UMU1
+contig_180	cds	2089	2703	+	IGCNKM_00856		Large ribosomal subunit protein uL3	SO:0001217, UniRef:UniRef50_A6GZ99
+contig_181	cds	494	1048	+	IGCNKM_00857		hypothetical protein	
+contig_181	cds	994	1785	+	IGCNKM_00858		Iron-binding zinc finger CDGSH type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6FBF0
+contig_181	cds	1975	2841	-	IGCNKM_00859	floA	Flotillin-like protein FloA	SO:0001217, UniRef:UniRef50_A0A517QXL5
+contig_181	cds	2934	3254	-	IGCNKM_00860		hypothetical protein	PFAM:PF01957.25
+contig_182	cds	11	520	+	IGCNKM_00861		hypothetical protein	PFAM:PF01979.26, PFAM:PF07969.17
+contig_182	cds	700	1689	+	IGCNKM_00862	msrA	Peptide methionine sulfoxide reductase MsrA	SO:0001217, UniRef:UniRef50_A0A1V4R3C2
+contig_182	cds	1793	2569	+	IGCNKM_00863		Gluconate 5-dehydrogenase	SO:0001217, UniRef:UniRef50_V9HCZ5
+contig_182	cds	2863	3228	-	IGCNKM_00864		hypothetical protein	
+contig_183	cds	88	630	-	IGCNKM_00865		hypothetical protein	
+contig_183	cds	701	1393	-	IGCNKM_00866		Oxidoreductase	SO:0001217, UniRef:UniRef50_I9VNL1
+contig_183	cds	1629	3206	-	IGCNKM_00867		hypothetical protein	
+contig_184	cds	31	1002	+	IGCNKM_00868		Cyclic dehypoxanthine futalosine synthase	SO:0001217, UniRef:UniRef50_I3YIJ6
+contig_184	cds	1237	1749	+	IGCNKM_00869		Thioredoxin domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F6B8
+contig_184	cds	2044	2493	-	IGCNKM_00870		hypothetical protein	PFAM:PF00137.26
+contig_184	cds	2538	3251	-	IGCNKM_00871		hypothetical protein	
+contig_185	cds	117	782	+	IGCNKM_00872		hypothetical protein	PFAM:PF04055.27
+contig_185	cds	802	2220	+	IGCNKM_00873	hydG	[FeFe] hydrogenase H-cluster radical SAM maturase HydG	SO:0001217, UniRef:UniRef50_A0A496P9N9
+contig_186	cds	74	1144	+	IGCNKM_00874		Pseudouridine synthase	SO:0001217, UniRef:UniRef50_C7M7F4
+contig_186	cds	1159	2865	+	IGCNKM_00875		Radical SAM core domain-containing protein	SO:0001217, UniRef:UniRef50_A0A143XIB9
+contig_186	cds	2930	3235	-	IGCNKM_00876		hypothetical protein	
+contig_187	cds	73	552	+	IGCNKM_00877		hypothetical protein	PFAM:PF00557.29
+contig_187	cds	559	777	+	IGCNKM_00878		Translation initiation factor IF-1	SO:0001217, UniRef:UniRef50_P65108
+contig_187	cds	799	915	+	IGCNKM_00879		Large ribosomal subunit protein bL36	SO:0001217, UniRef:UniRef50_Q8KAJ4
+contig_187	cds	950	1330	+	IGCNKM_00880		Small ribosomal subunit protein uS13	SO:0001217, UniRef:UniRef50_Q9X1I5
+contig_187	cds	1344	1733	+	IGCNKM_00881		Small ribosomal subunit protein uS11	SO:0001217, UniRef:UniRef50_Q2S3P1
+contig_187	cds	1791	2399	+	IGCNKM_00882		Small ribosomal subunit protein uS4	SO:0001217, UniRef:UniRef50_Q2S3P0
+contig_188	cds	165	1871	+	IGCNKM_00883		hypothetical protein	
+contig_188	cds	2247	2954	+	IGCNKM_00884		hypothetical protein	
+contig_189	cds	59	217	+	IGCNKM_00885		hypothetical protein	
+contig_189	cds	889	1947	-	IGCNKM_00886		dTDP-glucose 4,6-dehydratase	SO:0001217, UniRef:UniRef50_A0A413EMP3
+contig_189	cds	2010	2870	-	IGCNKM_00887		dTDP-4-dehydrorhamnose reductase	SO:0001217, UniRef:UniRef50_A0A9D9ERI5
+contig_189	cds	2863	3219	-	IGCNKM_00888		hypothetical protein	PFAM:PF00908.23
+contig_190	tRNA	71	144	-	IGCNKM_00889	trnN	tRNA-Asn(gtt)	SO:0000257
+contig_190	cds	275	1354	+	IGCNKM_00890		HYDIN/VesB/CFA65-like Ig-like domain-containing protein	SO:0001217, UniRef:UniRef50_B0MZ36
+contig_190	cds	1502	2386	+	IGCNKM_00891		Ferredoxin--NADP+ reductase, subunit alpha	SO:0001217, UniRef:UniRef50_D3MTS9
+contig_190	cds	2229	3008	-	IGCNKM_00892		hypothetical protein	
+contig_191	cds	236	748	-	IGCNKM_00893	recX	Regulatory protein RecX	SO:0001217, UniRef:UniRef50_A0A143XT91
+contig_191	cds	727	2835	-	IGCNKM_00894		hypothetical protein	PFAM:PF01170.24, PFAM:PF05175.20, PFAM:PF08241.18, PFAM:PF08242.18, PFAM:PF13649.12, PFAM:PF13847.12
+contig_192	cds	370	1293	+	IGCNKM_00895		hypothetical protein	
+contig_192	cds	1583	1783	+	IGCNKM_00896		hypothetical protein	
+contig_192	cds	1874	2326	-	IGCNKM_00897		D-aminoacyl-tRNA deacylase	SO:0001217, UniRef:UniRef50_B9DTB9
+contig_192	cds	2314	3024	-	IGCNKM_00898	rluA	Pseudouridine synthase, RluA family	SO:0001217, UniRef:UniRef50_C3JAK7
+contig_193	cds	286	1284	+	IGCNKM_00899		Peptidoglycan hydrolase	SO:0001217, UniRef:UniRef50_I3YJR6
+contig_193	cds	1303	1989	+	IGCNKM_00900		N-acetylmuramoyl-L-alanine amidase	SO:0001217, UniRef:UniRef50_G5H858
+contig_193	cds	2287	2967	-	IGCNKM_00901		hypothetical protein	
+contig_194	cds	128	922	-	IGCNKM_00902		MotA/TolQ/ExbB proton channel domain-containing protein	SO:0001217, UniRef:UniRef50_H1DIN3
+contig_194	cds	1235	2263	-	IGCNKM_00903		asparaginase	SO:0001217, UniRef:UniRef50_A0A379MMK6
+contig_194	cds	2260	3123	-	IGCNKM_00904	tatD	TatD family hydrolase	SO:0001217, UniRef:UniRef50_G5H6L7
+contig_195	cds	130	1902	+	IGCNKM_00905		Receptor L-domain domain-containing protein	SO:0001217, UniRef:UniRef50_B0MU76
+contig_195	cds	1911	3017	-	IGCNKM_00906		hypothetical protein	
+contig_196	cds	215	367	-	IGCNKM_00907		hypothetical protein	
+contig_196	cds	408	3116	-	IGCNKM_00908		Right-handed parallel beta-helix repeat-containing protein	SO:0001217, UniRef:UniRef50_A0A3Q9IN14
+contig_197	cds	71	820	+	IGCNKM_00909		hypothetical protein	PFAM:PF00348.22
+contig_197	cds	1306	3084	-	IGCNKM_00910		GTP pyrophosphokinase	SO:0001217, UniRef:UniRef50_A0A143XNL4
+contig_198	cds	183	983	-	IGCNKM_00911		Acyl-ACP--UDP-N-acetylglucosamine O-acyltransferase	SO:0001217, UniRef:UniRef50_A0A7Y2C365
+contig_198	cds	990	2381	-	IGCNKM_00912		Multifunctional fusion protein	SO:0001217, UniRef:UniRef50_D4IIP0
+contig_199	cds	265	1020	-	IGCNKM_00913		Outer membrane protein beta-barrel domain-containing protein	SO:0001217, UniRef:UniRef50_B0MT49
+contig_199	cds	1507	2469	-	IGCNKM_00914		Methionyl-tRNA formyltransferase	SO:0001217, UniRef:UniRef50_I0K3I8
+contig_199	cds	2632	3084	-	IGCNKM_00915		hypothetical protein	
+contig_200	cds	881	1957	-	IGCNKM_00916		ATP-dependent Clp protease proteolytic subunit	SO:0001217, UniRef:UniRef50_A0A1H4DDD0
+contig_200	tRNA	2128	2200	-	IGCNKM_00917	trnfM	tRNA-fMet(cat)	SO:0000266
+contig_200	cds	2343	2852	+	IGCNKM_00918		Putative ATPase subunit of terminase (GpP-like)	SO:0001217, UniRef:UniRef50_A0A1H4DCD3
+contig_201	cds	451	972	-	IGCNKM_00919		Cob(I)yrinic acid a,c-diamide adenosyltransferase	SO:0001217, UniRef:UniRef50_A0A6L3KWG4
+contig_201	cds	1235	1600	-	IGCNKM_00920		hypothetical protein	SO:0001217, UniRef:UniRef50_B0MT30
+contig_201	ncRNA-region	1832	2027	-			Cobalamin riboswitch aptamer	RFAM:RF00174, SO:0000035
+contig_201	cds	2122	2889	+	IGCNKM_00921		Threonine/serine exporter-like N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_Q8A942
+contig_202	cds	54	314	+	IGCNKM_00922		hypothetical protein	
+contig_202	cds	318	752	+	IGCNKM_00923		hypothetical protein	
+contig_202	cds	753	1022	-	IGCNKM_00924		Transposase	SO:0001217, UniRef:UniRef50_F0FB66
+contig_202	cds	1151	1495	+	IGCNKM_00925		hypothetical protein	
+contig_202	cds	1546	2193	-	IGCNKM_00926		DUF3164 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6F3I9
+contig_202	cds	2204	2629	-	IGCNKM_00927		hypothetical protein	
+contig_202	cds	2747	2902	-	IGCNKM_00928		hypothetical protein	
+contig_203	cds	297	3089	-	IGCNKM_00929		Hydrophobe/amphiphile efflux-1 (HAE1) family RND transporter	SO:0001217, UniRef:UniRef50_U6RAM6
+contig_204	cds	790	1731	-	IGCNKM_00930		DUF2179 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A143XMI3
+contig_204	cds	1792	2754	-	IGCNKM_00931		TIGR01212 family radical SAM protein	SO:0001217, UniRef:UniRef50_A0A4Y1WSL4
+contig_204	cds	2763	2954	-	IGCNKM_00932		hypothetical protein	
+contig_205	cds	513	3029	-	IGCNKM_00933	asmA	AsmA domain-containing protein	SO:0001217, UniRef:UniRef50_B0MXG8
+contig_206	cds	54	1262	+	IGCNKM_00934		Endonuclease	SO:0001217, UniRef:UniRef50_A0A174I2G1
+contig_206	cds	1271	2065	+	IGCNKM_00935		hypothetical protein	PFAM:PF19580.5
+contig_206	cds	2099	2308	+	IGCNKM_00936		hypothetical protein	PFAM:PF19580.5
+contig_207	cds	254	514	+	IGCNKM_00937		Transglycosylase associated protein	SO:0001217, UniRef:UniRef50_A0A5C5XJF1
+contig_207	cds	527	784	+	IGCNKM_00938		hypothetical protein	
+contig_207	cds	941	2944	+	IGCNKM_00939		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0A4Y1WV69
+contig_208	cds	1	1887	+	IGCNKM_00940		Bacteriophage Mu GpT domain-containing protein	SO:0001217, UniRef:UniRef50_A0A3D1NSL8
+contig_208	cds	1966	2289	+	IGCNKM_00941		DUF2190 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A9D2DDJ1
+contig_208	cds	2358	2660	+	IGCNKM_00942		hypothetical protein	
+contig_209	cds	116	907	+	IGCNKM_00943		hypothetical protein	
+contig_209	cds	951	1688	-	IGCNKM_00944		Putative auto-transporter adhesin head GIN domain-containing protein	SO:0001217, UniRef:UniRef50_B0MXL6
+contig_209	cds	1795	3012	-	IGCNKM_00945		hypothetical protein	
+contig_210	cds	49	447	-	IGCNKM_00946		MATE family efflux transporter	SO:0001217, UniRef:UniRef50_A0A3D1NQ51
+contig_210	cds	689	1960	-	IGCNKM_00947		AAA+ ATPase domain-containing protein	SO:0001217, UniRef:UniRef50_R9I8K0
+contig_210	cds	2456	2635	+	IGCNKM_00948		hypothetical protein	
+contig_211	cds	89	871	+	IGCNKM_00949		hypothetical protein	
+contig_211	cds	1789	2583	-	IGCNKM_00950		hypothetical protein	
+contig_212	cds	213	1316	-	IGCNKM_00951		peptidylprolyl isomerase	SO:0001217, UniRef:UniRef50_I3YMX0
+contig_212	cds	1452	2123	-	IGCNKM_00952		Peptidyl-prolyl cis-trans isomerase	SO:0001217, UniRef:UniRef50_A0A9D2L426
+contig_212	cds	2120	2995	-	IGCNKM_00953		hypothetical protein	
+contig_213	cds	24	2423	+	IGCNKM_00954		hypothetical protein	PFAM:PF01580.24, PFAM:PF09397.16, PFAM:PF17854.6
+contig_213	cds	2561	2887	+	IGCNKM_00955	qacE	QacE family quaternary ammonium compound efflux SMR transporter	SO:0001217, UniRef:UniRef50_A0A1Z4BK96
+contig_214	cds	366	815	+	IGCNKM_00956		Putative beta-lactamase-inhibitor-like PepSY-like domain-containing protein	SO:0001217, UniRef:UniRef50_B0MTC9
+contig_214	cds	899	2269	+	IGCNKM_00957		Putative beta-lactamase-inhibitor-like PepSY-like domain-containing protein	SO:0001217, UniRef:UniRef50_B0MTD0
+contig_214	cds	2336	2779	+	IGCNKM_00958		Putative beta-lactamase-inhibitor-like PepSY-like domain-containing protein	SO:0001217, UniRef:UniRef50_B0MTD1
+contig_215	ncRNA-region	87	193	-			TPP riboswitch aptamer (THI element)	RFAM:RF00059, SO:0000035
+contig_215	cds	512	778	-	IGCNKM_00959		hypothetical protein	SO:0001217, UniRef:UniRef50_A0A3D3YMK9
+contig_215	cds	902	1318	+	IGCNKM_00960		hypothetical protein	
+contig_215	tRNA	1498	1569	-	IGCNKM_00961	trnG	tRNA-Gly(ccc)	SO:0000260
+contig_215	cds	1634	2845	-	IGCNKM_00962		hypothetical protein	PFAM:PF23562.2
+contig_216	cds	525	1418	-	IGCNKM_00963		Malonyl CoA-acyl carrier protein transacylase	SO:0001217, UniRef:UniRef50_A3UB44
+contig_216	ncRNA-region	1459	1709	+			Cobalamin riboswitch aptamer	RFAM:RF00174, SO:0000035
+contig_216	cds	2117	2857	-	IGCNKM_00964		Superoxide dismutase	SO:0001217, UniRef:UniRef50_A0A1Y3QTP1
+contig_217	cds	257	1495	-	IGCNKM_00965		Peptidase M16 inactive domain protein	SO:0001217, UniRef:UniRef50_B0MTI3
+contig_217	cds	1723	2874	-	IGCNKM_00966		hypothetical protein	
+contig_218	cds	38	1870	+	IGCNKM_00967		hypothetical protein	PFAM:PF09848.15, PFAM:PF13086.12, PFAM:PF13245.12, PFAM:PF13604.12
+contig_218	cds	2044	2469	-	IGCNKM_00968		hypothetical protein	PFAM:PF11867.13
+contig_218	cds	2497	2946	-	IGCNKM_00969		hypothetical protein	PFAM:PF11867.13
+contig_219	cds	62	826	-	IGCNKM_00970		3-deoxy-manno-octulosonate cytidylyltransferase	SO:0001217, UniRef:UniRef50_A6L5J0
+contig_219	cds	908	2989	-	IGCNKM_00971		Lon protease	SO:0001217, UniRef:UniRef50_F1ZRR1
+contig_220	tRNA	434	506	-	IGCNKM_00972	trnfM	tRNA-fMet(cat)	SO:0000266
+contig_220	cds	639	1115	-	IGCNKM_00973		DUF304 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MUX7
+contig_220	cds	1333	2985	-	IGCNKM_00974		4Fe-4S ferredoxin-type domain-containing protein	SO:0001217, UniRef:UniRef50_G5H7G1
+contig_221	cds	222	1610	-	IGCNKM_00975		TIGR00341 family protein	SO:0001217, UniRef:UniRef50_A0A143XSH1
+contig_221	cds	1620	2330	-	IGCNKM_00976		Ribosomal RNA small subunit methyltransferase I	SO:0001217, UniRef:UniRef50_A0A1V6BP61
+contig_221	cds	2333	2866	-	IGCNKM_00977		hypothetical protein	
+contig_222	cds	14	547	+	IGCNKM_00978		hypothetical protein	PFAM:PF09603.15
+contig_222	cds	695	1867	-	IGCNKM_00979		MFS transporter	SO:0001217, UniRef:UniRef50_A0A1Y4AH16
+contig_222	cds	2016	2945	-	IGCNKM_00980		hypothetical protein	
+contig_223	cds	118	2220	-	IGCNKM_00981		oligopeptidase A	SO:0001217, UniRef:UniRef50_A0A6N6M3Q5
+contig_223	cds	2244	2885	-	IGCNKM_00982		hypothetical protein	
+contig_224	cds	271	903	-	IGCNKM_00983		Orotate phosphoribosyltransferase	SO:0001217, UniRef:UniRef50_Q819S7
+contig_224	cds	961	1224	-	IGCNKM_00984		Thioredoxin-like fold domain-containing protein	SO:0001217, UniRef:UniRef50_U6RNC5
+contig_224	cds	1481	2188	-	IGCNKM_00985		Orotidine 5'-phosphate decarboxylase	SO:0001217, UniRef:UniRef50_A3CN89
+contig_224	cds	2215	2928	-	IGCNKM_00986		dihydrouracil dehydrogenase (NAD(+))	SO:0001217, UniRef:UniRef50_A0A927VE80
+contig_225	cds	281	1024	+	IGCNKM_00987		DNA alkylation repair enzyme	SO:0001217, UniRef:UniRef50_B0MXZ5
+contig_225	cds	901	2910	-	IGCNKM_00988		hypothetical protein	
+contig_226	cds	15	959	+	IGCNKM_00989		hypothetical protein	
+contig_226	cds	1054	2376	-	IGCNKM_00990		NAD-specific glutamate dehydrogenase	SO:0001217, UniRef:UniRef50_P24295
+contig_227	cds	39	410	+	IGCNKM_00991		hypothetical protein	PFAM:PF02915.23, PFAM:PF21349.2
+contig_227	cds	577	1680	-	IGCNKM_00992		hypothetical protein	PFAM:PF09587.15
+contig_227	cds	1792	2691	+	IGCNKM_00993	eamA	EamA domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q6E7K7
+contig_227	cds	2741	2911	-	IGCNKM_00994		hypothetical protein	PFAM:PF14898.11
+contig_228	cds	142	2634	-	IGCNKM_00995		Carboxypeptidase-like regulatory domain-containing protein	SO:0001217, UniRef:UniRef50_D4IJH9
+contig_228	cds	2663	2905	-	IGCNKM_00996		hypothetical protein	
+contig_229	cds	271	867	+	IGCNKM_00997		hypothetical protein	
+contig_229	cds	1157	1798	+	IGCNKM_00998		Peptidoglycan-N-acetylglucosamine deacetylase	SO:0001217, UniRef:UniRef50_A0A1V6JNR4
+contig_229	cds	1803	2393	+	IGCNKM_00999	ubiX	Flavin prenyltransferase UbiX	SO:0001217, UniRef:UniRef50_A0A943R0F2
+contig_229	cds	2410	2718	-	IGCNKM_01000		hypothetical protein	
+contig_230	cds	119	1414	-	IGCNKM_01001		Tyrosine--tRNA ligase	SO:0001217, UniRef:UniRef50_Q8A2S5
+contig_230	cds	1441	2808	-	IGCNKM_01002		hypothetical protein	PFAM:PF22608.2
+contig_231	cds	692	1174	-	IGCNKM_01003		hypothetical protein	
+contig_231	cds	1347	2006	+	IGCNKM_01004		hypothetical protein	PFAM:PF02687.27
+contig_231	cds	2023	2739	+	IGCNKM_01005		Demethylmenaquinone methyltransferase	SO:0001217, UniRef:UniRef50_A0A1Y3QVG8
+contig_232	cds	39	971	+	IGCNKM_01006	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG	SO:0001217, UniRef:UniRef50_A0A1V5P3Q3
+contig_232	cds	1242	2255	-	IGCNKM_01007		branched-chain-amino-acid transaminase	SO:0001217, UniRef:UniRef50_G8UR02
+contig_232	cds	2304	2858	-	IGCNKM_01008		hypothetical protein	PFAM:PF01588.26
+contig_233	cds	86	1588	+	IGCNKM_01009		Alginate O-acetyltransferase	SO:0001217, UniRef:UniRef50_H1PZS1
+contig_233	cds	1596	2273	+	IGCNKM_01010		Phosphatidic acid phosphatase type 2/haloperoxidase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Y3VBG7
+contig_233	cds	2383	2850	-	IGCNKM_01011		hypothetical protein	
+contig_234	cds	42	1595	+	IGCNKM_01012		Transketolase	SO:0001217, UniRef:UniRef50_A0A5J4RU31
+contig_234	ncRNA-region	1881	2079	+			Cobalamin riboswitch aptamer	RFAM:RF00174, SO:0000035
+contig_234	cds	2002	2481	-	IGCNKM_01013		hypothetical protein	
+contig_235	cds	403	813	-	IGCNKM_01014		Methylmalonyl-CoA epimerase	SO:0001217, UniRef:UniRef50_A0A494X268
+contig_235	cds	1013	2374	-	IGCNKM_01015	mepA	Multidrug export protein MepA	SO:0001217, UniRef:UniRef50_A0A139KDB0
+contig_236	cds	114	365	+	IGCNKM_01016		hypothetical protein	
+contig_236	cds	367	1104	+	IGCNKM_01017	recO	DNA repair protein RecO	SO:0001217, UniRef:UniRef50_G5H6U4
+contig_236	cds	1247	1396	+	IGCNKM_01018		hypothetical protein	
+contig_236	cds	1448	1639	+	IGCNKM_01019		hypothetical protein	
+contig_236	cds	1668	2297	-	IGCNKM_01020		hypothetical protein	
+contig_236	cds	2306	2446	-	IGCNKM_01021		hypothetical protein	
+contig_237	cds	2472	2741	-	IGCNKM_01022		hypothetical protein	
+contig_238	cds	398	1075	-	IGCNKM_01023		DNA-binding response regulator	SO:0001217, UniRef:UniRef50_H1DKV6
+contig_238	cds	1312	2034	-	IGCNKM_01024		hypothetical protein	
+contig_239	cds	69	950	+	IGCNKM_01025		hypothetical protein	PFAM:PF05193.26
+contig_239	cds	1157	2566	-	IGCNKM_01026		Adenosylhomocysteinase	SO:0001217, UniRef:UniRef50_Q72EH1
+contig_240	cds	1480	2388	-	IGCNKM_01027		hypothetical protein	
+contig_241	cds	48	827	+	IGCNKM_01028		hypothetical protein	PFAM:PF00535.33
+contig_241	cds	840	1934	+	IGCNKM_01029		UDP-galactopyranose mutase	SO:0001217, UniRef:UniRef50_E0NTD3
+contig_241	cds	1924	2709	-	IGCNKM_01030		hypothetical protein	
+contig_242	cds	1	534	+	IGCNKM_01031		hypothetical protein	
+contig_242	cds	736	1344	-	IGCNKM_01032		DUF4923 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MWE7
+contig_242	cds	1358	2677	-	IGCNKM_01033		Glutamine-dependent NAD(+) synthetase	SO:0001217, UniRef:UniRef50_R6LZ60
+contig_243	cds	390	1574	-	IGCNKM_01034		hypothetical protein	
+contig_243	cds	1643	2701	-	IGCNKM_01035		hypothetical protein	
+contig_244	cds	68	1318	+	IGCNKM_01036	ftsW	putative peptidoglycan glycosyltransferase FtsW	SO:0001217, UniRef:UniRef50_A0A9D8WUJ7
+contig_244	cds	1543	1941	+	IGCNKM_01037		Heat shock protein 15	SO:0001217, UniRef:UniRef50_A0A1V6BXG1
+contig_245	cds	184	1005	-	IGCNKM_01038		Tetratricopeptide repeat protein	SO:0001217, UniRef:UniRef50_A0A9D1Z1Z5
+contig_245	cds	1019	2170	-	IGCNKM_01039		hypothetical protein	
+contig_245	cds	2167	2688	-	IGCNKM_01040		hypothetical protein	PFAM:PF01882.25, PFAM:PF13519.12
+contig_246	cds	23	358	+	IGCNKM_01041		hypothetical protein	PFAM:PF00709.27
+contig_246	cds	400	1278	+	IGCNKM_01042	carD	Caffeyl-CoA reductase-Etf complex subunit CarD	SO:0001217, UniRef:UniRef50_A0A380YN52
+contig_246	cds	1297	2316	+	IGCNKM_01043		Electron transfer flavoprotein FAD-binding domain protein	SO:0001217, UniRef:UniRef50_E6K731
+contig_246	cds	2331	2567	-	IGCNKM_01044		hypothetical protein	
+contig_247	cds	179	745	+	IGCNKM_01045		hypothetical protein	
+contig_247	cds	908	1834	+	IGCNKM_01046		HTH araC/xylS-type domain-containing protein	SO:0001217, UniRef:UniRef50_G5H583
+contig_248	cds	21	410	-	IGCNKM_01047		hypothetical protein	
+contig_248	cds	407	640	-	IGCNKM_01048		Thioredoxin-like fold domain-containing protein	SO:0001217, UniRef:UniRef50_C0QIC9
+contig_248	cds	704	1090	-	IGCNKM_01049		HTH arsR-type domain-containing protein	SO:0001217, UniRef:UniRef50_H1DH39
+contig_248	cds	1134	1805	+	IGCNKM_01050		FCD domain protein	SO:0001217, UniRef:UniRef50_B0MTA0
+contig_248	cds	1836	2603	-	IGCNKM_01051		hypothetical protein	
+contig_249	cds	30	746	+	IGCNKM_01052		Dinuclear metal center protein, YbgI/SA1388 family	SO:0001217, UniRef:UniRef50_D4ILK3
+contig_249	cds	756	1514	+	IGCNKM_01053		C4-type zinc ribbon domain-containing protein	SO:0001217, UniRef:UniRef50_A0A3C2EA93
+contig_249	cds	1442	2182	-	IGCNKM_01054		hypothetical protein	
+contig_250	cds	27	509	+	IGCNKM_01055		Rubrerythrin	SO:0001217, UniRef:UniRef50_A5D6A6
+contig_250	cds	654	995	-	IGCNKM_01056		hypothetical protein	
+contig_250	cds	1027	1218	-	IGCNKM_01057		hypothetical protein	
+contig_250	cds	1362	1829	+	IGCNKM_01058		DUF1273 domain-containing protein	SO:0001217, UniRef:UniRef50_B0MT38
+contig_251	cds	388	690	+	IGCNKM_01059		hypothetical protein	
+contig_251	cds	1657	1851	+	IGCNKM_01060		hypothetical protein	
+contig_251	cds	2209	2655	-	IGCNKM_01061		hypothetical protein	PFAM:PF00679.30, PFAM:PF03764.24
+contig_252	cds	40	291	+	IGCNKM_01062		hypothetical protein	PFAM:PF02773.21
+contig_252	cds	503	988	-	IGCNKM_01063		Anaerobic ribonucleoside-triphosphate reductase activating protein	SO:0001217, UniRef:UniRef50_S8GN98
+contig_252	cds	966	2630	-	IGCNKM_01064		hypothetical protein	
+contig_253	cds	63	1394	+	IGCNKM_01065		hypothetical protein	PFAM:PF16314.11, PFAM:PF20683.2
+contig_253	cds	1394	2248	+	IGCNKM_01066		VWFA domain-containing protein	SO:0001217, UniRef:UniRef50_D4INK0
+contig_254	cds	929	1834	+	IGCNKM_01067		hypothetical protein	
+contig_254	cds	1791	2006	-	IGCNKM_01068		hypothetical protein	
+contig_254	cds	2399	2611	+	IGCNKM_01069		hypothetical protein	
+contig_255	cds	620	1294	+	IGCNKM_01070		hypothetical protein	
+contig_256	cds	153	1262	-	IGCNKM_01071		DUF4837 domain-containing protein	SO:0001217, UniRef:UniRef50_D4IMG9
+contig_256	cds	1409	1873	-	IGCNKM_01072		hypothetical protein	
+contig_257	cds	59	910	+	IGCNKM_01073		hypothetical protein	
+contig_257	cds	924	2606	-	IGCNKM_01074		hypothetical protein	PFAM:PF00515.34, PFAM:PF07719.23, PFAM:PF13174.12, PFAM:PF13176.12, PFAM:PF13181.12, PFAM:PF13424.12, PFAM:PF13428.12, PFAM:PF13431.12, PFAM:PF13432.12, PFAM:PF13525.12, PFAM:PF14559.12
+contig_258	cds	229	1197	-	IGCNKM_01075	bla	class A beta-lactamase, subclass A2	NCBIFam:NF012099.1, SO:0001217, UniRef:UniRef50_A0A3R6RER7
+contig_258	cds	1458	2555	-	IGCNKM_01076		hypothetical protein	
+contig_259	cds	10	627	+	IGCNKM_01077		hypothetical protein	PFAM:PF02872.23
+contig_259	cds	872	1813	+	IGCNKM_01078		Permeases of the drug/metabolite transporter (DMT) superfamily	SO:0001217, UniRef:UniRef50_D4INK7
+contig_260	cds	338	946	-	IGCNKM_01079		Na(+)-translocating NADH-quinone reductase subunit E	SO:0001217, UniRef:UniRef50_Q56589
+contig_260	cds	958	1611	-	IGCNKM_01080		Na(+)-translocating NADH-quinone reductase subunit D	SO:0001217, UniRef:UniRef50_A0A9D9DKB5
+contig_260	cds	1604	2536	-	IGCNKM_01081		Na(+)-translocating NADH-quinone reductase subunit C	SO:0001217, UniRef:UniRef50_B0MXK5
+contig_261	cds	5	541	+	IGCNKM_01082		hypothetical protein	
+contig_261	cds	757	2520	+	IGCNKM_01083		Cell surface protein	SO:0001217, UniRef:UniRef50_A0A4P7VEP0
+contig_262	cds	84	1304	+	IGCNKM_01084		hypothetical protein	
+contig_262	cds	1304	2449	+	IGCNKM_01085		hypothetical protein	
+contig_263	cds	3	1283	+	IGCNKM_01086		Cardiolipin synthase	SO:0001217, UniRef:UniRef50_B0MZ55
+contig_263	cds	1477	1953	+	IGCNKM_01087	greA	Transcription elongation factor GreA	SO:0001217, UniRef:UniRef50_A0A924QQE4
+contig_263	cds	2212	2505	-	IGCNKM_01088		hypothetical protein	
+contig_264	cds	412	1695	-	IGCNKM_01089		Amidinotransferase	SO:0001217, UniRef:UniRef50_B0MZ63
+contig_264	cds	2064	2420	-	IGCNKM_01090		hypothetical protein	
+contig_265	cds	434	913	-	IGCNKM_01091		Lipocalin-like domain-containing protein	SO:0001217, UniRef:UniRef50_B0MUX4
+contig_265	cds	934	1833	-	IGCNKM_01092		Thymidylate synthase	SO:0001217, UniRef:UniRef50_A0A6L7VN22
+contig_265	cds	1841	2545	-	IGCNKM_01093		UDP-2,3-diacylglucosamine hydrolase	SO:0001217, UniRef:UniRef50_A0A143XCL4
+contig_266	cds	302	1408	-	IGCNKM_01094		AI-2E family transporter	SO:0001217, UniRef:UniRef50_G5H841
+contig_266	cds	1442	2107	-	IGCNKM_01095		Phosphatidylserine decarboxylase proenzyme	SO:0001217, UniRef:UniRef50_D4IQ54
+contig_266	cds	2127	2549	-	IGCNKM_01096		hypothetical protein	
+contig_267	cds	870	2198	-	IGCNKM_01097		hypothetical protein	
+contig_268	cds	355	678	+	IGCNKM_01098		hypothetical protein	PFAM:PF01817.26
+contig_268	cds	885	1658	+	IGCNKM_01099		Putative prephenate dehydrogenase	SO:0001217, UniRef:UniRef50_F0F641
+contig_268	cds	1722	2522	-	IGCNKM_01100		hypothetical protein	
+contig_269	cds	233	841	-	IGCNKM_01101		4-amino-4-deoxychorismate lyase	SO:0001217, UniRef:UniRef50_A0A3D1NT71
+contig_269	cds	847	1821	-	IGCNKM_01102		Para-aminobenzoate synthase component I	SO:0001217, UniRef:UniRef50_Z4WU51
+contig_269	cds	1872	2453	+	IGCNKM_01103		Glutamine amidotransferase of anthranilate synthase	SO:0001217, UniRef:UniRef50_F9Z6N1
+contig_270	cds	1046	1639	-	IGCNKM_01104		dTTP/UTP pyrophosphatase	SO:0001217, UniRef:UniRef50_B0MTX9
+contig_270	cds	1644	2513	-	IGCNKM_01105		hypothetical protein	
+contig_271	cds	535	1671	+	IGCNKM_01106		Alkaline phosphatase	SO:0001217, UniRef:UniRef50_A0A1Y3QXG5
+contig_272	cds	349	1725	-	IGCNKM_01107		Dihydrolipoyl dehydrogenase	SO:0001217, UniRef:UniRef50_A0A847ITI5
+contig_272	cds	1741	2520	-	IGCNKM_01108		hypothetical protein	
+contig_273	cds	555	1685	+	IGCNKM_01109		Queuine tRNA-ribosyltransferase	SO:0001217, UniRef:UniRef50_A0A1A9I4A1
+contig_273	cds	2043	2147	-	IGCNKM_01110		hypothetical protein	
+contig_274	cds	95	1285	+	IGCNKM_01111		50S ribosomal protein L25	SO:0001217, UniRef:UniRef50_A0A5N7SQS9
+contig_274	cds	1445	1906	-	IGCNKM_01112		N-acetyltransferase domain-containing protein	SO:0001217, UniRef:UniRef50_A0A7G1I0R8
+contig_274	cds	1982	2497	-	IGCNKM_01113		Undecaprenyl-phosphate mannosyltransferase	SO:0001217, UniRef:UniRef50_A0A1V5H1C4
+contig_275	tRNA	681	768	-	IGCNKM_01114	trnS	tRNA-Ser(gct)	SO:0000269
+contig_275	cds	871	2478	-	IGCNKM_01115		hypothetical protein	
